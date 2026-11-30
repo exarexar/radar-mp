@@ -1,106 +1,140 @@
 {
-  "generado": "2026-11-27 15:47",
-  "fecha": "2026-11-27",
+  "generado": "2026-11-30 19:17",
+  "fecha": "2026-11-30",
   "horizonte": 20,
-  "fecha_hasta": "2026-12-29",
+  "fecha_hasta": "2026-12-30",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 4899,
-    "detalles_consultados": 443,
-    "nuevas": 1,
-    "por_cerrar": 8,
-    "llamadas_api": 199
+    "activas_revisadas": 4523,
+    "detalles_consultados": 391,
+    "nuevas": 3,
+    "por_cerrar": 4,
+    "llamadas_api": 211
   },
   "nuevas": [
     {
-      "codigo": "744835-19-L126",
-      "nombre": "SERVICIO DE ARRIENDO DE RELOJES CONTROL DE ASISTENCIA, MARCAJE Y SOFTWARE DE GESTIÓN",
-      "organismo": "I MUNICIPALIDAD DE LO ESPEJO",
-      "unidad": "Departamento de Adquisiciones",
+      "codigo": "2387-103-L126",
+      "nombre": "Sistema de Gestion de DTEs",
+      "organismo": "I MUNICIPALIDAD DE PUCON",
+      "unidad": "Municipalidad de Pucon",
       "tipo": "L1",
-      "cierre": "2026-12-04T16:04:00",
-      "habiles_restantes": 5,
+      "cierre": "2026-12-03T19:10:00",
+      "habiles_restantes": 3,
       "nuevo": true,
-      "visto_desde": "2026-11-27",
-      "monto": "7.200.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$7.2M contra ~$3M de costo estimado (1.7 meses-persona).",
-        "monto_clp": 7200000,
-        "meses_contrato": null,
-        "esfuerzo_mp": 1.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 10,
-      "razones": [
-        "«software» en el título",
-        "«software de gestion» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=744835-19-L126",
-      "descripcion": "EL OBJETIVO PRINCIPAL ES LA CONTRATACIÓN DEL SERVICIO DE ARRIENDO DE 8 EQUIPOS DE CONTROL DE ASISTENCIA, MARCAJE Y SUS SOFTWARE DE GESTIÓN MINIMO DE 350 FUNCIONARIOS Y FUNCIONARIAS POR UN MINIMO DE 6 MESES DE LA ILUSTRE MUNICIPALIDAD DE LO ESPEJO."
-    }
-  ],
-  "por_cerrar": [
-    {
-      "codigo": "1057547-482-LE26",
-      "nombre": "SUSCRIPCIÓN ANUAL A PLATAFORMA DE MODELACIÓN BIM",
-      "organismo": "SERVICIO DE SALUD VALDIVIA HOSPITAL BASE",
-      "unidad": "Bienes y Servicios",
-      "tipo": "LE",
-      "cierre": "2026-11-27T19:00:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-11-16",
-      "monto": "7.775.360 CLP",
+      "visto_desde": "2026-11-30",
+      "monto": "6.000.000 CLP",
       "precio": {
         "nivel": "roja",
         "etiqueta": "no paga ni una persona",
-        "detalle": "$7.8M repartidos en 12 meses son $0.6M al mes. No alcanza ni para tener a una persona dedicada.",
-        "monto_clp": 7775360,
+        "detalle": "$6.0M repartidos en 12 meses son $0.5M al mes. No alcanza ni para tener a una persona dedicada.",
+        "monto_clp": 6000000,
         "meses_contrato": 12.0,
-        "esfuerzo_mp": 3.9,
-        "mensual": 647947
+        "esfuerzo_mp": 5.5,
+        "mensual": 500000
       },
       "veredicto": "nogo",
-      "puntaje": 10,
+      "puntaje": 15,
       "razones": [
-        "rubro ONU 43231512",
+        "rubro ONU 43231503",
+        "«sistema de gestion» en el título",
         "«software» en el detalle",
         "«software de gestion» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057547-482-LE26",
-      "descripcion": "CONTRATACIÓN DE SUSCRIPCIÓN ANUAL A PLATAFORMA DE MODELACIÓN BIM EN LA NUBE PARA LA COORDINACIÓN DE PROYECTOS DE ARQUITECTURA Y ESPECIALIDADES DEL HOSPITAL BASE VALDIVIA"
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2387-103-L126",
+      "descripcion": "GESTIÓN DE DTEs WEB, con el objeto de verificar los Documentos Tributarios Electrónicos DTE asociados a las cuentas por pagar a proveedores y efectuar la trazabilidad entre la orden de compra, el DTE y el pago asociado. Dicho control deberá abarcar los documentos derivados de las distintas modalidades de adquisición municipal."
     },
     {
-      "codigo": "1359575-10-LE26",
-      "nombre": "Servicio de mejoras de conectividad y red de datos",
-      "organismo": "UNIVERSIDAD DE VALPARAISO",
-      "unidad": "25 - Clínica Reproducción Humana",
-      "tipo": "LE",
-      "cierre": "2026-11-27T17:00:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-11-17",
+      "codigo": "1314-8-LP26",
+      "nombre": "LICENCIAS PERPETUAS DE SOFTWARE VEEAM BACKUP",
+      "organismo": "CORPORACION DE FOMENTO DE LA PRODUCCION",
+      "unidad": "Dirección de Tecnología",
+      "tipo": "LP",
+      "cierre": "2026-12-09T15:01:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-11-30",
       "monto": "no informado",
       "precio": {
         "nivel": "sin_monto",
         "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~1.7 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
         "monto_clp": null,
-        "meses_contrato": null,
-        "esfuerzo_mp": 1.7,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
         "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 10,
+      "puntaje": 12,
       "razones": [
-        "rubro ONU 81111809"
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1359575-10-LE26",
-      "descripcion": "La necesidad de contar con servicio integral de mejoras de conectividad y red de datos para el edificio Bruno Günther de la Universidad de Valparaíso, ubicado en Hontaneda N°2664, ciudad de Valparaíso, el que actualmente alberga a la clínica de reproducción humana y laboratorios de investigación de medicina."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1314-8-LP26",
+      "descripcion": "Según Resolución Exenta N1653 que aprueba bases y llama a licitación pública para contratar servicios de soporte y mantención para licencias perpetuas de Software Veeam Backup para Corfo."
+    },
+    {
+      "codigo": "1177296-26-LE26",
+      "nombre": "PLATAFORMA DE ASIGNACIÓN RENDICIÓN DE GASTOS ETC",
+      "organismo": "SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA NIÑEZ Y ADOLESCENCI",
+      "unidad": "SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA",
+      "tipo": "LE",
+      "cierre": "2026-12-21T15:00:00",
+      "habiles_restantes": 14,
+      "nuevo": true,
+      "visto_desde": "2026-11-30",
+      "monto": "48.001.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$48.0M contra ~$14M de costo estimado (6.9 meses-persona), $1.8M al mes por 27 meses.",
+        "monto_clp": 48001000,
+        "meses_contrato": 27.0,
+        "esfuerzo_mp": 6.9,
+        "mensual": 1777815
+      },
+      "veredicto": "revisar",
+      "puntaje": 16,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo de plataforma» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1177296-26-LE26",
+      "descripcion": "SERVICIO DE PLATAFORMA DE ASIGNACIÓN, RENDICIÓN DE GASTOS, CONTROL\r\nY TRAZABILIDAD DE TARJETAS GIFT CARD"
+    }
+  ],
+  "por_cerrar": [
+    {
+      "codigo": "2020-26-LE26",
+      "nombre": "MIGRACIÓN ACTUALIZACIÓN DE PLATAFORMA TECNOLOGICA",
+      "organismo": "Biblioteca del Congreso Nacional",
+      "unidad": "Biblioteca del Congreso Nacional",
+      "tipo": "LE",
+      "cierre": "2026-12-01T15:01:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-11-17",
+      "monto": "30.000.000 CLP",
+      "precio": {
+        "nivel": "roja",
+        "etiqueta": "no paga ni una persona",
+        "detalle": "$30.0M repartidos en 120 meses son $0.2M al mes. No alcanza ni para tener a una persona dedicada.",
+        "monto_clp": 30000000,
+        "meses_contrato": 120.0,
+        "esfuerzo_mp": 25.5,
+        "mensual": 250000
+      },
+      "veredicto": "nogo",
+      "puntaje": 9,
+      "razones": [
+        "rubro ONU 81112202",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2020-26-LE26",
+      "descripcion": "SERVICIO DE MIGRACIÓN DE FUNCIONALIDADES DE GESTIÓN DE\r\nDATOS DEL SISTEMA HISTORIA DE LA LEY Y LABOR PARLAMENTARIA, PARA LA\r\nBIBLIOTECA DEL CONGRESO NACIONAL."
     },
     {
       "codigo": "4023-33-LE26",
@@ -108,8 +142,8 @@
       "organismo": "ILUSTRE MUNICIPALIDAD DE PUTRE",
       "unidad": "Secoplac",
       "tipo": "LE",
-      "cierre": "2026-11-30T16:16:00",
-      "habiles_restantes": 1,
+      "cierre": "2026-12-02T16:16:00",
+      "habiles_restantes": 2,
       "nuevo": false,
       "visto_desde": "2026-11-20",
       "monto": "no informado",
@@ -135,52 +169,52 @@
       "descripcion": "Contratar una consultoría especializada para el diseño, desarrollo, implementación y puesta en marcha de un Sistema de Gestión Documental Municipal, incluyendo la capacitación de los funcionarios, con la finalidad de modernizar y optimizar los procesos administrativos internos, fortaleciendo la trazabilidad documental, los flujos de trabajo y el seguimiento de los tiempos de tramitación de la Ilustre Municipalidad de Putre, conforme a las Bases Administrativas Generales y Bases Técnicas de la licitación."
     },
     {
-      "codigo": "584264-51-LE26",
-      "nombre": "PLATAFORMA CRM MUNICIPAL DE ATENCIÓN AL VECINO APP",
-      "organismo": "I MUNICIPALIDAD DE INDEPENDENCIA",
-      "unidad": "DIRECCION DE SECPLA",
-      "tipo": "LE",
-      "cierre": "2026-11-30T15:05:00",
-      "habiles_restantes": 1,
+      "codigo": "889473-73-B226",
+      "nombre": "SC 6506 - 8599 Levan. Inventario y Sistema de Gest",
+      "organismo": "UNIVERSIDAD DE O'HIGGINS",
+      "unidad": "UNIVERSIDAD DE O'HIGGINS",
+      "tipo": "B2",
+      "cierre": "2026-12-02T16:00:00",
+      "habiles_restantes": 2,
       "nuevo": false,
-      "visto_desde": "2026-11-20",
+      "visto_desde": "2026-11-12",
       "monto": "no informado",
       "precio": {
         "nivel": "sin_monto",
         "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~3.9 meses-persona, o sea del orden de $8M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "detalle": "El organismo no informó presupuesto. Estimo ~1.7 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
         "monto_clp": null,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 3.9,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
         "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 15,
+      "puntaje": 13,
       "razones": [
-        "rubro ONU 43232303",
-        "«aplicacion movil» en el detalle",
-        "«software» en el detalle",
-        "«software de gestion» en el detalle"
+        "rubro ONU 43231508",
+        "«implementacion de sistema» en el detalle",
+        "«sistema de gestion» en el detalle",
+        "«software» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=584264-51-LE26",
-      "descripcion": "La presente licitación tiene por objetivo la contratación de una solución tecnológica integral para la gestión y atención ciudadana, compuesta por una plataforma CRM Municipal de Atención al Vecino y una aplicación móvil integrada, que permita centralizar la información de los vecinos, registrar y gestionar solicitudes y requerimientos, realizar su derivación y seguimiento, mantener trazabilidad de las atenciones y disponer de información e indicadores que fortalezcan la gestión municipal.\r\n\r\nLa solución deberá permitir, además, que los vecinos ingresen y realicen seguimiento de sus solicitudes a través de la aplicación móvil, manteniendo integración con la plataforma utilizada por los funcionarios."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=889473-73-B226",
+      "descripcion": "El presente proceso de licitación tiene por objeto realizar el levantamiento de inventario de todos los bienes existentes en las distintas dependencias de la universidad, incorporando dicha información a un software que nos permita gestionar estos activos de manera integral. Esto incluye las funciones de altas de activo, asignaciones, traspasos, bajas y otras operaciones necesarias para la administración del inventario institucional. Asimismo, el sistema deberá permitir él envió de información contable para su integración y utilización en la contabilidad institucional."
     },
     {
-      "codigo": "2974-99-LE26",
-      "nombre": "ADQ. DE HARDWARE COMPUTACIONAL PARA LA D.B.S.",
-      "organismo": "FUERZA AEREA DE CHILE COMANDO LOGISTICO",
-      "unidad": "División de Bienestar Social",
-      "tipo": "LE",
-      "cierre": "2026-11-30T15:00:00",
-      "habiles_restantes": 1,
+      "codigo": "4469-250-L126",
+      "nombre": "SC 41019 (JRA) - ADQ TARJETAS DE SOFTWARE DE REALIDAD AUMENTADA PARA DESARROLLO DE PROYECTO EDUCATIVO UPA 2495",
+      "organismo": "UNIVERSIDAD DE PLAYA ANCHA DE CIENCIAS DE LA EDUCACION",
+      "unidad": "ADQUISICIONES",
+      "tipo": "L1",
+      "cierre": "2026-12-02T10:00:00",
+      "habiles_restantes": 2,
       "nuevo": false,
-      "visto_desde": "2026-11-20",
-      "monto": "25.000.000 CLP",
+      "visto_desde": "2026-11-23",
+      "monto": "2.100.000 CLP",
       "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$25.0M contra ~$3M de costo estimado (1.7 meses-persona).",
-        "monto_clp": 25000000,
+        "nivel": "amarilla",
+        "etiqueta": "margen apretado",
+        "detalle": "$2.1M contra ~$3M de costo estimado (1.7 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 2100000,
         "meses_contrato": null,
         "esfuerzo_mp": 1.7,
         "mensual": null
@@ -188,127 +222,105 @@
       "veredicto": "revisar",
       "puntaje": 10,
       "razones": [
-        "rubro ONU 81111812"
+        "rubro ONU 43232106",
+        "«software» en el título"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2974-99-LE26",
-      "descripcion": "ADQUISICIÓN DE HARDWARE COMPUTACIONAL PARA LA DIVISIÓN DE BIENESTAR SOCIAL (662/2026).  "
-    },
-    {
-      "codigo": "5155-40-LP26",
-      "nombre": "571 - Contratación servicos de soporte extendido de infraestructura TI y Sistemas informáticos",
-      "organismo": "SERVICIO ELECTORAL",
-      "unidad": "Unidad de Adquisiciones",
-      "tipo": "LP",
-      "cierre": "2026-11-30T15:00:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-11-09",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~2.9 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 2.9,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 10,
-      "razones": [
-        "rubro ONU 81111812"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5155-40-LP26",
-      "descripcion": "El SERVEL requiere proveer la contratación por servicios para la mantención y soporte extendido de infraestructura TI y sistemas informáticos para las plataformas que actualmente administra SERVEL según detalle en bases de licitación.\r\nLa participación en el proceso de licitación implica la aceptación, por parte de los proponentes, de todos y cada uno de los términos y disposiciones contenidas en las Bases, sin necesidad de declaración expresa del oferente."
-    },
-    {
-      "codigo": "1469-406-L126",
-      "nombre": "SERVICIO DE VERIFICACIÓN FUNCIONAL Y RECONEXÓN DE INTEGRACIONES EN EL AMBIENTE DE QAS POST COPIA DE MANDANTE PARA ERP SAP DE LA UNIVERSIDAD DE TALCA",
-      "organismo": "UNIVERSIDAD DE TALCA",
-      "unidad": "Universidad de Talca",
-      "tipo": "L1",
-      "cierre": "2026-12-01T18:00:00",
-      "habiles_restantes": 2,
-      "nuevo": false,
-      "visto_desde": "2026-11-24",
-      "monto": "50 CLF",
-      "precio": {
-        "nivel": "amarilla",
-        "etiqueta": "margen apretado",
-        "detalle": "$2.0M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
-        "monto_clp": 2042500,
-        "meses_contrato": null,
-        "esfuerzo_mp": 5.4,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 16,
-      "razones": [
-        "rubro ONU 81111507",
-        "«erp» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1469-406-L126",
-      "descripcion": "La Universidad de Talca, realizará una copia de mandante, y requiere realizar una verificación funcional de las integraciones y la reconexion de aquellas que no están operativas, garantizando el correcto funcionamiento del ambiente de SAP QAS."
-    },
-    {
-      "codigo": "2020-26-LE26",
-      "nombre": "MIGRACIÓN ACTUALIZACIÓN DE PLATAFORMA TECNOLOGICA",
-      "organismo": "Biblioteca del Congreso Nacional",
-      "unidad": "Biblioteca del Congreso Nacional",
-      "tipo": "LE",
-      "cierre": "2026-12-01T15:01:00",
-      "habiles_restantes": 2,
-      "nuevo": false,
-      "visto_desde": "2026-11-17",
-      "monto": "30.000.000 CLP",
-      "precio": {
-        "nivel": "roja",
-        "etiqueta": "no paga ni una persona",
-        "detalle": "$30.0M repartidos en 120 meses son $0.2M al mes. No alcanza ni para tener a una persona dedicada.",
-        "monto_clp": 30000000,
-        "meses_contrato": 120.0,
-        "esfuerzo_mp": 25.5,
-        "mensual": 250000
-      },
-      "veredicto": "nogo",
-      "puntaje": 9,
-      "razones": [
-        "rubro ONU 81112202",
-        "«software» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2020-26-LE26",
-      "descripcion": "SERVICIO DE MIGRACIÓN DE FUNCIONALIDADES DE GESTIÓN DE\r\nDATOS DEL SISTEMA HISTORIA DE LA LEY Y LABOR PARLAMENTARIA, PARA LA\r\nBIBLIOTECA DEL CONGRESO NACIONAL."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4469-250-L126",
+      "descripcion": "SC 41019 (JRA) - ADQ TARJETAS DE SOFTWARE DE REALIDAD AUMENTADA PARA DESARROLLO DE PROYECTO EDUCATIVO UPA 2495. ART. 38 SEGÚN LEY 21094 DE UNIVERSIDADES ESTATALES."
     }
   ],
   "oportunidades": [
     {
-      "codigo": "744835-19-L126",
-      "nombre": "SERVICIO DE ARRIENDO DE RELOJES CONTROL DE ASISTENCIA, MARCAJE Y SOFTWARE DE GESTIÓN",
-      "organismo": "I MUNICIPALIDAD DE LO ESPEJO",
-      "unidad": "Departamento de Adquisiciones",
+      "codigo": "2387-103-L126",
+      "nombre": "Sistema de Gestion de DTEs",
+      "organismo": "I MUNICIPALIDAD DE PUCON",
+      "unidad": "Municipalidad de Pucon",
       "tipo": "L1",
-      "cierre": "2026-12-04T16:04:00",
-      "habiles_restantes": 5,
+      "cierre": "2026-12-03T19:10:00",
+      "habiles_restantes": 3,
       "nuevo": true,
-      "visto_desde": "2026-11-27",
-      "monto": "7.200.000 CLP",
+      "visto_desde": "2026-11-30",
+      "monto": "6.000.000 CLP",
       "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$7.2M contra ~$3M de costo estimado (1.7 meses-persona).",
-        "monto_clp": 7200000,
-        "meses_contrato": null,
-        "esfuerzo_mp": 1.7,
+        "nivel": "roja",
+        "etiqueta": "no paga ni una persona",
+        "detalle": "$6.0M repartidos en 12 meses son $0.5M al mes. No alcanza ni para tener a una persona dedicada.",
+        "monto_clp": 6000000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 5.5,
+        "mensual": 500000
+      },
+      "veredicto": "nogo",
+      "puntaje": 15,
+      "razones": [
+        "rubro ONU 43231503",
+        "«sistema de gestion» en el título",
+        "«software» en el detalle",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2387-103-L126",
+      "descripcion": "GESTIÓN DE DTEs WEB, con el objeto de verificar los Documentos Tributarios Electrónicos DTE asociados a las cuentas por pagar a proveedores y efectuar la trazabilidad entre la orden de compra, el DTE y el pago asociado. Dicho control deberá abarcar los documentos derivados de las distintas modalidades de adquisición municipal."
+    },
+    {
+      "codigo": "1314-8-LP26",
+      "nombre": "LICENCIAS PERPETUAS DE SOFTWARE VEEAM BACKUP",
+      "organismo": "CORPORACION DE FOMENTO DE LA PRODUCCION",
+      "unidad": "Dirección de Tecnología",
+      "tipo": "LP",
+      "cierre": "2026-12-09T15:01:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-11-30",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
         "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 10,
+      "puntaje": 12,
       "razones": [
+        "rubro ONU 43231512",
         "«software» en el título",
-        "«software de gestion» en el título"
+        "«software de gestion» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=744835-19-L126",
-      "descripcion": "EL OBJETIVO PRINCIPAL ES LA CONTRATACIÓN DEL SERVICIO DE ARRIENDO DE 8 EQUIPOS DE CONTROL DE ASISTENCIA, MARCAJE Y SUS SOFTWARE DE GESTIÓN MINIMO DE 350 FUNCIONARIOS Y FUNCIONARIAS POR UN MINIMO DE 6 MESES DE LA ILUSTRE MUNICIPALIDAD DE LO ESPEJO."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1314-8-LP26",
+      "descripcion": "Según Resolución Exenta N1653 que aprueba bases y llama a licitación pública para contratar servicios de soporte y mantención para licencias perpetuas de Software Veeam Backup para Corfo."
+    },
+    {
+      "codigo": "1177296-26-LE26",
+      "nombre": "PLATAFORMA DE ASIGNACIÓN RENDICIÓN DE GASTOS ETC",
+      "organismo": "SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA NIÑEZ Y ADOLESCENCI",
+      "unidad": "SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA",
+      "tipo": "LE",
+      "cierre": "2026-12-21T15:00:00",
+      "habiles_restantes": 14,
+      "nuevo": true,
+      "visto_desde": "2026-11-30",
+      "monto": "48.001.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$48.0M contra ~$14M de costo estimado (6.9 meses-persona), $1.8M al mes por 27 meses.",
+        "monto_clp": 48001000,
+        "meses_contrato": 27.0,
+        "esfuerzo_mp": 6.9,
+        "mensual": 1777815
+      },
+      "veredicto": "revisar",
+      "puntaje": 16,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo de plataforma» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1177296-26-LE26",
+      "descripcion": "SERVICIO DE PLATAFORMA DE ASIGNACIÓN, RENDICIÓN DE GASTOS, CONTROL\r\nY TRAZABILIDAD DE TARJETAS GIFT CARD"
     }
   ]
 }
