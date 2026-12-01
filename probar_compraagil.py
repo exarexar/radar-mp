@@ -60,7 +60,7 @@ s.headers.update({"ticket": ticket, "User-Agent": ca.UA, "Accept": "application/
 # ---- 1. ¿Responde? ----
 print("\n[1] Una página de la región 13 (Metropolitana)")
 try:
-    r = s.get(ca.BASE, params={"estado": "publicada", "tamano_pagina": 5,
+    r = s.get(ca.BASE, params={"estado": "publicada", "tamano_pagina": 10,   # el mínimo que acepta la API
                                "numero_pagina": 1, "region": 13}, timeout=60)
     print(f"    HTTP {r.status_code}  ({len(r.content)} bytes)")
 except Exception as e:
@@ -75,6 +75,10 @@ if r.status_code == 403:
     fin("la API no respondió como esperábamos")
 if r.status_code != 200:
     print("    Respuesta inesperada:", r.text[:400])
+    try:
+        print("    →", ca._mensaje_error(r.json()))
+    except Exception:
+        pass
     fin("la API no respondió como esperábamos")
 
 try:
@@ -84,6 +88,10 @@ except Exception:
     fin("la API no respondió como esperábamos")
 
 # ---- 2. Forma de la respuesta ----
+if isinstance(js, dict) and js.get("success") == "NOK":
+    print("    La API respondió NOK:", ca._mensaje_error(js))
+    fin("la API rechazó la consulta")
+
 print("\n[2] Estructura de la respuesta")
 print(f"    tipo raíz: {type(js).__name__}")
 if isinstance(js, dict):
@@ -119,7 +127,7 @@ print("\n[5] Volumen por región (una página por región)")
 total = 0
 for region in (1, 5, 8, 13):
     try:
-        rr = s.get(ca.BASE, params={"estado": "publicada", "tamano_pagina": 1,
+        rr = s.get(ca.BASE, params={"estado": "publicada", "tamano_pagina": 10,
                                     "numero_pagina": 1, "region": region}, timeout=60)
         j = rr.json() if rr.status_code == 200 else {}
         pag = j.get("paginacion") or j.get("meta") or {}

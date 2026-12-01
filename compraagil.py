@@ -50,10 +50,20 @@ class CompraAgil:
                 self.llamadas += 1
                 r = self.s.get(url, params=params, timeout=60)
                 if r.status_code == 200:
+                    js = r.json()
+                    if isinstance(js, dict) and js.get("success") == "NOK":
+                        self.errores.append(_mensaje_error(js))
+                        return None
                     time.sleep(self.pausa)
-                    return r.json()
+                    return js
                 if r.status_code == 401:
                     self.errores.append("ticket rechazado por la API v2 (401)")
+                    return None
+                if r.status_code == 400:
+                    try:
+                        self.errores.append(_mensaje_error(r.json()))
+                    except Exception:
+                        self.errores.append(f"HTTP 400 en {url}")
                     return None
                 if r.status_code in (429, 500, 502, 503, 504):
                     time.sleep(espera)
@@ -106,13 +116,38 @@ class CompraAgil:
 # radar completo: si algo no calza, el campo queda vacío y se sigue.
 # ----------------------------------------------------------------------
 
+def _mensaje_error(js: Any) -> str:
+    """Convierte {"errors":[{"mensaje":..,"detalle":..}]} en una línea legible."""
+    if isinstance(js, dict):
+        errs = js.get("errors")
+        if isinstance(errs, list) and errs and isinstance(errs[0], dict):
+            e = errs[0]
+            partes = [str(e.get(k)) for k in ("mensaje", "detalle") if e.get(k)]
+            if partes:
+                return " — ".join(partes)
+    return "la API respondió un error sin detalle"
+
+
 def _items(js: Any) -> list[dict]:
+    """Saca la lista de compras del sobre que devuelve la API v2.
+
+    El sobre real, confirmado contra la API el 01-12-2026, es
+    {"success": "OK"|"NOK", "trace": ..., "payload": ..., "errors": [...]}.
+    `payload` puede traer la lista directamente o un objeto con la lista
+    adentro, así que se desenvuelve antes de buscar.
+    """
     if isinstance(js, list):
         return [x for x in js if isinstance(x, dict)]
     if not isinstance(js, dict):
         return []
+    if isinstance(js.get("payload"), (list, dict)):
+        js = {"payload": js["payload"]} if isinstance(js["payload"], list) else js["payload"]
+        if isinstance(js, dict) and isinstance(js.get("payload"), list):
+            return [x for x in js["payload"] if isinstance(x, dict)]
+    if not isinstance(js, dict):
+        return []
     for clave in ("datos", "data", "resultados", "items", "listado", "Listado",
-                  "compras", "elementos", "content"):
+                  "compras", "elementos", "content", "payload", "compras_agiles"):
         v = js.get(clave)
         if isinstance(v, list):
             return [x for x in v if isinstance(x, dict)]
