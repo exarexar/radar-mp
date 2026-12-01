@@ -22,7 +22,28 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import compraagil as ca  # noqa: E402
+
+try:
+    import compraagil as ca  # noqa: E402
+except ModuleNotFoundError:
+    print("ERROR: falta el archivo compraagil.py en el repositorio.")
+    print("       Súbelo con Add file -> Upload files y vuelve a correr esto.")
+    print("       Archivos que sí están aquí:")
+    for f in sorted(Path(__file__).resolve().parent.glob("*.py")):
+        print(f"         {f.name}")
+    sys.exit(0)
+
+def fin(motivo: str) -> None:
+    """Cierra el diagnóstico sin marcar el job en rojo.
+
+    Que la API conteste que no es un resultado del diagnóstico, no una falla
+    del job. Un rojo acá solo confunde: el log es el entregable."""
+    print("\n" + "=" * 70)
+    print(f"RESULTADO: {motivo}")
+    print("Copia todo este log y pásaselo a Claude.")
+    print("=" * 70)
+    sys.exit(0)
+
 
 ticket = os.environ.get("MP_TICKET", "").strip()
 if not ticket:
@@ -44,23 +65,23 @@ try:
     print(f"    HTTP {r.status_code}  ({len(r.content)} bytes)")
 except Exception as e:
     print(f"    FALLÓ la conexión: {type(e).__name__}: {e}")
-    sys.exit(1)
+    fin("la API no respondió como esperábamos")
 
 if r.status_code == 401:
     print("    El ticket NO sirve para la v2. Cuerpo:", r.text[:300])
-    sys.exit(1)
+    fin("la API no respondió como esperábamos")
 if r.status_code == 403:
     print("    403: el WAF bloqueó. ¿Falta User-Agent?", r.text[:200])
-    sys.exit(1)
+    fin("la API no respondió como esperábamos")
 if r.status_code != 200:
     print("    Respuesta inesperada:", r.text[:400])
-    sys.exit(1)
+    fin("la API no respondió como esperábamos")
 
 try:
     js = r.json()
 except Exception:
     print("    La respuesta no es JSON:", r.text[:300])
-    sys.exit(1)
+    fin("la API no respondió como esperábamos")
 
 # ---- 2. Forma de la respuesta ----
 print("\n[2] Estructura de la respuesta")
@@ -76,7 +97,7 @@ print(f"    elementos detectados en la página: {len(items)}")
 if not items:
     print("    !! No se reconoció la lista. JSON recortado:")
     print("   ", json.dumps(js, ensure_ascii=False)[:900])
-    sys.exit(1)
+    fin("la API no respondió como esperábamos")
 
 print(f"\n[3] Campos del primer elemento ({len(items[0])} claves)")
 for k, v in items[0].items():
@@ -123,8 +144,6 @@ try:
 except Exception as e:
     print(f"    falló: {type(e).__name__}")
 
-print("\n" + "=" * 70)
-print("RESULTADO: la API de Compra Ágil responde y el radar puede leerla."
-      if not vacios else
-      "RESULTADO: la API responde, pero hay que ajustar los nombres de campo.")
-print("=" * 70)
+fin("la API de Compra Ágil responde y el radar puede leerla."
+    if not vacios else
+    "la API responde, pero hay que ajustar los nombres de campo (ver [3] y [4]).")
