@@ -22,8 +22,10 @@ if not datos.exists():
 d = json.loads(datos.read_text(encoding="utf-8"))
 nuevas = d.get("nuevas", [])
 cerrando = d.get("por_cerrar", [])
+agiles = d.get("compra_agil", [])
+alertas = d.get("alertas", [])
 
-if not nuevas and not cerrando:
+if not nuevas and not cerrando and not agiles:
     print("Sin novedades; no se envía correo.")
     sys.exit(0)
 
@@ -83,12 +85,46 @@ secciones = (seccion("Vale la pena", vale)
              + seccion("Cierran pronto", cerrando)
              + seccion("Descartadas — el presupuesto no calza", nogo, apagada=True))
 
+if agiles:
+    filas = "".join(f"""
+  <tr><td style="padding:12px 0;border-bottom:1px solid #e6e2dd">
+    <div style="font-size:14.5px;font-weight:600">
+      <a href="{r['url']}" style="color:#1c1a17;text-decoration:none">{r['nombre']}</a>
+    </div>
+    <div style="font-size:13px;color:#6b6560;margin-top:4px">
+      {r['organismo']} &middot; {r['monto']} &middot; cierra {str(r['cierre'])[:16].replace('T',' ')}
+      &middot; código <code>{r['codigo']}</code>
+    </div>
+  </td></tr>""" for r in agiles)
+    secciones += (f'<h2 style="font-size:16px;margin:26px 0 4px">Compra Ágil '
+                  f'({len(agiles)})</h2>'
+                  f'<p style="font-size:13px;color:#6b6560;margin:0 0 6px">'
+                  f'Bajo 100 UTM, se adjudican en días. Cotizar toma minutos.</p>'
+                  f'<table width="100%" cellpadding="0" cellspacing="0">{filas}</table>')
+
+activas = f"{d['resumen']['activas_revisadas']:,}".replace(",", ".")
+
+banda = ""
+if alertas:
+    _items = "".join(f"<li>{a}</li>" for a in alertas)
+    banda = ('<div style="border:1px solid #b4351f;border-left-width:3px;'
+             'border-radius:0 8px 8px 0;background:#fdf3f1;padding:14px 16px;'
+             'margin:0 0 18px">'
+             '<strong style="color:#b4351f;display:block;margin-bottom:6px">'
+             'Revisa el ticket de la API</strong>'
+             f'<ul style="margin:0 0 8px;padding-left:20px;font-size:13.5px">{_items}</ul>'
+             '<small style="color:#6b6560;font-size:12px">El ticket está en un '
+             'repositorio público. Si esto se repite varios días, pide uno nuevo a '
+             'API@chilecompra.cl.</small></div>')
+
 html = f"""<div style="font-family:-apple-system,Segoe UI,Roboto,sans-serif;
  max-width:660px;margin:0 auto;padding:20px;color:#1c1a17">
+{banda}
 <h1 style="font-size:19px;margin:0 0 4px">Radar Mercado Público — {d['fecha']}</h1>
 <p style="font-size:13.5px;color:#6b6560;margin:0 0 18px">
- {len(vale)} oportunidades que vale la pena mirar y {len(cerrando)} por cerrar,
- de {d['resumen']['activas_revisadas']:,} licitaciones activas revisadas.
+ {len(vale)} oportunidades que vale la pena mirar, {len(cerrando)} por cerrar
+ y {len(agiles)} de Compra Ágil,
+ de {activas} licitaciones activas revisadas.
  {len(nogo)} quedaron descartadas por presupuesto.
 </p>
 {secciones}
@@ -97,11 +133,15 @@ html = f"""<div style="font-family:-apple-system,Segoe UI,Roboto,sans-serif;
  🚩 marca licitaciones cuyo presupuesto no calza con el trabajo que piden.
  El informe completo va adjunto. Si un enlace pide iniciar sesión, busca el código
  en buscador.mercadopublico.cl.
-</p></div>""".replace(",", ".")
+</p></div>"""
 
 (RAIZ / "correo.html").write_text(html, encoding="utf-8")
 
 asunto = f"Radar MP {d['fecha']}: {len(vale)} oportunidades"
+if alertas:
+    asunto = "[REVISAR API] " + asunto
+if agiles:
+    asunto += f", {len(agiles)} Compra Ágil"
 if cerrando:
     asunto += f", {len(cerrando)} por cerrar"
 if os.environ.get("GITHUB_ENV"):

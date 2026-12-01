@@ -323,6 +323,13 @@ class MP:
         self.ticket = ticket
         self.pausa = pausa
         self.desde_cache = 0
+        # Señales de salud del ticket. Está en un repo público por decisión
+        # tomada a conciencia: en vez de prevenir, se detecta y se avisa.
+        self.alertas: list[str] = []
+        self.clases_alerta: set[str] = set()
+        self.frenados = 0       # HTTP 429
+        self.simultaneas = 0    # Codigo 10500
+        self.fallos = 0         # consultas que no se pudieron completar
         self.s = requests.Session()
         self.s.headers["User-Agent"] = "radar-mp/1.0 (monitoreo de licitaciones)"
         self.llamadas = 0
@@ -331,6 +338,7 @@ class MP:
         params["ticket"] = self.ticket
         url = f"{API}/{ruta}"
         espera = 2.0
+        frenados = 0
         for intento in range(6):
             try:
                 self.llamadas += 1
@@ -338,10 +346,22 @@ class MP:
                 if r.status_code == 200:
                     js = r.json()
                     if isinstance(js, dict) and js.get("Codigo") in (203, 204):
+                        self.alerta("ticket", f"La API rechazó el ticket: "
+                                              f"{js.get('Mensaje')}")
                         raise RuntimeError(f"API rechazó el ticket: {js.get('Mensaje')}")
+                    # 10500 = «peticiones simultáneas». Si aparece seguido, hay
+                    # alguien más usando el mismo ticket.
+                    if isinstance(js, dict) and js.get("Codigo") == 10500:
+                        self.simultaneas += 1
                     time.sleep(self.pausa)
                     return js
-                if r.status_code in (429, 500, 502, 503, 504):
+                if r.status_code == 429:
+                    frenados += 1
+                    self.frenados += 1
+                    time.sleep(espera)
+                    espera = min(espera * 1.8, 30)
+                    continue
+                if r.status_code in (500, 502, 503, 504):
                     time.sleep(espera)
                     espera = min(espera * 1.8, 30)
                     continue
@@ -352,10 +372,41 @@ class MP:
                 if intento == 5:
                     print(f"  ! fallo definitivo {ruta} {params.get('codigo','')}: {e}",
                           file=sys.stderr)
+                    self.fallos += 1
                     return None
                 time.sleep(espera)
                 espera = min(espera * 1.8, 30)
+        self.fallos += 1
         return None
+
+    def alerta(self, clase: str, texto: str) -> None:
+        if texto not in self.alertas:
+            self.alertas.append(texto)
+        self.clases_alerta.add(clase)
+
+    def revisar_salud(self, activas: int) -> None:
+        """Convierte los síntomas de la corrida en avisos legibles.
+
+        El ticket es compartido y está a nombre de César: si alguien más lo usa,
+        el primer síntoma es que la API empieza a frenar o a devolver vacío. Más
+        vale enterarse el mismo día que descubrir dos semanas después que el
+        informe venía en blanco.
+        """
+        if activas == 0 and "ticket" not in self.clases_alerta:
+            self.alerta("vacio", "La API no devolvió ninguna licitación activa. "
+                                 "Suele ser una caída de Mercado Público, pero si "
+                                 "se repite mañana hay que revisar el ticket.")
+        if self.frenados >= 8:
+            self.alerta("cuota", f"La API frenó la consulta {self.frenados} veces "
+                                 f"(HTTP 429). Puede ser carga del servicio, o que "
+                                 f"el ticket se esté usando desde otra parte.")
+        if self.simultaneas >= 5:
+            self.alerta("cuota", f"{self.simultaneas} respuestas de «peticiones "
+                                 f"simultáneas». El ticket parece estar en uso por "
+                                 f"alguien más al mismo tiempo.")
+        if self.fallos >= 25:
+            self.alerta("fallos", f"{self.fallos} consultas fallaron del todo. El "
+                                  f"informe de hoy puede venir incompleto.")
 
     def activas(self) -> list[dict]:
         js = self.get("licitaciones.json", estado="activas")
@@ -706,6 +757,32 @@ def html(res: dict) -> str:
 <h2 class="sec">Descartadas <span>el presupuesto no calza con el trabajo que piden — revísalas solo si el alcance real es menor</span></h2>
 <div class="apagado">{_tabla(nogo)}</div>"""
 
+    agiles = res.get("compra_agil") or []
+    alertas = res.get("alertas") or []
+    banda = ""
+    if alertas:
+        items = "".join(f"<li>{a}</li>" for a in alertas)
+        banda = (f'<div class="alerta"><strong>Revisa el ticket de la API</strong>'
+                 f'<ul>{items}</ul>'
+                 f'<small>El ticket está en un repositorio público. Si estos avisos '
+                 f'se repiten varios días, pide uno nuevo a API@chilecompra.cl.</small>'
+                 f'</div>')
+    if agiles:
+        filas = "".join(f"""
+      <tr>
+        <td><small>{(r['cierre'] or '')[:16].replace('T',' ')}</small></td>
+        <td><a href="{r['url']}" target="_blank"><strong>{r['nombre']}</strong></a>
+            <br><small><code class="cod">{r['codigo']}</code>
+             &middot; {r['region']}</small></td>
+        <td>{r['organismo']}</td>
+        <td class="num">{r['monto']}</td>
+        <td class="num"><span class="pts">{r['puntaje']}</span></td>
+      </tr>""" for r in agiles)
+        seccion_tarde += f"""
+<h2 class="sec">Compra Ágil <span>bajo 100 UTM, se adjudican en días — cotizar es rápido</span></h2>
+<table><thead><tr><th>Cierre</th><th>Compra</th><th>Organismo</th>
+ <th>Monto disp.</th><th>Fit</th></tr></thead><tbody>{filas}</tbody></table>"""
+
     return f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -760,10 +837,16 @@ def html(res: dict) -> str:
  .ver.nogo {{ color:var(--crit) }}
  .apagado {{ opacity:.62 }}
  .apagado:hover {{ opacity:1 }}
+ .alerta {{ border:1px solid var(--crit); border-left-width:3px; border-radius:0 8px 8px 0;
+   background:var(--card); padding:14px 16px; margin:0 0 20px; color:var(--crit) }}
+ .alerta strong {{ display:block; font-size:14px; margin-bottom:6px }}
+ .alerta ul {{ margin:0 0 8px; padding-left:20px; color:var(--fg); font-size:13.5px }}
+ .alerta small {{ color:var(--mut); font-size:12px }}
  .cod {{ font:12px ui-monospace,SFMono-Regular,Menlo,monospace; background:var(--bg);
    border:1px solid var(--line); border-radius:4px; padding:1px 5px; user-select:all }}
  footer {{ color:var(--mut); font-size:12px; margin-top:22px }}
 </style></head><body><div class="wrap">
+{banda}
 <h1>Radar Mercado Público — desarrollo de software</h1>
 <div class="sub">Horizonte: {res['horizonte']} días hábiles (cierres hasta el
  {res['fecha_hasta']}) &middot; generado el {res['generado']}</div>
@@ -784,6 +867,60 @@ def html(res: dict) -> str:
 
 
 # --------------------------------------------------------------------------
+# Compra Ágil
+# --------------------------------------------------------------------------
+
+def buscar_compra_agil(ticket: str, vistos: dict, hoy: date,
+                       umbral: int, amplio: bool) -> tuple[list[dict], str]:
+    """Compras Ágiles de desarrollo de software publicadas y no reportadas aún.
+
+    Comparte el registro `vistos` con las licitaciones, así una Compra Ágil se
+    avisa una sola vez, igual que todo lo demás.
+    """
+    import compraagil
+
+    cliente = compraagil.CompraAgil(ticket)
+    crudos, truncado = cliente.publicadas()
+    if not crudos:
+        detalle = "; ".join(cliente.errores[:3]) or "la API no devolvió nada"
+        return [], f"sin resultados ({detalle})"
+
+    salida = []
+    for it in crudos:
+        n = compraagil.normaliza_item(it)
+        if not n["codigo"] or n["codigo"] in vistos:
+            continue
+        pts, razones = puntuar({"Nombre": n["nombre"], "Descripcion": "",
+                                "Items": {"Listado": []}}, amplio)
+        if pts < umbral:
+            continue
+        vistos[n["codigo"]] = hoy.isoformat()
+        try:
+            monto_crudo = float(n["monto_bruto"] or 0)
+        except (TypeError, ValueError):
+            monto_crudo = 0.0
+        salida.append({
+            "codigo": n["codigo"],
+            "nombre": n["nombre"],
+            "organismo": n["organismo"] or n["unidad"],
+            "region": n["region"],
+            "cierre": str(n["fecha_cierre"] or ""),
+            "monto": (f"{monto_crudo:,.0f} {n['moneda']}".replace(",", ".")
+                      if monto_crudo else "no informado"),
+            "monto_clp": round(monto_crudo) or None,
+            "cotizaciones": n["cotizaciones"],
+            "puntaje": pts,
+            "razones": razones,
+            "url": compraagil.ficha_url(n["codigo"]),
+        })
+
+    salida.sort(key=lambda r: (-r["puntaje"], r["cierre"]))
+    estado = (f"{len(crudos)} publicadas revisadas, {cliente.llamadas} consultas"
+              + (" — LISTADO PARCIAL" if truncado else ""))
+    return salida, estado
+
+
+# --------------------------------------------------------------------------
 # Main
 # --------------------------------------------------------------------------
 
@@ -797,6 +934,8 @@ def main() -> int:
                     help="no reportar como nueva si le quedan menos de N días hábiles")
     ap.add_argument("--amplio", action="store_true", help="incluir TI en general")
     ap.add_argument("--umbral", type=int, default=UMBRAL)
+    ap.add_argument("--sin-compra-agil", action="store_true",
+                    help="no consultar la API v2 de Compra Ágil")
     args = ap.parse_args()
 
     ticket = os.environ.get("MP_TICKET", "").strip()
@@ -832,6 +971,9 @@ def main() -> int:
     mp = MP(ticket)
     activas = mp.activas()
     print(f"  licitaciones activas: {len(activas)}")
+    mp.revisar_salud(len(activas))
+    for a in mp.alertas:
+        print(f"  ⚠ {a}", file=sys.stderr)
     if not activas:
         print("  ! la API no devolvió activas (puede estar caída); reintenta más tarde",
               file=sys.stderr)
@@ -920,6 +1062,18 @@ def main() -> int:
     for lista in (nuevas, por_cerrar):
         lista.sort(key=lambda r: (r["habiles_restantes"], -r["puntaje"]))
 
+    # Compra Ágil va aparte y SIEMPRE dentro de un try: la API v2 no está
+    # documentada oficialmente y no puede botar el radar de licitaciones.
+    agiles, agil_estado = [], "desactivado"
+    if not args.sin_compra_agil:
+        try:
+            agiles, agil_estado = buscar_compra_agil(ticket, vistos, hoy,
+                                                     args.umbral, args.amplio)
+        except Exception as e:
+            agil_estado = f"falló: {type(e).__name__}: {e}"
+            print(f"  ! Compra Ágil no se pudo consultar: {e}", file=sys.stderr)
+        print(f"  Compra Ágil: {len(agiles)} nuevas ({agil_estado})")
+
     res = {
         "generado": hoy_dt.strftime("%Y-%m-%d %H:%M"),
         "fecha": hoy.isoformat(),
@@ -932,10 +1086,17 @@ def main() -> int:
             "detalles_consultados": len(detalles),
             "nuevas": len(nuevas),
             "por_cerrar": len(por_cerrar),
+            "compra_agil": len(agiles),
+            "compra_agil_estado": agil_estado,
             "llamadas_api": mp.llamadas,
+            "desde_cache": mp.desde_cache,
+            "consultas_frenadas": mp.frenados,
+            "consultas_fallidas": mp.fallos,
         },
+        "alertas": mp.alertas,
         "nuevas": nuevas,
         "por_cerrar": por_cerrar,
+        "compra_agil": agiles,
         # Alias para compatibilidad: la lista principal de trabajo.
         "oportunidades": nuevas,
     }
