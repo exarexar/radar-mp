@@ -130,12 +130,108 @@ print(f"OK  corpus real de {len(fx['casos'])} licitaciones del {fx['fecha']}: "
       f"{len(fp)} falso positivo, {len(fn)} perdida "
       f"(de {fx['activas_ese_dia']} activas ese día)")
 
+# ---------- 3d. casos reales de Compra Ágil (calibración 11-09-2026) ----------
+# Esta calibración se perdió una vez: el repositorio quedó en la versión del 8 de
+# septiembre y estuvo tres meses sin ella. Estos casos salieron de exports reales
+# del buscador y de un diagnóstico contra la API v2, y son el ancla para que no
+# vuelva a pasar inadvertido.
+COMPRA_AGIL = [
+    # (título real, ¿es desarrollo de software?)
+    ("Servicio de Desarrollo, Optimización y Continuidad Operativa de Sistemas Internos", True),
+    ("Servicio de Hosting Anual para sitio web institucional", True),
+    ("Servicio de Hosting VPS para Servicios Institucionales", True),
+    ("PLATAFORMA WEB RISPACS CON IA", True),
+    ("PLATAFORMA WEB CONTRO SERVICIO DE AISTENCIA FUNCIONARIOS DAEM", True),
+    ("WD 4628 Desarrollo del sitio web Mirada FEN", True),
+    ("Servicio de programación de sistemas de gestión", True),
+    ("Programación de aplicaciones móviles institucionales", True),
+    # «Programación» en compras públicas casi siempre es agendar, no programar.
+    ("programacion de alimentos", False),
+    ("programacion de insumos", False),
+    ("programacion de escritorio", False),
+    ("programación de compresor para autoclave", False),
+    ("ADQUISICIÓN, INSTALACIÓN Y PROGRAMACIÓN DE LLAVES DE CONTACTO", False),
+    ("PROGRAMACIÓN ARTÍSTICA CIERRE ESCUELA DE FOLCLORE", False),
+    ("Insumos - Programación (BiblioGAM)", False),
+    # «Sistema» en el mundo físico: los 19 falsos positivos del barrido.
+    ("Mantención 120 mil Kms. y reparación sistema de frenos Chevrolet suburban", False),
+    ("Mantención Sistema de Detección de Incendio", False),
+    ("Calibración y mantención del sistema de radiocomunicación VHF", False),
+    ("Servicio de mantención al sistema de fijación de ambulancias", False),
+    ("Mantención correctiva Caldera Froling Pellet 80 y su sistema hidráulico", False),
+    ("SERVICIO DE MANTENCIÓN OPERACIONAL DEL SISTEMA HVAV DEL EDIFICIO", False),
+    ("Adquisición e Instalación de un Sistema de Audio para el Salón", False),
+    ("DISEÑO, DESARROLLO Y CONSTRUCCIÓN DE SISTEMA FOTOVOLTAICO HIBRIDO", False),
+    ("Desarrollo de identidad e imagen (logo) del Sistema Nacional", False),
+    ("MEDICAMENTOS PROGRAMA CPU", False),
+]
+fallos_ca = []
+for titulo, es_dev in COMPRA_AGIL:
+    pts, _ = radar.puntuar(lic(titulo, "", ""), amplio=False)
+    if (pts >= radar.UMBRAL) != es_dev:
+        fallos_ca.append((titulo[:56], pts, es_dev))
+assert not fallos_ca, f"casos de Compra Ágil mal clasificados: {fallos_ca}"
+print(f"OK  casos reales de Compra Ágil ({len(COMPRA_AGIL)}: "
+      f"{sum(1 for _, d in COMPRA_AGIL if d)} desarrollo, "
+      f"{sum(1 for _, d in COMPRA_AGIL if not d)} ruido)")
+
+# Las piezas de la calibración, una por una: si alguien revierte el archivo,
+# esto falla antes de que el bot vuelva a reportar basura.
+assert radar.CLAVES_FUERTES.get("hosting"), "falta «hosting»"
+assert radar.CLAVES_FUERTES.get("sitio web") >= 11, "«sitio web» quedó bajo"
+assert radar.CLAVES_FUERTES.get("programacion") < radar.UMBRAL, \
+    "«programación» sola no puede alcanzar el umbral"
+assert hasattr(radar, "COMBOS") and len(radar.COMBOS) >= 10, "faltan los COMBOS"
+assert not any(p[0] == ("mantencion", "sistema") for p, _ in radar.COMBOS), \
+    "«mantención + sistema» trajo 19 falsos positivos de 22: no volver a agregarlo"
+for fisico in ("frenos", "incendio", "caldera", "hvac", "fotovoltaico", "logo"):
+    assert fisico in radar.CLAVES_RUIDO, f"falta la penalización de «{fisico}»"
+print("OK  la calibración del 11-09 está completa (pesos, combos y ruido físico)")
+
+# ---------- 3e. lector de la API v2 de Compra Ágil ----------
+import compraagil as ca  # noqa: E402
+
+# Elemento real devuelto por la API el 01-12-2026.
+ELEMENTO = {"codigo": "1251183-279-COT26", "nombre": "MEDICAMENTOS PROGRAMA CPU",
+            "estado": {"id_estado": 2, "codigo": "publicada", "glosa": "Publicada"},
+            "fechas": {"fecha_publicacion": "2026-12-01 17:04",
+                       "fecha_cierre": "2026-12-03 15:00"},
+            "montos": {"moneda": "CLP", "monto_disponible": 240000,
+                       "monto_disponible_clp": 240000},
+            "institucion": {"organismo_comprador": "Corp Municipal de Tango",
+                            "unidad_compra": "Adquisiciones Salud",
+                            "nombre_region": "Región Metropolitana de Santiago"},
+            "resumen": {"total_ofertas_recibidas": 0},
+            "links": {"detalle": "/v2/compra-agil/1251183-279-COT26"}}
+_n = ca.normaliza_item(ca._items({"success": "OK", "payload": [ELEMENTO]})[0])
+for campo, esperado in [("codigo", "1251183-279-COT26"), ("monto_bruto", 240000),
+                        ("moneda", "CLP"), ("cotizaciones", 0),
+                        ("fecha_cierre", "2026-12-03 15:00")]:
+    assert _n[campo] == esperado, f"{campo}: dio {_n[campo]!r}, esperaba {esperado!r}"
+assert "Tango" in _n["organismo"] and "Metropolitana" in _n["region"]
+assert radar.parse_fecha(_n["fecha_cierre"]) is not None, \
+    "el radar debe saber leer la fecha de la API v2"
+print("OK  el lector de Compra Ágil interpreta el elemento real de la API v2")
+
+# El error real que devolvió la API, en castellano.
+_err = ca._mensaje_error({"success": "NOK", "errors": [
+    {"codigo": "400", "mensaje": "Parámetros de consulta inválidos.",
+     "detalle": "tamano_pagina debe estar entre 10 y 50"}]})
+assert "tamano_pagina" in _err and "inválidos" in _err
+assert ca.TAMANO_PAGINA <= 50, "la API rechaza páginas de más de 50"
+assert ca.TAMANO_PAGINA >= 10, "la API rechaza páginas de menos de 10"
+for basura in ({"success": "NOK"}, {"payload": None}, {}, None, "texto", 42, []):
+    assert ca._items(basura) == [], f"{basura!r} debería dar lista vacía"
+print("OK  el lector aguanta errores y respuestas inesperadas sin reventar")
+
 # El bug del doble conteo por tildes no puede volver.
 assert len(radar.CLAVES_FUERTES) == len({radar.normaliza(k) for k in radar.CLAVES_FUERTES})
 assert len(radar.CLAVES_RUIDO) == len({radar.normaliza(k) for k in radar.CLAVES_RUIDO})
 _r = radar.puntuar(lic("Servicio de programación de sistemas"), amplio=False)[1]
-assert len([x for x in _r if "programacion" in x]) == 1, \
-    "«programación» y «programacion» no pueden sumar dos veces"
+# Solo las razones de palabra suelta; las de combinación son una señal aparte.
+_sueltas = [x for x in _r if x.startswith("«programacion»")]
+assert len(_sueltas) == 1, \
+    f"«programación» y «programacion» no pueden sumar dos veces: {_sueltas}"
 print("OK  sin doble conteo entre variantes con y sin tilde")
 
 # El bug original, aislado: «ui» dentro de «adquisición» no puede puntuar.

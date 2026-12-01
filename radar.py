@@ -84,11 +84,14 @@ CODIGOS_TI_AMPLIO = {
 CLAVES_FUERTES = {
     "desarrollo de software": 12, "desarrollo de sistema": 12, "fabrica de software": 12,
     "fábrica de software": 12, "software a medida": 12, "desarrollo a medida": 12,
-    "programacion": 9, "programación": 9, "desarrollo de aplicacion": 12,
+    # Baja a propósito: «programación de alimentos / de insumos / de pabellón /
+    # de llaves de contacto» son todas reales y ninguna es software. Sube solo
+    # cuando viene acompañada (ver COMBOS).
+    "programacion": 5, "programación": 5, "desarrollo de aplicacion": 12,
     "desarrollo de aplicación": 12, "aplicacion movil": 11, "aplicación móvil": 11,
     "app movil": 10, "aplicacion web": 11, "aplicación web": 11, "plataforma web": 10,
     "sistema informatico": 10, "sistema informático": 10, "portal web": 8,
-    "sitio web": 8, "pagina web": 7, "página web": 7, "desarrollo web": 11,
+    "sitio web": 11, "pagina web": 10, "página web": 10, "desarrollo web": 11,
     "integracion de sistemas": 9, "integración de sistemas": 9,
     "servicios de desarrollo": 10, "implementacion de sistema": 8,
     "implementación de sistema": 8, "migracion de sistema": 8, "migración de sistema": 8,
@@ -123,6 +126,8 @@ CLAVES_FUERTES.update({
     "plataforma informatica": 9, "plataforma informática": 9,
     "portal de tramites": 9, "portal de trámites": 9,
     "sistema web": 10, "software de gestion": 7, "software de gestión": 7,
+    "diseño y desarrollo": 11, "hosting": 8, "vps": 7, "servidor virtual": 7,
+    "nombre de dominio": 6,
 })
 
 # Cosas que se ven "TI" pero NO son desarrollo. Restan puntos.
@@ -173,7 +178,19 @@ CLAVES_RUIDO = {
     # Digitalizar papeles es escanear, no programar.
     "digitalizacion de fichas": -16, "digitalización de fichas": -16,
     "digitalizacion de documentos": -14, "digitalización de documentos": -14,
-    "escaneo": -12,
+    "escaneo": -12, "logo": -16, "diseño grafico": -14, "diseño gráfico": -14,
+    # «Sistema» en el mundo físico. Todos vistos en el barrido del 11-09-2026,
+    # donde «mantención + sistema» produjo 19 falsos positivos de 22.
+    "incendio": -20, "incendios": -20, "extincion": -18, "extinción": -18,
+    "caldera": -22, "autoclave": -22, "compresor": -20, "frenos": -25,
+    "ambulancia": -22, "ambulancias": -22, "radiocomunicacion": -22,
+    "radiocomunicación": -22, "hidraulico": -20, "hidráulico": -20,
+    "hvac": -22, "hvav": -22, "llaves de contacto": -25, "carteleria": -14,
+    "cartelería": -14, "sistema de fijacion": -22, "sistema de fijación": -22,
+    "sistema de audio": -22, "sistema electrico": -22, "sistema eléctrico": -22,
+    "sistema de riego": -22, "fotovoltaico": -25, "paneles solares": -25,
+    "biometrico": -8, "biométrico": -8, "dialisis": -20, "diálisis": -20,
+    "apoyo logistico": -18, "apoyo logístico": -18,
 }
 
 
@@ -193,6 +210,29 @@ def _compacta(pesos: dict[str, int]) -> dict[str, int]:
 
 
 # Las tablas se compactan más abajo, apenas normaliza() está disponible.
+
+# Combinaciones: palabras que por separado no dicen nada, pero juntas en el
+# mismo título sí. Nacieron de una Compra Ágil real que el filtro dejó pasar:
+# «Servicio de Desarrollo, Optimización y Continuidad Operativa de Sistemas
+# Internos» — ninguna frase contigua calzaba, pero «desarrollo» + «sistemas» sí.
+COMBOS = [
+    (("desarrollo", "sistema"), 12),
+    (("desarrollo", "sistemas"), 12),
+    (("desarrollo", "plataforma"), 12),
+    (("desarrollo", "modulo"), 10),
+    (("optimizacion", "sistemas"), 9),
+    (("continuidad operativa", "sistemas"), 10),
+    (("implementacion", "plataforma"), 9),
+    (("programacion", "sistema"), 10),
+    (("programacion", "sistemas"), 10),
+    (("programacion", "software"), 10),
+    (("programacion", "web"), 10),
+    (("programacion", "aplicacion"), 10),
+    (("programacion", "aplicaciones"), 10),
+    (("programacion", "plataforma"), 10),
+]
+# NO agregar («mantencion», «sistema»): en Compra Ágil eso son frenos de auto,
+# calderas, detección de incendios y aire acondicionado.
 
 UMBRAL = 9       # puntaje mínimo para entrar al informe
 HORIZONTE = 20   # días hábiles hacia adelante que se escanean
@@ -303,7 +343,9 @@ def parse_fecha(v) -> datetime | None:
         return None
     s = str(v).strip().replace("Z", "")
     for fmt in ("%Y-%m-%dT%H:%M:%S.%f", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%dT%H:%M",
-                "%Y-%m-%d %H:%M:%S", "%Y-%m-%d", "%d-%m-%Y %H:%M:%S", "%d-%m-%Y"):
+                "%Y-%m-%d %H:%M:%S",
+                "%Y-%m-%d %H:%M",      # formato de la API v2 de Compra Ágil
+                "%Y-%m-%d", "%d-%m-%Y %H:%M:%S", "%d-%m-%Y %H:%M", "%d-%m-%Y"):
         try:
             return datetime.strptime(s[:26], fmt)
         except ValueError:
@@ -485,6 +527,12 @@ def puntuar(det: dict, amplio: bool) -> tuple[int, list[str]]:
         elif contiene(desc, k) or contiene(items_txt, k):
             puntos += max(1, pts // 2)
             razones.append(f"«{k}» en el detalle")
+
+    for palabras, pts in COMBOS:
+        if all(contiene(nombre, p) for p in palabras):
+            puntos += pts
+            razones.append("combinación: " + " + ".join(f"«{p}»" for p in palabras))
+            break        # una sola combinación por licitación, no se acumulan
 
     for k, pts in CLAVES_RUIDO.items():
         if contiene(nombre, k) or contiene(items_txt, k):

@@ -174,27 +174,52 @@ def _codigo(it: dict) -> str:
     return str(v) if v is not None else ""
 
 
+def _sub(it: dict, nombre: str) -> dict:
+    """Un subobjeto del elemento, o {} si no vino."""
+    v = _primero(it, nombre)
+    return v if isinstance(v, dict) else {}
+
+
 def normaliza_item(it: dict) -> dict:
-    """Lleva un elemento de la API v2 a la forma que usa el resto del radar."""
-    inst = _primero(it, "institucion", "comprador", "organismo") or {}
-    if not isinstance(inst, dict):
-        inst = {}
+    """Lleva un elemento de la API v2 a la forma que usa el resto del radar.
+
+    Estructura confirmada contra la API el 01-12-2026: los datos vienen
+    anidados en subobjetos, no en la raíz del elemento.
+
+        codigo, nombre            en la raíz
+        fechas.fecha_publicacion  fechas.fecha_cierre
+        montos.moneda             montos.monto_disponible / monto_disponible_clp
+        institucion.organismo_comprador / unidad_compra / nombre_region
+        resumen.total_ofertas_recibidas
+        links.detalle             ruta relativa a la ficha
+
+    Se mantienen los nombres alternativos como respaldo: si la API mueve un
+    campo de lugar, el radar pierde ese dato pero no se cae.
+    """
+    inst = _sub(it, "institucion") or _sub(it, "comprador")
+    fechas = _sub(it, "fechas")
+    montos = _sub(it, "montos")
+    resumen = _sub(it, "resumen")
+
+    # monto_disponible_clp ya viene convertido; se prefiere sobre el bruto.
+    monto = (_primero(montos, "monto_disponible_clp", "monto_disponible")
+             or _primero(it, "monto_disponible", "monto", "presupuesto"))
+
     return {
         "codigo": _codigo(it),
-        "nombre": str(_primero(it, "nombre", "titulo", "descripcion", "Nombre") or "").strip(),
+        "nombre": str(_primero(it, "nombre", "titulo", "descripcion") or "").strip(),
         "organismo": str(_primero(inst, "organismo_comprador", "nombre", "razon_social")
-                         or _primero(it, "organismo_comprador", "organismo") or "").strip(),
+                         or "").strip(),
         "unidad": str(_primero(inst, "unidad_compra", "unidad") or "").strip(),
-        "region": str(_primero(inst, "nombre_region", "region")
-                      or _primero(it, "nombre_region", "region") or "").strip(),
-        "monto_bruto": _primero(it, "monto_disponible", "monto", "montoDisponible",
-                                "presupuesto", "monto_estimado"),
-        "moneda": str(_primero(it, "moneda", "Moneda") or "CLP"),
-        "fecha_publicacion": _primero(it, "fecha_publicacion", "fechaPublicacion",
-                                      "fecha_inicio"),
-        "fecha_cierre": _primero(it, "fecha_cierre", "fechaCierre", "fecha_termino"),
-        "cotizaciones": _primero(it, "cantidad_cotizaciones", "cotizaciones_enviadas",
-                                 "total_cotizaciones"),
+        "region": str(_primero(inst, "nombre_region", "region") or "").strip(),
+        "monto_bruto": monto,
+        "moneda": str(_primero(montos, "moneda") or _primero(it, "moneda") or "CLP"),
+        "fecha_publicacion": _primero(fechas, "fecha_publicacion", "fecha_inicio")
+                             or _primero(it, "fecha_publicacion"),
+        "fecha_cierre": _primero(fechas, "fecha_cierre", "fecha_termino")
+                        or _primero(it, "fecha_cierre"),
+        "cotizaciones": _primero(resumen, "total_ofertas_recibidas",
+                                 "total_cotizaciones", "cantidad_cotizaciones"),
         "_crudo": it,
     }
 
