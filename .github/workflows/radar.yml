@@ -2,8 +2,14 @@ name: Radar Mercado Publico
 
 on:
   schedule:
-    - cron: "0 9 * * 1-5"
+    - cron: "7 9 * * 1-5"
+    - cron: "7 12 * * 1-5"
   workflow_dispatch:
+    inputs:
+      diagnostico:
+        description: "Solo diagnosticar la API de Compra Agil (no manda correo)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -11,8 +17,10 @@ permissions:
 jobs:
   radar:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     env:
       MAIL_TO: ${{ secrets.MAIL_TO }}
+      DIAG: ${{ github.event.inputs.diagnostico }}
     steps:
       - uses: actions/checkout@v4
 
@@ -22,7 +30,14 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Diagnostico Compra Agil
+        if: env.DIAG == 'true'
+        env:
+          MP_TICKET: ${{ secrets.MP_TICKET }}
+        run: python probar_compraagil.py
+
       - name: Recuperar cache de fichas
+        if: env.DIAG != 'true'
         uses: actions/cache@v4
         with:
           path: data/cache
@@ -30,31 +45,17 @@ jobs:
           restore-keys: fichas-
 
       - name: Ejecutar radar
+        if: env.DIAG != 'true'
         env:
           MP_TICKET: ${{ secrets.MP_TICKET }}
         run: python radar.py
 
-      - name: Publicar resultados
-        run: |
-          git config user.name  "radar-bot"
-          git config user.email "radar-bot@users.noreply.github.com"
-          git add data/latest.json data/informe.html data/vistos.json data/historial
-          git diff --staged --quiet || git commit -m "radar $(date -u +%F)"
-          git push
-
-      - name: Guardar informe descargable
-        uses: actions/upload-artifact@v4
-        with:
-          name: informe-${{ github.run_id }}
-          path: data/informe.html
-          retention-days: 30
-
       - name: Preparar correo
-        if: env.MAIL_TO != ''
+        if: env.DIAG != 'true' && env.MAIL_TO != ''
         run: python armar_correo.py
 
       - name: Enviar informe por correo
-        if: env.MAIL_TO != '' && hashFiles('correo.html') != ''
+        if: env.DIAG != 'true' && env.MAIL_TO != '' && hashFiles('correo.html') != ''
         uses: dawidd6/action-send-mail@v3
         with:
           server_address: smtp.gmail.com
@@ -69,3 +70,26 @@ jobs:
           html_body: file://correo.html
           attachments: data/informe.html
           convert_markdown: false
+
+      - name: Marcar correo enviado
+        if: env.DIAG != 'true' && env.MAIL_TO != '' && hashFiles('correo.html') != ''
+        run: date -u +%F > data/ultimo_correo.txt
+
+      - name: Publicar resultados
+        if: env.DIAG != 'true'
+        run: |
+          git config user.name  "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data/latest.json data/informe.html data/vistos.json \
+                  data/historial data/ultimo_correo.txt || true
+          git diff --staged --quiet || git commit -m "radar $(date -u +%F)"
+          git pull --rebase --autostash || true
+          git push
+
+      - name: Guardar informe descargable
+        if: env.DIAG != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: informe-${{ github.run_id }}
+          path: data/informe.html
+          retention-days: 30
