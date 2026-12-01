@@ -19,6 +19,8 @@ import os
 import sys
 from pathlib import Path
 
+import time
+
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -100,6 +102,9 @@ if isinstance(js, dict):
         if isinstance(js.get(k), dict):
             print(f"    {k}: {js[k]}")
 
+pl = js.get("payload") if isinstance(js, dict) else None
+print(f"    payload: {type(pl).__name__}"
+      + (f" con claves {list(pl.keys())}" if isinstance(pl, dict) else ""))
 items = ca._items(js)
 print(f"    elementos detectados en la página: {len(items)}")
 if not items:
@@ -117,7 +122,9 @@ norm = ca.normaliza_item(items[0])
 for k, v in norm.items():
     if k != "_crudo":
         print(f"    {k:<20} {v}")
-vacios = [k for k, v in norm.items() if k != "_crudo" and not v]
+# Ojo: 0 es un valor legítimo (cero cotizaciones recibidas). Solo None y ""
+# cuentan como campo que no se pudo leer.
+vacios = [k for k, v in norm.items() if k != "_crudo" and v in (None, "")]
 if vacios:
     print(f"    !! campos que quedaron vacíos: {vacios}")
     print("       (hay que ajustar normaliza_item con los nombres reales de [3])")
@@ -127,6 +134,7 @@ print("\n[5] Volumen por región (una página por región)")
 total = 0
 for region in (1, 5, 8, 13):
     try:
+        time.sleep(1.2)          # la API frena si se le consulta sin pausa
         rr = s.get(ca.BASE, params={"estado": "publicada", "tamano_pagina": 10,
                                     "numero_pagina": 1, "region": region}, timeout=60)
         j = rr.json() if rr.status_code == 200 else {}
@@ -137,7 +145,7 @@ for region in (1, 5, 8, 13):
             total += tot
     except Exception as e:
         print(f"    región {region:>2}: falló ({type(e).__name__})")
-import time; time.sleep(1)
+time.sleep(1.2)
 
 # ---- 6. Detalle ----
 cod = ca._codigo(items[0])
