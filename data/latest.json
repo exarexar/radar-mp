@@ -1,271 +1,176 @@
 {
-  "generado": "2026-12-01 17:32",
-  "fecha": "2026-12-01",
+  "generado": "2026-12-03 08:22",
+  "fecha": "2026-12-03",
   "horizonte": 20,
-  "fecha_hasta": "2026-12-31",
+  "fecha_hasta": "2027-01-05",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 4559,
-    "detalles_consultados": 414,
+    "activas_revisadas": 4703,
+    "detalles_consultados": 435,
     "nuevas": 5,
-    "por_cerrar": 8,
-    "compra_agil": 7,
-    "compra_agil_estado": "8470 publicadas revisadas, 177 consultas — LISTADO PARCIAL",
-    "llamadas_api": 94,
-    "desde_cache": 362,
-    "consultas_frenadas": 41,
+    "por_cerrar": 20,
+    "compra_agil": 2,
+    "compra_agil_estado": "8727 publicadas revisadas, 183 consultas — LISTADO PARCIAL",
+    "llamadas_api": 104,
+    "desde_cache": 381,
+    "consultas_frenadas": 49,
     "consultas_fallidas": 0
   },
   "alertas": [],
   "nuevas": [
     {
-      "codigo": "948354-168-LR26",
-      "nombre": "ADQUISICIÓN IMPLEMENTACIÓN Y SOPORTE DE PLATAFORMA DE ALMACENAMIENTO DE ALTA DISPONIBILIDAD Y CIBERRESILIENCIA PARA EL HOSPITAL DIPRECA",
-      "organismo": "FONDO HOSPITAL DE LA DIRECCION DE PREVISION DE CARABINEROS DE CHILE",
-      "unidad": "Unidad de Compra de Bienes y Servicios",
-      "tipo": "LR",
-      "cierre": "2026-12-04T16:00:00",
-      "habiles_restantes": 3,
-      "nuevo": true,
-      "visto_desde": "2026-12-01",
-      "monto": "520.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$520.0M contra ~$1M de costo estimado (0.7 meses-persona).",
-        "monto_clp": 520000000,
-        "meses_contrato": null,
-        "esfuerzo_mp": 0.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 9,
-      "razones": [
-        "combinación: «implementacion» + «plataforma»"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=948354-168-LR26",
-      "descripcion": "El Hospital de la Dirección de Previsión de Carabineros de Chile, ubicado en Vital Apoquindo N°1.200, Comuna de Las Condes, Región Metropolitana, en adelante “EL HOSPITAL”, llama a Licitación Pública para la Adquisición, Implementación y Soporte de Plataforma de Almacenamiento de Alta Disponibilidad y Ciberresiliencia, en adelante “EL BIEN”, para el referido Centro Asistencial, cuyas características y requisitos técnicos constan en las Bases Administrativas y Técnicas de esta Licitación con sus respectivos anexos."
-    },
-    {
-      "codigo": "1316747-43-L126",
-      "nombre": "Servicio ERP en la nube con migración de datos",
-      "organismo": "CORPORACION CULTURAL MUNICIPAL DE LOS ANGELES",
-      "unidad": "Departamento de Administración",
+      "codigo": "2658-377-L126",
+      "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
+      "organismo": "I MUNICIPALIDAD DE ANCUD",
+      "unidad": "Municipalidad de Ancud",
       "tipo": "L1",
-      "cierre": "2026-12-07T16:00:00",
-      "habiles_restantes": 4,
+      "cierre": "2026-12-11T15:00:00",
+      "habiles_restantes": 5,
       "nuevo": true,
-      "visto_desde": "2026-12-01",
-      "monto": "149 CLF",
+      "visto_desde": "2026-12-03",
+      "monto": "2.500.000 CLP",
       "precio": {
         "nivel": "amarilla",
         "etiqueta": "margen apretado",
-        "detalle": "$6.1M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
-        "monto_clp": 6086650,
+        "detalle": "$2.5M contra ~$3M de costo estimado (1.7 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 2500000,
         "meses_contrato": null,
-        "esfuerzo_mp": 5.4,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-377-L126",
+      "descripcion": "Servicio que será utilizado para uso Profesional en la elaboración de proyectos."
+    },
+    {
+      "codigo": "1562-97-LE26",
+      "nombre": "LICENCIAS SOFTWARE - DISEÑO DE VENTILACIÓN MINERA",
+      "organismo": "SERVICIO NACIONAL DE GEOLOGIA Y MINERIA",
+      "unidad": "Servicio Nacional de Geología y Minería",
+      "tipo": "LE",
+      "cierre": "2026-12-14T16:00:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-03",
+      "monto": "13.650.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$13.7M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 13650000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1562-97-LE26",
+      "descripcion": "SERNAGEOMIN, requiere adquirir para Subdirección Nacional de Minería el software para diseño de Ventilación Minera teniendo como referencia el software Ventsim Software TOTAL Ventsim DESIGN PREMIUM"
+    },
+    {
+      "codigo": "4956-96-LE26",
+      "nombre": "PLATAFORMA WEB DE MEDIACIÓN CULTURAL – MURALES",
+      "organismo": "I MUNICIPALIDAD DE RENCA",
+      "unidad": "I MUNICIPALIDAD DE RENCA",
+      "tipo": "LE",
+      "cierre": "2026-12-17T15:01:00",
+      "habiles_restantes": 9,
+      "nuevo": true,
+      "visto_desde": "2026-12-03",
+      "monto": "23.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$23.0M contra ~$7M de costo estimado (3.5 meses-persona), $5.8M al mes por 4 meses.",
+        "monto_clp": 23000000,
+        "meses_contrato": 4.0,
+        "esfuerzo_mp": 3.5,
+        "mensual": 5750000
+      },
+      "veredicto": "revisar",
+      "puntaje": 13,
+      "razones": [
+        "«plataforma web» en el título",
+        "«desarrollo e implementacion» en el detalle",
+        "ruido: «capacitacion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4956-96-LE26",
+      "descripcion": "La Municipalidad de Renca requiere contratar el servicio de producción, desarrollo e implementación de una plataforma web de mediación cultural y territorial asociada al patrimonio muralista de la comuna. El servicio comprende 55 fichas georreferenciadas, 55 experiencias de realidad aumentada WebAR, un minidocumental, dos audioguías, fabricación e instalación de 55 placas informativas con códigos QR, capacitación, transferencia tecnológica y soporte posterior, conforme a las Bases Administrativas Especiales y Bases Técnicas aprobadas por Decreto Alcalaldicio N.º 2916, de fecha 1 de diciembre de 2026."
+    },
+    {
+      "codigo": "3666-19-LP26",
+      "nombre": "Provisión de Software",
+      "organismo": "I MUNICIPALIDAD DE TIL TIL",
+      "unidad": "Secretaria Comunal Planificacion",
+      "tipo": "LP",
+      "cierre": "2026-12-22T12:00:00",
+      "habiles_restantes": 12,
+      "nuevo": true,
+      "visto_desde": "2026-12-03",
+      "monto": "80.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$80.0M contra ~$15M de costo estimado (7.7 meses-persona), $2.2M al mes por 36 meses.",
+        "monto_clp": 80000000,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
+        "mensual": 2222222
+      },
+      "veredicto": "revisar",
+      "puntaje": 11,
+      "razones": [
+        "rubro ONU 43231603",
+        "«mantencion de software» en el detalle",
+        "«software» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3666-19-LP26",
+      "descripcion": "La presente licitación pública tiene por objeto contratar los servicios de provisión, arriendo y mantención de software, soporte computacional y soporte técnico en terreno para la Ilustre Municipalidad de Tiltil, orientados principalmente a la gestión y continuidad operacional de los procesos administrativos, financieros y de recaudación de la Dirección de Administración y Finanzas DAF."
+    },
+    {
+      "codigo": "3759-69-LR26",
+      "nombre": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV.",
+      "organismo": "Ilustre Municipalidad de Yerbas Buenas",
+      "unidad": "Ilustre Municipalidad de Yerbas Buenas",
+      "tipo": "LR",
+      "cierre": "2027-01-04T15:01:00",
+      "habiles_restantes": 19,
+      "nuevo": true,
+      "visto_desde": "2026-12-03",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~6.3 meses-persona, o sea del orden de $13M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 6.3,
         "mensual": null
       },
       "veredicto": "revisar",
       "puntaje": 10,
       "razones": [
-        "rubro ONU 43231602",
-        "«erp» en el título",
-        "«sistema de gestion» en el detalle",
+        "rubro ONU 43231503",
         "«software» en el detalle",
-        "ruido: «capacitacion»"
+        "«software de gestion» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1316747-43-L126",
-      "descripcion": "La Corporación Cultural Municipal de Los Ángeles es una entidad de derecho privado sin fines de lucro, financiada principalmente mediante subvención municipal anual. Para su gestión administrativa, contable, financiera y de personas requiere contar con un sistema de gestión empresarial ERP integrado, en modalidad nube, que cubra contabilidad, tesorería, compras y abastecimiento, ventas y facturación electrónica, honorarios, inventario, activo fijo, remuneraciones y recursos humanos y firma electrónica de documentos laborales."
-    },
-    {
-      "codigo": "1213444-29-LE26",
-      "nombre": "SISTEMA DE INFORMACIÓN CONTABLE INTEGRADO",
-      "organismo": "CORP MUNICIPAL SAN FERNANDO PARA LA ATENCION MENORES Y LAS A DE E Y S",
-      "unidad": "Adquisiciones",
-      "tipo": "LE",
-      "cierre": "2026-12-11T15:00:00",
-      "habiles_restantes": 7,
-      "nuevo": true,
-      "visto_desde": "2026-12-01",
-      "monto": "38.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$38.0M contra ~$8M de costo estimado (3.9 meses-persona), $3.2M al mes por 12 meses.",
-        "monto_clp": 38000000,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 3.9,
-        "mensual": 3166667
-      },
-      "veredicto": "revisar",
-      "puntaje": 13,
-      "razones": [
-        "rubro ONU 43231605",
-        "«software» en el detalle",
-        "«sistema de informacion» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1213444-29-LE26",
-      "descripcion": "Las presentes Bases Administrativas tienen por objeto regular el llamado a Propuesta Pública para adquirir el SERVICIO DE SISTEMA DE INFORMACIÓN CONTABLE INTEGRADO, a requerimientos de la misma entidad, la que se singulariza en las Bases Administrativas y en las Bases Técnicas de la Propuesta."
-    },
-    {
-      "codigo": "1456841-4-LP26",
-      "nombre": "SERVICIO INTEGRAL CLOUD Y HOSTING SLEP TALAGANTE",
-      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
-      "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
-      "tipo": "LP",
-      "cierre": "2026-12-14T15:30:00",
-      "habiles_restantes": 8,
-      "nuevo": true,
-      "visto_desde": "2026-12-01",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~11.5 meses-persona, o sea del orden de $23M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 36.0,
-        "esfuerzo_mp": 11.5,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 22,
-      "razones": [
-        "rubro ONU 81112105",
-        "«plataforma web» en el detalle",
-        "«ciberseguridad» en el detalle",
-        "«hosting» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1456841-4-LP26",
-      "descripcion": "Servicio integral de nube y alojamiento web administrado para el SLEP Talagante, por 36 meses: alojamiento, administración, operación, seguridad, respaldo y continuidad de sitios web, aplicaciones y bases de datos institucionales; Plataforma Web Multisitio para los establecimientos; Plataforma SIMPLE con al menos dos procesos; y ciberseguridad gestionada"
-    },
-    {
-      "codigo": "885-112-LP26",
-      "nombre": "Implementación y soporte nueva plataforma de aprendizaje virtual LMS de código cerrado para la CGR",
-      "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
-      "unidad": "Contraloría General de la República",
-      "tipo": "LP",
-      "cierre": "2026-12-14T16:00:00",
-      "habiles_restantes": 8,
-      "nuevo": true,
-      "visto_desde": "2026-12-01",
-      "monto": "360.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$360.0M contra ~$20M de costo estimado (10.2 meses-persona), $11.6M al mes por 31 meses.",
-        "monto_clp": 360000000,
-        "meses_contrato": 31.0,
-        "esfuerzo_mp": 10.2,
-        "mensual": 11612903
-      },
-      "veredicto": "revisar",
-      "puntaje": 9,
-      "razones": [
-        "rubro ONU 43232502",
-        "«sistema de gestion» en el detalle",
-        "«software» en el detalle",
-        "combinación: «implementacion» + «plataforma»",
-        "ruido: «computador»"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=885-112-LP26",
-      "descripcion": "Servicios de una nueva plataforma de Sistema de Gestión del Aprendizaje Virtual (LMS) de código cerrado, incluyendo el soporte técnico especializado y migración de la actual plataforma de aprendizaje virtual de la institución, por un período de 36 meses."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3759-69-LR26",
+      "descripcion": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV."
     }
   ],
   "por_cerrar": [
-    {
-      "codigo": "4023-33-LE26",
-      "nombre": "Sistema Gestión Documental Municipal Putre",
-      "organismo": "ILUSTRE MUNICIPALIDAD DE PUTRE",
-      "unidad": "Secoplac",
-      "tipo": "LE",
-      "cierre": "2026-12-02T16:16:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-11-20",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~2.8 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": null,
-        "esfuerzo_mp": 2.8,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 17,
-      "razones": [
-        "rubro ONU 81111505",
-        "«programacion» en el detalle",
-        "«sistema de gestion» en el detalle",
-        "«gestion documental» en el título",
-        "ruido: «capacitacion»"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4023-33-LE26",
-      "descripcion": "Contratar una consultoría especializada para el diseño, desarrollo, implementación y puesta en marcha de un Sistema de Gestión Documental Municipal, incluyendo la capacitación de los funcionarios, con la finalidad de modernizar y optimizar los procesos administrativos internos, fortaleciendo la trazabilidad documental, los flujos de trabajo y el seguimiento de los tiempos de tramitación de la Ilustre Municipalidad de Putre, conforme a las Bases Administrativas Generales y Bases Técnicas de la licitación."
-    },
-    {
-      "codigo": "889473-73-B226",
-      "nombre": "SC 6506 - 8599 Levan. Inventario y Sistema de Gest",
-      "organismo": "UNIVERSIDAD DE O'HIGGINS",
-      "unidad": "UNIVERSIDAD DE O'HIGGINS",
-      "tipo": "B2",
-      "cierre": "2026-12-02T16:00:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-11-12",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~1.7 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": null,
-        "esfuerzo_mp": 1.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 13,
-      "razones": [
-        "rubro ONU 43231508",
-        "«implementacion de sistema» en el detalle",
-        "«sistema de gestion» en el detalle",
-        "«software» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=889473-73-B226",
-      "descripcion": "El presente proceso de licitación tiene por objeto realizar el levantamiento de inventario de todos los bienes existentes en las distintas dependencias de la universidad, incorporando dicha información a un software que nos permita gestionar estos activos de manera integral. Esto incluye las funciones de altas de activo, asignaciones, traspasos, bajas y otras operaciones necesarias para la administración del inventario institucional. Asimismo, el sistema deberá permitir él envió de información contable para su integración y utilización en la contabilidad institucional."
-    },
-    {
-      "codigo": "4469-250-L126",
-      "nombre": "SC 41019 (JRA) - ADQ TARJETAS DE SOFTWARE DE REALIDAD AUMENTADA PARA DESARROLLO DE PROYECTO EDUCATIVO UPA 2495",
-      "organismo": "UNIVERSIDAD DE PLAYA ANCHA DE CIENCIAS DE LA EDUCACION",
-      "unidad": "ADQUISICIONES",
-      "tipo": "L1",
-      "cierre": "2026-12-02T10:00:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-11-23",
-      "monto": "2.100.000 CLP",
-      "precio": {
-        "nivel": "amarilla",
-        "etiqueta": "margen apretado",
-        "detalle": "$2.1M contra ~$3M de costo estimado (1.7 meses-persona). Se puede, pero sin espacio para imprevistos.",
-        "monto_clp": 2100000,
-        "meses_contrato": null,
-        "esfuerzo_mp": 1.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 10,
-      "razones": [
-        "rubro ONU 43232106",
-        "«software» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4469-250-L126",
-      "descripcion": "SC 41019 (JRA) - ADQ TARJETAS DE SOFTWARE DE REALIDAD AUMENTADA PARA DESARROLLO DE PROYECTO EDUCATIVO UPA 2495. ART. 38 SEGÚN LEY 21094 DE UNIVERSIDADES ESTATALES."
-    },
     {
       "codigo": "1590-10-L126",
       "nombre": "DISEÑO Y DESARROLLO DE UN PRODUCTO DIGITAL PARA LA GESTIÓN Y SEGUIMIENTO DE COMPROMISOS INSTITUCIONALES, CON APOYO DE INTELIGENCIA ARTIFICIAL",
@@ -273,7 +178,7 @@
       "unidad": "Subsecretaría de Agricultura",
       "tipo": "L1",
       "cierre": "2026-12-03T15:01:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 0,
       "nuevo": false,
       "visto_desde": "2026-11-24",
       "monto": "7.000.000 CLP",
@@ -302,7 +207,7 @@
       "unidad": "Servicio de Salud del Maule",
       "tipo": "L1",
       "cierre": "2026-12-03T15:00:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 0,
       "nuevo": false,
       "visto_desde": "2026-11-25",
       "monto": "3.000.000 CLP",
@@ -333,7 +238,7 @@
       "unidad": "Municipalidad de Pucon",
       "tipo": "L1",
       "cierre": "2026-12-03T19:10:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 0,
       "nuevo": false,
       "visto_desde": "2026-11-30",
       "monto": "6.000.000 CLP",
@@ -364,7 +269,7 @@
       "unidad": "SECPLAN",
       "tipo": "LR",
       "cierre": "2026-12-03T14:00:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 0,
       "nuevo": false,
       "visto_desde": "2026-11-05",
       "monto": "no informado",
@@ -389,148 +294,96 @@
       "descripcion": "El objetivo del servicio licitado es el arriendo de una solución computacional lntegral\r\npara la llustre Municipalidad de Santiago, considerando la exteinalización de los\r\nservicios de administración y manejo de datos, contemplando la respectiva plataforma\r\ntecnológica. Lo anterior, destinado a responder a los requerimientos de información que\r\nplantea el ejercicio de las funciones municipales.\r\nEsta licitación también incluye el servicio de migración de los datos municipales, de\r\nmanera de garantizar la operación normal e histórica de los sistemas. Esta migración\r\nestará a cargo de la empresa adjudicataria de la licitación. Las empresas oferentes\r\ndeberán presentar en su propuesta y plan de trabajo por cada sistema, la forma de\r\nmigrar. los problemas presentados, procedimiento uiilizado, detalle de la información\r\ntraspasada y la no traspasada y toda aquella documentación que permita un"
     },
     {
-      "codigo": "1057898-85-LR26",
-      "nombre": "ADQUISICIÓN DE SOFTWARES HIS-ESB-BI Y ERP PARA EL NUEVO HOSPITAL REGIONAL DE ÑUBLE",
-      "organismo": "SERVICIO DE SALUD NUBLE",
-      "unidad": "Activos Fijos",
-      "tipo": "LR",
-      "cierre": "2026-12-03T17:00:00",
-      "habiles_restantes": 2,
+      "codigo": "1561172-4-L126",
+      "nombre": "DISEÑO E IMPLEMENTACION DE ARQUITECTURA BÁSICA PARA EL DESARROLLO DE UN SISTEMA DE FISCALIZACIÓN PESQUERA QUE INCORPORE INTELIGENCIA ARTIFICIAL, BACKEND Y UNA SOLUCIÓN DIGITAL",
+      "organismo": "SERV NACIONAL DE PESCA",
+      "unidad": "IV Sernapesca Coquimbo Cuenta Extrapresupuestaria",
+      "tipo": "L1",
+      "cierre": "2026-12-04T16:04:00",
+      "habiles_restantes": 1,
       "nuevo": false,
-      "visto_desde": "2026-10-26",
-      "monto": "19.373.825.000 CLP",
+      "visto_desde": "2026-11-25",
+      "monto": "5.000.000 CLP",
+      "precio": {
+        "nivel": "amarilla",
+        "etiqueta": "margen apretado",
+        "detalle": "$5.0M contra ~$6M de costo estimado (2.8 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 5000000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 2.8,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 34,
+      "razones": [
+        "rubro ONU 43232407",
+        "«aplicacion movil» en el detalle",
+        "«plataforma web» en el detalle",
+        "«backend» en el título",
+        "«software» en el detalle",
+        "combinación: «desarrollo» + «sistema»"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1561172-4-L126",
+      "descripcion": "DISEÑO E IMPLEMENTACION DE ARQUITECTURA BÁSICA PARA EL DESARROLLO DE UN SISTEMA DE FISCALIZACIÓN PESQUERA QUE INCORPORE INTELIGENCIA ARTIFICIAL, BACKEND Y UNA SOLUCIÓN DIGITAL (PLATAFORMA WEB, APLICACIÓN MÓVIEL U OTRA HERRAMIENTA DIGITAL) PARA LA SUPERVICIÓN, CONTROL Y VERIFICACIÓN DEL CUMPLIMIENTO NORMATIVO DE MANERA EFICIENTE Y AUTOMATIZADA PARA EL SERVICIO NACIONAL DE PESCA Y ACUICULTURA REGIÓN DE COQUIMBO"
+    },
+    {
+      "codigo": "1469-406-L126",
+      "nombre": "SERVICIO DE VERIFICACIÓN FUNCIONAL Y RECONEXÓN DE INTEGRACIONES EN EL AMBIENTE DE QAS POST COPIA DE MANDANTE PARA ERP SAP DE LA UNIVERSIDAD DE TALCA",
+      "organismo": "UNIVERSIDAD DE TALCA",
+      "unidad": "Universidad de Talca",
+      "tipo": "L1",
+      "cierre": "2026-12-04T18:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-11-24",
+      "monto": "50 CLF",
+      "precio": {
+        "nivel": "amarilla",
+        "etiqueta": "margen apretado",
+        "detalle": "$2.1M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 2073028,
+        "meses_contrato": null,
+        "esfuerzo_mp": 5.4,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 16,
+      "razones": [
+        "rubro ONU 81111507",
+        "«erp» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1469-406-L126",
+      "descripcion": "La Universidad de Talca, realizará una copia de mandante, y requiere realizar una verificación funcional de las integraciones y la reconexion de aquellas que no están operativas, garantizando el correcto funcionamiento del ambiente de SAP QAS."
+    },
+    {
+      "codigo": "744835-19-L126",
+      "nombre": "SERVICIO DE ARRIENDO DE RELOJES CONTROL DE ASISTENCIA, MARCAJE Y SOFTWARE DE GESTIÓN",
+      "organismo": "I MUNICIPALIDAD DE LO ESPEJO",
+      "unidad": "Departamento de Adquisiciones",
+      "tipo": "L1",
+      "cierre": "2026-12-04T16:04:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-11-27",
+      "monto": "7.200.000 CLP",
       "precio": {
         "nivel": "verde",
         "etiqueta": "presupuesto razonable",
-        "detalle": "$19373.8M contra ~$87M de costo estimado (43.4 meses-persona), $201.8M al mes por 96 meses.",
-        "monto_clp": 19373825000,
-        "meses_contrato": 96.0,
-        "esfuerzo_mp": 43.4,
-        "mensual": 201810677
+        "detalle": "$7.2M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 7200000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 11,
-      "razones": [
-        "rubro ONU 43232804",
-        "«erp» en el título",
-        "«software» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057898-85-LR26",
-      "descripcion": "El Servicio de Salud Ñuble requiere efectuar la ADQUISICIÓN DE SOFTWARES HIS-ESB-BI Y ERP PARA EL NUEVO HOSPITAL REGIONAL DE ÑUBLE, de acuerdo a las Bases Administrativas adjuntas y sus respectivos Anexos."
-    }
-  ],
-  "compra_agil": [
-    {
-      "codigo": "1305543-127-COT26",
-      "nombre": "DESARROLLO E IMPLEMENTACION SISTEMA WEB CONTROL DE INVENTARIO Y BODEGA-SSGG",
-      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE MARGA MARGA",
-      "region": "Región de Valparaíso",
-      "cierre": "2026-12-02 15:00",
-      "monto": "7.200.000 CLP",
-      "monto_clp": 7200000,
-      "cotizaciones": 0,
-      "puntaje": 32,
-      "razones": [
-        "«desarrollo e implementacion» en el título",
-        "«sistema web» en el título",
-        "combinación: «desarrollo» + «sistema»"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1305543-127-COT26"
-    },
-    {
-      "codigo": "4704-553-COT26",
-      "nombre": "PLAN ANUAL LICENCIA Y MANTENCION DE SISTEMA INFORMATICO - PROGRAMA MAIS / FORM. 450",
-      "organismo": "I MUNICIPALIDAD DE EL MONTE",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-02 12:00",
-      "monto": "3.700.000 CLP",
-      "monto_clp": 3700000,
-      "cotizaciones": 0,
-      "puntaje": 18,
-      "razones": [
-        "«sistema informatico» en el título",
-        "«mantencion de sistema» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=4704-553-COT26"
-    },
-    {
-      "codigo": "5155-237-COT26",
-      "nombre": "Servicio de Horas de Desarrollo para la Corrección de Informes y Mantención Correctiva del Sistema de Financiamiento de Partidos Políticos (SFPP)",
-      "organismo": "SERVICIO ELECTORAL",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-04 12:00",
-      "monto": "7.000.000 CLP",
-      "monto_clp": 7000000,
-      "cotizaciones": 0,
-      "puntaje": 12,
-      "razones": [
-        "combinación: «desarrollo» + «sistema»"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=5155-237-COT26"
-    },
-    {
-      "codigo": "2281-2191-COT26",
-      "nombre": "CONTRATACIÓN DEL SERVICIO DE APLICACIÓN MÓVIL Y RED SOCIAL DE SEGURIDAD VECINAL PARA LA COMUNA DE VALDIVIA",
-      "organismo": "I MUNICIPALIDAD VALDIVIA",
-      "region": "Región de Los Ríos",
-      "cierre": "2026-12-03 00:12",
-      "monto": "3.800.000 CLP",
-      "monto_clp": 3800000,
-      "cotizaciones": 1,
-      "puntaje": 11,
-      "razones": [
-        "«aplicacion movil» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2281-2191-COT26"
-    },
-    {
-      "codigo": "2777-613-COT26",
-      "nombre": "NP 2861, Farmacia popular solicita Software de gestión, por un periodo de 12 meses.",
-      "organismo": "I MUNICIPALIDAD DE RENGO",
-      "region": "Región del Libertador General Bernardo O´Higgins",
-      "cierre": "2026-12-04 11:00",
-      "monto": "3.500.000 CLP",
-      "monto_clp": 3500000,
-      "cotizaciones": 0,
       "puntaje": 10,
       "razones": [
         "«software» en el título",
         "«software de gestion» en el título"
       ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2777-613-COT26"
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=744835-19-L126",
+      "descripcion": "EL OBJETIVO PRINCIPAL ES LA CONTRATACIÓN DEL SERVICIO DE ARRIENDO DE 8 EQUIPOS DE CONTROL DE ASISTENCIA, MARCAJE Y SUS SOFTWARE DE GESTIÓN MINIMO DE 350 FUNCIONARIOS Y FUNCIONARIAS POR UN MINIMO DE 6 MESES DE LA ILUSTRE MUNICIPALIDAD DE LO ESPEJO."
     },
-    {
-      "codigo": "1230684-31-COT26",
-      "nombre": "CONTRATACIÓN DE PLATAFORMA WEB DE GESTIÓN FINANCIERA Y CONTABLE CON UN USUARIO ADICIONAL",
-      "organismo": "Corporación de Deportes de la Municipalidad de lndependencia",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-04 12:02",
-      "monto": "37 CLF",
-      "monto_clp": 37,
-      "cotizaciones": 2,
-      "puntaje": 10,
-      "razones": [
-        "«plataforma web» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1230684-31-COT26"
-    },
-    {
-      "codigo": "711841-133-COT26",
-      "nombre": "E81912 IMPLEMENTACIÓN Y SOPORTE PLATAFORMA PILOTO",
-      "organismo": "SUBSECRETARIA DE SERVICIOS SOCIALES",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-02 09:00",
-      "monto": "7.200.000 CLP",
-      "monto_clp": 7200000,
-      "cotizaciones": 0,
-      "puntaje": 9,
-      "razones": [
-        "combinación: «implementacion» + «plataforma»"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=711841-133-COT26"
-    }
-  ],
-  "oportunidades": [
     {
       "codigo": "948354-168-LR26",
       "nombre": "ADQUISICIÓN IMPLEMENTACIÓN Y SOPORTE DE PLATAFORMA DE ALMACENAMIENTO DE ALTA DISPONIBILIDAD Y CIBERRESILIENCIA PARA EL HOSPITAL DIPRECA",
@@ -538,8 +391,8 @@
       "unidad": "Unidad de Compra de Bienes y Servicios",
       "tipo": "LR",
       "cierre": "2026-12-04T16:00:00",
-      "habiles_restantes": 3,
-      "nuevo": true,
+      "habiles_restantes": 1,
+      "nuevo": false,
       "visto_desde": "2026-12-01",
       "monto": "520.000.000 CLP",
       "precio": {
@@ -560,21 +413,268 @@
       "descripcion": "El Hospital de la Dirección de Previsión de Carabineros de Chile, ubicado en Vital Apoquindo N°1.200, Comuna de Las Condes, Región Metropolitana, en adelante “EL HOSPITAL”, llama a Licitación Pública para la Adquisición, Implementación y Soporte de Plataforma de Almacenamiento de Alta Disponibilidad y Ciberresiliencia, en adelante “EL BIEN”, para el referido Centro Asistencial, cuyas características y requisitos técnicos constan en las Bases Administrativas y Técnicas de esta Licitación con sus respectivos anexos."
     },
     {
+      "codigo": "1386073-25-LE26",
+      "nombre": "SERVICIO DE RENOVACIÓN INTEGRAL DEL SITIO WEB INSTITUCIONAL DE LA CORPORACIÓN CULTURAL DE LAS CONDES INCLUYENDO DESARROLLO IMPLEMENTACIÓN HOSTING Y MANTENCIÓN",
+      "organismo": "CORP CULTURAL DE LAS CONDES",
+      "unidad": "CORP CULTURAL DE LAS CONDES",
+      "tipo": "LE",
+      "cierre": "2026-12-07T15:30:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-18",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~8.5 meses-persona, o sea del orden de $17M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 8.5,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 42,
+      "razones": [
+        "rubro ONU 43232107",
+        "«plataforma web» en el detalle",
+        "«sitio web» en el título",
+        "«pagina web» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo e implementacion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1386073-25-LE26",
+      "descripcion": "Desarrollar una adecuada arquitectura de la página web, para que sea una plataforma web única e integrada para la Corporación Cultural de Las Condes que refleje su identidad y actividad, incluyendo todas sus sedes y eventos, mejorando la experiencia del usuario y facilitando la compra de entradas, con un diseño moderno, responsivo y accesible. La contratación comprende dos componentes: (1) el desarrollo e implementación del sitio web, y (2) el servicio de mantención, configuración y operación del sitio por 24 meses posteriores a su puesta en producción."
+    },
+    {
+      "codigo": "2345-137-LR26",
+      "nombre": "SERVICIO DE APLICACIÓN MÓVIL DE SEGURIDAD 1402 PARA LA COMUNA DE LAS CONDES",
+      "organismo": "I MUNICIPALIDAD DE LAS CONDES",
+      "unidad": "I MUNICIPALIDAD DE LAS CONDES",
+      "tipo": "LR",
+      "cierre": "2026-12-07T15:01:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-10-19",
+      "monto": "504.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$504.0M contra ~$29M de costo estimado (14.5 meses-persona), $10.5M al mes por 48 meses.",
+        "monto_clp": 504000000,
+        "meses_contrato": 48.0,
+        "esfuerzo_mp": 14.5,
+        "mensual": 10500000
+      },
+      "veredicto": "go",
+      "puntaje": 27,
+      "razones": [
+        "rubro ONU 81112105",
+        "«aplicacion movil» en el título",
+        "«desarrollo e implementacion» en el detalle",
+        "«hosting» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2345-137-LR26",
+      "descripcion": "La presente licitación tiene por objetivo contratar el “SERVICIO DE APLICACIÓN MÓVIL DE SEGURIDAD 1402 PARA LA COMUNA DE LAS CONDES”, por un periodo de 48 meses, para proporcionar a la Municipalidad los siguientes servicios: \r\na)\tServicio de desarrollo o adaptación e implementación de una aplicación móvil para reporte de eventos de seguridad y emergencia.\r\nb)\tServicio de desarrollo o adaptación e implementación de un sistema en ambiente web para la administración y gestión de eventos de seguridad y emergencia. \r\nc)\tServicio de desarrollo e implementación de API’s para integración con sistemas municipales.\r\nd)\tServicio de mantenimiento preventivo y correctivo para aplicación móvil y sistema en ambiente web de seguridad y emergencia y API´s de integración\r\n"
+    },
+    {
+      "codigo": "2483-279-LE26",
+      "nombre": "“SERVICIO HOSTING SITIO WEB MUNICIPAL DE QUILICURA DESARROLLO REDISEÑO HEADLESS”",
+      "organismo": "I MUNICIPALIDAD DE QUILICURA",
+      "unidad": "DEPARTAMENTO COMPRAS PÚBLICAS",
+      "tipo": "LE",
+      "cierre": "2026-12-07T15:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-25",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~5.3 meses-persona, o sea del orden de $11M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 5.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 26,
+      "razones": [
+        "rubro ONU 81112105",
+        "«sitio web» en el título",
+        "«hosting» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2483-279-LE26",
+      "descripcion": "“SERVICIO HOSTING SITIO WEB MUNICIPAL DE QUILICURA DESARROLLO, REDISEÑO HEADLESS”\r\nDECRETO ALCALDICIO E. Nº4593 APRUEBA BASES "
+    },
+    {
+      "codigo": "1057402-209-LS26",
+      "nombre": "Contratación de Servicios Especializados para el Desarrollo de Sistemas Informáticos del Hospital Clínico de Magallanes",
+      "organismo": "HOSPITAL CLINICO DE MAGALLANES DR. LAUTARO NAVARRO AVARIA",
+      "unidad": "Bienes y Servicios",
+      "tipo": "LS",
+      "cierre": "2026-12-08T18:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-26",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~6.3 meses-persona, o sea del orden de $13M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 6.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 21,
+      "razones": [
+        "«integracion de sistemas» en el detalle",
+        "«desarrollo e implementacion» en el detalle",
+        "combinación: «desarrollo» + «sistemas»"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057402-209-LS26",
+      "descripcion": "Seleccionar y contratar, mediante un procedimiento competitivo, transparente y sujeto a criterios objetivos de evaluación, la prestación de servicios especializados de desarrollo de sistemas informáticos para el Hospital Clínico de Magallanes “Dr. Lautaro Navarro Avaria”. La contratación comprende tres prestaciones profesionales durante el período comprendido entre el 1 de enero de 2027 y el 31 de diciembre de 2028, con sujeción a la disponibilidad presupuestaria, a las condiciones establecidas en estas Bases Administrativas y Técnicas y a las obligaciones de continuidad, confidencialidad y seguridad de la información."
+    },
+    {
+      "codigo": "5155-36-LR26",
+      "nombre": "547 - Contratación sistema de gestión de personas para el Servicio Electoral",
+      "organismo": "SERVICIO ELECTORAL",
+      "unidad": "Unidad de Adquisiciones",
+      "tipo": "LR",
+      "cierre": "2026-12-07T15:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-02",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~14.5 meses-persona, o sea del orden de $29M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 48.0,
+        "esfuerzo_mp": 14.5,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 16,
+      "razones": [
+        "rubro ONU 43231511",
+        "«implementacion de sistema» en el detalle",
+        "«sistema de gestion» en el título",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5155-36-LR26",
+      "descripcion": "El Servicio Electoral requiere avanzar en la modernización de su gestión del capital humano mediante la contratación e implementación de un Sistema Integral de Gestión de Personas, provisto bajo la modalidad Software como Servicio (SaaS).\r\nEl objetivo de esta licitación es contratar la suscripción, habilitación, implementación, soporte y operación de un Sistema Integral de Gestión de Personas en modalidad SaaS, que permita modernizar los procesos de la División de Desarrollo de Personas del SERVEL, optimizar la eficiencia operativa institucional y garantizar el debido cumplimiento de la normativa aplicable al sector público en materia de gestión de recursos humanos, seguridad de la información y administración tecnológica.\r\nLa participación en el proceso de licitación implica la aceptación, por parte de los proponentes, de todos y cada uno de los términos y disposiciones contenidas en la"
+    },
+    {
+      "codigo": "5190-31-LE26",
+      "nombre": "ÁREA PERSONAL - SOFTWARE DE GESTION DEL PERSONAL",
+      "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
+      "unidad": "JENABIEN",
+      "tipo": "LE",
+      "cierre": "2026-12-07T17:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-26",
+      "monto": "25.500.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$25.5M contra ~$13M de costo estimado (6.3 meses-persona), $1.1M al mes por 24 meses.",
+        "monto_clp": 25500000,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 6.3,
+        "mensual": 1062500
+      },
+      "veredicto": "revisar",
+      "puntaje": 16,
+      "razones": [
+        "rubro ONU 43231505",
+        "«software» en el título",
+        "«software de gestion» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5190-31-LE26",
+      "descripcion": "Procurar la contratación del servicio de software financiero de emisión de documentos tributarios electrónicos para el Departamento de Contabilidad y Finanzas, dependiente de la Jefatura Nacional de Bienestar y Calidad de Vida."
+    },
+    {
+      "codigo": "1422825-33-LP26",
+      "nombre": "CONTRATO DE ARRENDAMIENTO DE SISTEMA DE GESTION DE TURNOS PARA EL HOSPITAL CARLOS VAN BUREN",
+      "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUREN",
+      "unidad": "Operaciones",
+      "tipo": "LP",
+      "cierre": "2026-12-07T16:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-16",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~11.5 meses-persona, o sea del orden de $23M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 11.5,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 15,
+      "razones": [
+        "rubro ONU 43231505",
+        "«sistema de gestion» en el título",
+        "«software» en el detalle",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1422825-33-LP26",
+      "descripcion": "La necesidad del Hospital Carlos Van Buren de llamar a Licitación Pública a través del portal Mercado Público, para contratar el servicio de arrendamiento de sistema de Control de Turnos para el Hospital Carlos Van Buren por un período de 36 meses corridos"
+    },
+    {
+      "codigo": "4134-51-LE26",
+      "nombre": "CONT. DE MANTENCION SOFTWARE Y GESTION DE DATOS",
+      "organismo": "ILUSTRE MUNICIPALIDAD  DE SAGRADA FAMILIA",
+      "unidad": "ADMINISTRACION Y FINANZAS - ADQUISICIONES",
+      "tipo": "LE",
+      "cierre": "2026-12-07T15:22:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-23",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~2.9 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231601",
+        "«base de datos» en el detalle",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4134-51-LE26",
+      "descripcion": "La presente licitación tiene por objeto contratar el Servicio de Mantención y Soporte de Software de Gestión Municipal para la Ilustre Municipalidad de Sagrada Familia, y servicios traspasados, con la finalidad de garantizar la continuidad operativa, el correcto funcionamiento, la actualización y el soporte técnico de los sistemas informáticos utilizados por las distintas unidades municipales, incluyendo las áreas de Administración Municipal, Educación y Salud."
+    },
+    {
       "codigo": "1316747-43-L126",
       "nombre": "Servicio ERP en la nube con migración de datos",
       "organismo": "CORPORACION CULTURAL MUNICIPAL DE LOS ANGELES",
       "unidad": "Departamento de Administración",
       "tipo": "L1",
       "cierre": "2026-12-07T16:00:00",
-      "habiles_restantes": 4,
-      "nuevo": true,
+      "habiles_restantes": 2,
+      "nuevo": false,
       "visto_desde": "2026-12-01",
       "monto": "149 CLF",
       "precio": {
         "nivel": "amarilla",
         "etiqueta": "margen apretado",
-        "detalle": "$6.1M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
-        "monto_clp": 6086650,
+        "detalle": "$6.2M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 6177623,
         "meses_contrato": null,
         "esfuerzo_mp": 5.4,
         "mensual": null
@@ -592,97 +692,277 @@
       "descripcion": "La Corporación Cultural Municipal de Los Ángeles es una entidad de derecho privado sin fines de lucro, financiada principalmente mediante subvención municipal anual. Para su gestión administrativa, contable, financiera y de personas requiere contar con un sistema de gestión empresarial ERP integrado, en modalidad nube, que cubra contabilidad, tesorería, compras y abastecimiento, ventas y facturación electrónica, honorarios, inventario, activo fijo, remuneraciones y recursos humanos y firma electrónica de documentos laborales."
     },
     {
-      "codigo": "1213444-29-LE26",
-      "nombre": "SISTEMA DE INFORMACIÓN CONTABLE INTEGRADO",
-      "organismo": "CORP MUNICIPAL SAN FERNANDO PARA LA ATENCION MENORES Y LAS A DE E Y S",
-      "unidad": "Adquisiciones",
-      "tipo": "LE",
-      "cierre": "2026-12-11T15:00:00",
-      "habiles_restantes": 7,
-      "nuevo": true,
-      "visto_desde": "2026-12-01",
-      "monto": "38.000.000 CLP",
+      "codigo": "1658-286-B226",
+      "nombre": "Propuesta Privada 32-2026 “CONTRATO DE SUMINISTRO PARA ADQUISICIÓN DE EQUIPOS INFORMÁTICOS”",
+      "organismo": "I MUNICIPALIDAD DE TEMUCO",
+      "unidad": "I MUNICIPALIDAD DE TEMUCO",
+      "tipo": "B2",
+      "cierre": "2026-12-07T18:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-17",
+      "monto": "20.000.000 CLP",
       "precio": {
         "nivel": "verde",
         "etiqueta": "presupuesto razonable",
-        "detalle": "$38.0M contra ~$8M de costo estimado (3.9 meses-persona), $3.2M al mes por 12 meses.",
-        "monto_clp": 38000000,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 3.9,
-        "mensual": 3166667
+        "detalle": "$20.0M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 20000000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 13,
+      "puntaje": 10,
       "razones": [
-        "rubro ONU 43231605",
+        "rubro ONU 43231512",
         "«software» en el detalle",
-        "«sistema de informacion» en el título"
+        "«software de gestion» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1213444-29-LE26",
-      "descripcion": "Las presentes Bases Administrativas tienen por objeto regular el llamado a Propuesta Pública para adquirir el SERVICIO DE SISTEMA DE INFORMACIÓN CONTABLE INTEGRADO, a requerimientos de la misma entidad, la que se singulariza en las Bases Administrativas y en las Bases Técnicas de la Propuesta."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1658-286-B226",
+      "descripcion": "Propuesta Privada 32-2026 “CONTRATO DE SUMINISTRO PARA ADQUISICIÓN DE EQUIPOS INFORMÁTICOS”"
     },
     {
-      "codigo": "1456841-4-LP26",
-      "nombre": "SERVICIO INTEGRAL CLOUD Y HOSTING SLEP TALAGANTE",
-      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
-      "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
-      "tipo": "LP",
-      "cierre": "2026-12-14T15:30:00",
-      "habiles_restantes": 8,
-      "nuevo": true,
-      "visto_desde": "2026-12-01",
+      "codigo": "2098-195-LE26",
+      "nombre": "ADQUISICIÓN DE SOFTWARES PARA AUTOCLAVES HRAV",
+      "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+      "unidad": "Hospital Curanilahue",
+      "tipo": "LE",
+      "cierre": "2026-12-07T15:30:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-26",
       "monto": "no informado",
       "precio": {
         "nivel": "sin_monto",
         "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~11.5 meses-persona, o sea del orden de $23M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "detalle": "El organismo no informó presupuesto. Estimo ~1.7 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
         "monto_clp": null,
-        "meses_contrato": 36.0,
-        "esfuerzo_mp": 11.5,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
         "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 22,
+      "puntaje": 10,
       "razones": [
-        "rubro ONU 81112105",
-        "«plataforma web» en el detalle",
-        "«ciberseguridad» en el detalle",
-        "«hosting» en el título"
+        "rubro ONU 81111809"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1456841-4-LP26",
-      "descripcion": "Servicio integral de nube y alojamiento web administrado para el SLEP Talagante, por 36 meses: alojamiento, administración, operación, seguridad, respaldo y continuidad de sitios web, aplicaciones y bases de datos institucionales; Plataforma Web Multisitio para los establecimientos; Plataforma SIMPLE con al menos dos procesos; y ciberseguridad gestionada"
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2098-195-LE26",
+      "descripcion": "Conforme a Ley de Compras Públicas Nº19.886, el reglamento, sus modificaciones y su modernización, el Hospital Dr. Rafael Avaria Valenzuela de Curanilahue a través del Departamento de Abastecimiento y Logística, invita a los oferentes, personas naturales o jurídicas y Uniones Temporales de Proveedores, a participar en la licitación pública para contar con una Empresa externa, que provea de bienes o servicios, para el Hospital de Curanilahue y la red del Servicio de Salud, determinado los requisitos administrativos mínimos para participar en la propuesta y garantizar con este mismo instrumento la calidad y entrega del servicio requerido."
     },
     {
-      "codigo": "885-112-LP26",
-      "nombre": "Implementación y soporte nueva plataforma de aprendizaje virtual LMS de código cerrado para la CGR",
-      "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
-      "unidad": "Contraloría General de la República",
-      "tipo": "LP",
-      "cierre": "2026-12-14T16:00:00",
-      "habiles_restantes": 8,
+      "codigo": "2595-135-LE26",
+      "nombre": "CONTRATACION DE SISTEMA DE RELOJ CONTROL",
+      "organismo": "I MUNICIPALIDAD DE PARRAL",
+      "unidad": "I MUNICIPALIDAD DE PARRAL",
+      "tipo": "LE",
+      "cierre": "2026-12-07T15:35:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-23",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~8.7 meses-persona, o sea del orden de $17M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 8.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43231505",
+        "«software» en el detalle",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2595-135-LE26",
+      "descripcion": "CONTRATACION DE SISTEMA DE RELOJ CONTROL PARA LA I. MUNICIPALIDAD DE PARRAL"
+    }
+  ],
+  "compra_agil": [
+    {
+      "codigo": "721703-176-COT26",
+      "nombre": "SERVICIO DE DESARROLLO DE SOFTWARE PARA EL EDITOR DE INSTRUMENTOS DE EVALUACIÓN",
+      "organismo": "AGENCIA DE CALIDAD DE LA EDUCACION",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-04 16:00",
+      "monto": "7.200.000 CLP",
+      "monto_clp": 7200000,
+      "cotizaciones": 0,
+      "puntaje": 15,
+      "razones": [
+        "«desarrollo de software» en el título",
+        "«software» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=721703-176-COT26"
+    },
+    {
+      "codigo": "623663-93-COT26",
+      "nombre": "Servicio de Desarrollo, Mantenimiento y Soporte Especializado de Plataforma Odoo 16",
+      "organismo": "AGENCIA CHILENA DE EFICIENCIA ENERGETICA",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-07 10:00",
+      "monto": "7.200.000 CLP",
+      "monto_clp": 7200000,
+      "cotizaciones": 0,
+      "puntaje": 12,
+      "razones": [
+        "combinación: «desarrollo» + «plataforma»"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=623663-93-COT26"
+    }
+  ],
+  "oportunidades": [
+    {
+      "codigo": "2658-377-L126",
+      "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
+      "organismo": "I MUNICIPALIDAD DE ANCUD",
+      "unidad": "Municipalidad de Ancud",
+      "tipo": "L1",
+      "cierre": "2026-12-11T15:00:00",
+      "habiles_restantes": 5,
       "nuevo": true,
-      "visto_desde": "2026-12-01",
-      "monto": "360.000.000 CLP",
+      "visto_desde": "2026-12-03",
+      "monto": "2.500.000 CLP",
+      "precio": {
+        "nivel": "amarilla",
+        "etiqueta": "margen apretado",
+        "detalle": "$2.5M contra ~$3M de costo estimado (1.7 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 2500000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-377-L126",
+      "descripcion": "Servicio que será utilizado para uso Profesional en la elaboración de proyectos."
+    },
+    {
+      "codigo": "1562-97-LE26",
+      "nombre": "LICENCIAS SOFTWARE - DISEÑO DE VENTILACIÓN MINERA",
+      "organismo": "SERVICIO NACIONAL DE GEOLOGIA Y MINERIA",
+      "unidad": "Servicio Nacional de Geología y Minería",
+      "tipo": "LE",
+      "cierre": "2026-12-14T16:00:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-03",
+      "monto": "13.650.000 CLP",
       "precio": {
         "nivel": "verde",
         "etiqueta": "presupuesto razonable",
-        "detalle": "$360.0M contra ~$20M de costo estimado (10.2 meses-persona), $11.6M al mes por 31 meses.",
-        "monto_clp": 360000000,
-        "meses_contrato": 31.0,
-        "esfuerzo_mp": 10.2,
-        "mensual": 11612903
+        "detalle": "$13.7M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 13650000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 9,
+      "puntaje": 12,
       "razones": [
-        "rubro ONU 43232502",
-        "«sistema de gestion» en el detalle",
-        "«software» en el detalle",
-        "combinación: «implementacion» + «plataforma»",
-        "ruido: «computador»"
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=885-112-LP26",
-      "descripcion": "Servicios de una nueva plataforma de Sistema de Gestión del Aprendizaje Virtual (LMS) de código cerrado, incluyendo el soporte técnico especializado y migración de la actual plataforma de aprendizaje virtual de la institución, por un período de 36 meses."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1562-97-LE26",
+      "descripcion": "SERNAGEOMIN, requiere adquirir para Subdirección Nacional de Minería el software para diseño de Ventilación Minera teniendo como referencia el software Ventsim Software TOTAL Ventsim DESIGN PREMIUM"
+    },
+    {
+      "codigo": "4956-96-LE26",
+      "nombre": "PLATAFORMA WEB DE MEDIACIÓN CULTURAL – MURALES",
+      "organismo": "I MUNICIPALIDAD DE RENCA",
+      "unidad": "I MUNICIPALIDAD DE RENCA",
+      "tipo": "LE",
+      "cierre": "2026-12-17T15:01:00",
+      "habiles_restantes": 9,
+      "nuevo": true,
+      "visto_desde": "2026-12-03",
+      "monto": "23.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$23.0M contra ~$7M de costo estimado (3.5 meses-persona), $5.8M al mes por 4 meses.",
+        "monto_clp": 23000000,
+        "meses_contrato": 4.0,
+        "esfuerzo_mp": 3.5,
+        "mensual": 5750000
+      },
+      "veredicto": "revisar",
+      "puntaje": 13,
+      "razones": [
+        "«plataforma web» en el título",
+        "«desarrollo e implementacion» en el detalle",
+        "ruido: «capacitacion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4956-96-LE26",
+      "descripcion": "La Municipalidad de Renca requiere contratar el servicio de producción, desarrollo e implementación de una plataforma web de mediación cultural y territorial asociada al patrimonio muralista de la comuna. El servicio comprende 55 fichas georreferenciadas, 55 experiencias de realidad aumentada WebAR, un minidocumental, dos audioguías, fabricación e instalación de 55 placas informativas con códigos QR, capacitación, transferencia tecnológica y soporte posterior, conforme a las Bases Administrativas Especiales y Bases Técnicas aprobadas por Decreto Alcalaldicio N.º 2916, de fecha 1 de diciembre de 2026."
+    },
+    {
+      "codigo": "3666-19-LP26",
+      "nombre": "Provisión de Software",
+      "organismo": "I MUNICIPALIDAD DE TIL TIL",
+      "unidad": "Secretaria Comunal Planificacion",
+      "tipo": "LP",
+      "cierre": "2026-12-22T12:00:00",
+      "habiles_restantes": 12,
+      "nuevo": true,
+      "visto_desde": "2026-12-03",
+      "monto": "80.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$80.0M contra ~$15M de costo estimado (7.7 meses-persona), $2.2M al mes por 36 meses.",
+        "monto_clp": 80000000,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
+        "mensual": 2222222
+      },
+      "veredicto": "revisar",
+      "puntaje": 11,
+      "razones": [
+        "rubro ONU 43231603",
+        "«mantencion de software» en el detalle",
+        "«software» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3666-19-LP26",
+      "descripcion": "La presente licitación pública tiene por objeto contratar los servicios de provisión, arriendo y mantención de software, soporte computacional y soporte técnico en terreno para la Ilustre Municipalidad de Tiltil, orientados principalmente a la gestión y continuidad operacional de los procesos administrativos, financieros y de recaudación de la Dirección de Administración y Finanzas DAF."
+    },
+    {
+      "codigo": "3759-69-LR26",
+      "nombre": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV.",
+      "organismo": "Ilustre Municipalidad de Yerbas Buenas",
+      "unidad": "Ilustre Municipalidad de Yerbas Buenas",
+      "tipo": "LR",
+      "cierre": "2027-01-04T15:01:00",
+      "habiles_restantes": 19,
+      "nuevo": true,
+      "visto_desde": "2026-12-03",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~6.3 meses-persona, o sea del orden de $13M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 6.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43231503",
+        "«software» en el detalle",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3759-69-LR26",
+      "descripcion": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV."
     }
   ]
 }
