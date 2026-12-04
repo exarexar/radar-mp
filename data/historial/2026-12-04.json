@@ -1,119 +1,114 @@
 {
-  "generado": "2026-12-04 14:53",
+  "generado": "2026-12-04 17:40",
   "fecha": "2026-12-04",
   "horizonte": 20,
   "fecha_hasta": "2027-01-06",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 4851,
-    "detalles_consultados": 446,
-    "nuevas": 2,
-    "por_cerrar": 18,
-    "compra_agil": 2,
-    "compra_agil_estado": "8175 publicadas revisadas, 183 consultas",
-    "llamadas_api": 178,
-    "desde_cache": 344,
-    "consultas_frenadas": 75,
-    "consultas_fallidas": 1
+    "activas_revisadas": 4822,
+    "detalles_consultados": 445,
+    "nuevas": 3,
+    "por_cerrar": 15,
+    "compra_agil": 0,
+    "compra_agil_estado": "8074 publicadas revisadas, 169 consultas",
+    "llamadas_api": 66,
+    "desde_cache": 407,
+    "consultas_frenadas": 27,
+    "consultas_fallidas": 0
   },
   "alertas": [],
   "nuevas": [
     {
-      "codigo": "5240-116-LE26",
-      "nombre": "ACTUALIZACIÓN DE SOFTWARE FORENSE",
-      "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS",
-      "unidad": "Direccion de Compras Publicas de Carabineros",
+      "codigo": "1456841-6-LE26",
+      "nombre": "Software de Presupuesto Compras e Inventario SLEP",
+      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
+      "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
       "tipo": "LE",
-      "cierre": "2026-12-18T15:30:00",
-      "habiles_restantes": 9,
+      "cierre": "2026-12-14T15:00:00",
+      "habiles_restantes": 5,
       "nuevo": true,
       "visto_desde": "2026-12-04",
-      "monto": "70.631.757 CLP",
+      "monto": "53.000.000 CLP",
       "precio": {
         "nivel": "verde",
         "etiqueta": "presupuesto razonable",
-        "detalle": "$70.6M contra ~$3M de costo estimado (1.7 meses-persona).",
-        "monto_clp": 70631757,
+        "detalle": "$53.0M contra ~$6M de costo estimado (2.9 meses-persona), $4.4M al mes por 12 meses.",
+        "monto_clp": 53000000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
+        "mensual": 4416667
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43231503",
+        "«software» en el título",
+        "«software de gestion» en el detalle",
+        "ruido: «capacitacion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1456841-6-LE26",
+      "descripcion": "Contratar, bajo modalidad de software como servicio, la suscripción, configuración, implementación, capacitación, soporte, mantenimiento y actualización de una plataforma integral para la gestión presupuestaria y de compras y para la administración del inventario y activo fijo del SLEP Talagante"
+    },
+    {
+      "codigo": "3416-100-LE26",
+      "nombre": "SERVICIO DE HOSTING",
+      "organismo": "DIVISION LOGISTICA DEL EJERCITO",
+      "unidad": "Escuela Militar",
+      "tipo": "LE",
+      "cierre": "2026-12-15T15:00:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-04",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~3.7 meses-persona, o sea del orden de $7M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 11.0,
+        "esfuerzo_mp": 3.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 15,
+      "razones": [
+        "rubro ONU 81112105",
+        "«hosting» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3416-100-LE26",
+      "descripcion": "PARA LA ESCUELA MILITAR"
+    },
+    {
+      "codigo": "769-109-L126",
+      "nombre": "PLATAFORMA DESARROLLO RECLUTAMIENTO PERSONAL SSA PP 136-2026",
+      "organismo": "SERVICIO DE SALUD ANTOFAGASTA DIRECCION",
+      "unidad": "SERVICIO DE SALUD ANTOFAGASTA DIRECCION",
+      "tipo": "L1",
+      "cierre": "2026-12-15T15:00:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-04",
+      "monto": "6.500.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$6.5M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 6500000,
         "meses_contrato": null,
         "esfuerzo_mp": 1.7,
         "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 9,
+      "puntaje": 12,
       "razones": [
-        "rubro ONU 43232307",
-        "«software» en el título"
+        "combinación: «desarrollo» + «plataforma»"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5240-116-LE26",
-      "descripcion": "MATERIALIZAR LA ACTUALIZACIÓN DE SOFTWARE FORENSE PARA LA OBTENCIÓN DE DATOS DESDE DISPOSITIVOS MÓVILES PARA CARABINEROS DE CHILE"
-    },
-    {
-      "codigo": "4027-1-LP26",
-      "nombre": "ARRIENDO SISTEMA ERP MUNICIPAL SAAS ANTUCO",
-      "organismo": "I MUNICIPALIDAD DE ANTUCO",
-      "unidad": "Unidad De Adquisiciones",
-      "tipo": "LP",
-      "cierre": "2026-12-23T15:00:00",
-      "habiles_restantes": 12,
-      "nuevo": true,
-      "visto_desde": "2026-12-04",
-      "monto": "65.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$65.0M contra ~$20M de costo estimado (9.8 meses-persona), $5.4M al mes por 12 meses.",
-        "monto_clp": 65000000,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 9.8,
-        "mensual": 5416667
-      },
-      "veredicto": "revisar",
-      "puntaje": 9,
-      "razones": [
-        "rubro ONU 43231602",
-        "«erp» en el título",
-        "«software» en el detalle",
-        "ruido: «capacitacion» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4027-1-LP26",
-      "descripcion": "Contratación del arriendo, implementación, migración del 100% de datos históricos, capacitación y soporte de un Sistema Integrado de Gestión Municipal ERP modalidad SaaS, para un mínimo de 25 usuarios concurrentes, por 12 meses de arriendo efectivo y hasta 30 días corridos de implementación a costo cero, conforme a bases aprobadas por Decreto Alcaldicio N.º 7481."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=769-109-L126",
+      "descripcion": "La Dirección del Servicio de Salud, a través de su Unidad de Reclutamiento y Selección, busca contar con el “Servicio de Plataforma Digital para el Desarrollo de Evaluaciones Psicométricas, Psicolaborales y Técnicas en los Procesos de Provisión de Personas, Requeridos a la Unidad de Reclutamiento y Selección de la Dirección de Servicio de Salud Antofagasta”. \nSe deben completar y adjuntar en la oferta los anexos 1 al 6 (el  3 es formato del proveedor), de lo contrario la oferta será descartada "
     }
   ],
   "por_cerrar": [
-    {
-      "codigo": "1561172-4-L126",
-      "nombre": "DISEÑO E IMPLEMENTACION DE ARQUITECTURA BÁSICA PARA EL DESARROLLO DE UN SISTEMA DE FISCALIZACIÓN PESQUERA QUE INCORPORE INTELIGENCIA ARTIFICIAL, BACKEND Y UNA SOLUCIÓN DIGITAL",
-      "organismo": "SERV NACIONAL DE PESCA",
-      "unidad": "IV Sernapesca Coquimbo Cuenta Extrapresupuestaria",
-      "tipo": "L1",
-      "cierre": "2026-12-04T16:04:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-11-25",
-      "monto": "5.000.000 CLP",
-      "precio": {
-        "nivel": "amarilla",
-        "etiqueta": "margen apretado",
-        "detalle": "$5.0M contra ~$6M de costo estimado (2.8 meses-persona). Se puede, pero sin espacio para imprevistos.",
-        "monto_clp": 5000000,
-        "meses_contrato": null,
-        "esfuerzo_mp": 2.8,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 34,
-      "razones": [
-        "rubro ONU 43232407",
-        "«aplicacion movil» en el detalle",
-        "«plataforma web» en el detalle",
-        "«backend» en el título",
-        "«software» en el detalle",
-        "combinación: «desarrollo» + «sistema»"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1561172-4-L126",
-      "descripcion": "DISEÑO E IMPLEMENTACION DE ARQUITECTURA BÁSICA PARA EL DESARROLLO DE UN SISTEMA DE FISCALIZACIÓN PESQUERA QUE INCORPORE INTELIGENCIA ARTIFICIAL, BACKEND Y UNA SOLUCIÓN DIGITAL (PLATAFORMA WEB, APLICACIÓN MÓVIEL U OTRA HERRAMIENTA DIGITAL) PARA LA SUPERVICIÓN, CONTROL Y VERIFICACIÓN DEL CUMPLIMIENTO NORMATIVO DE MANERA EFICIENTE Y AUTOMATIZADA PARA EL SERVICIO NACIONAL DE PESCA Y ACUICULTURA REGIÓN DE COQUIMBO"
-    },
     {
       "codigo": "1469-406-L126",
       "nombre": "SERVICIO DE VERIFICACIÓN FUNCIONAL Y RECONEXÓN DE INTEGRACIONES EN EL AMBIENTE DE QAS POST COPIA DE MANDANTE PARA ERP SAP DE LA UNIVERSIDAD DE TALCA",
@@ -128,8 +123,8 @@
       "precio": {
         "nivel": "amarilla",
         "etiqueta": "margen apretado",
-        "detalle": "$2.1M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
-        "monto_clp": 2073372,
+        "detalle": "$2.0M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 2042500,
         "meses_contrato": null,
         "esfuerzo_mp": 5.4,
         "mensual": null
@@ -142,63 +137,6 @@
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1469-406-L126",
       "descripcion": "La Universidad de Talca, realizará una copia de mandante, y requiere realizar una verificación funcional de las integraciones y la reconexion de aquellas que no están operativas, garantizando el correcto funcionamiento del ambiente de SAP QAS."
-    },
-    {
-      "codigo": "744835-19-L126",
-      "nombre": "SERVICIO DE ARRIENDO DE RELOJES CONTROL DE ASISTENCIA, MARCAJE Y SOFTWARE DE GESTIÓN",
-      "organismo": "I MUNICIPALIDAD DE LO ESPEJO",
-      "unidad": "Departamento de Adquisiciones",
-      "tipo": "L1",
-      "cierre": "2026-12-04T16:04:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-11-27",
-      "monto": "7.200.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$7.2M contra ~$3M de costo estimado (1.7 meses-persona).",
-        "monto_clp": 7200000,
-        "meses_contrato": null,
-        "esfuerzo_mp": 1.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 10,
-      "razones": [
-        "«software» en el título",
-        "«software de gestion» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=744835-19-L126",
-      "descripcion": "EL OBJETIVO PRINCIPAL ES LA CONTRATACIÓN DEL SERVICIO DE ARRIENDO DE 8 EQUIPOS DE CONTROL DE ASISTENCIA, MARCAJE Y SUS SOFTWARE DE GESTIÓN MINIMO DE 350 FUNCIONARIOS Y FUNCIONARIAS POR UN MINIMO DE 6 MESES DE LA ILUSTRE MUNICIPALIDAD DE LO ESPEJO."
-    },
-    {
-      "codigo": "948354-168-LR26",
-      "nombre": "ADQUISICIÓN IMPLEMENTACIÓN Y SOPORTE DE PLATAFORMA DE ALMACENAMIENTO DE ALTA DISPONIBILIDAD Y CIBERRESILIENCIA PARA EL HOSPITAL DIPRECA",
-      "organismo": "FONDO HOSPITAL DE LA DIRECCION DE PREVISION DE CARABINEROS DE CHILE",
-      "unidad": "Unidad de Compra de Bienes y Servicios",
-      "tipo": "LR",
-      "cierre": "2026-12-04T16:00:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-12-01",
-      "monto": "520.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$520.0M contra ~$1M de costo estimado (0.7 meses-persona).",
-        "monto_clp": 520000000,
-        "meses_contrato": null,
-        "esfuerzo_mp": 0.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 9,
-      "razones": [
-        "combinación: «implementacion» + «plataforma»"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=948354-168-LR26",
-      "descripcion": "El Hospital de la Dirección de Previsión de Carabineros de Chile, ubicado en Vital Apoquindo N°1.200, Comuna de Las Condes, Región Metropolitana, en adelante “EL HOSPITAL”, llama a Licitación Pública para la Adquisición, Implementación y Soporte de Plataforma de Almacenamiento de Alta Disponibilidad y Ciberresiliencia, en adelante “EL BIEN”, para el referido Centro Asistencial, cuyas características y requisitos técnicos constan en las Bases Administrativas y Técnicas de esta Licitación con sus respectivos anexos."
     },
     {
       "codigo": "1386073-25-LE26",
@@ -461,8 +399,8 @@
       "precio": {
         "nivel": "amarilla",
         "etiqueta": "margen apretado",
-        "detalle": "$6.2M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
-        "monto_clp": 6178650,
+        "detalle": "$6.1M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 6086650,
         "meses_contrato": null,
         "esfuerzo_mp": 5.4,
         "mensual": null
@@ -629,98 +567,95 @@
       "descripcion": "Según Resolución Exenta N1653 que aprueba bases y llama a licitación pública para contratar servicios de soporte y mantención para licencias perpetuas de Software Veeam Backup para Corfo."
     }
   ],
-  "compra_agil": [
-    {
-      "codigo": "1551737-20-COT26",
-      "nombre": "Servicio de sistema de control de asistencia híbrido (presencial y teletrabajo) para la Corporación de Desarrollo Regional de Antofagasta.",
-      "organismo": "CORPORACIÓN DE DESAROLLO REGIONAL DE ANTOFAGASTA",
-      "region": "Región de Antofagasta",
-      "cierre": "2026-12-05 12:00",
-      "monto": "650.000 CLP",
-      "monto_clp": 650000,
-      "cotizaciones": 0,
-      "puntaje": 12,
-      "razones": [
-        "combinación: «desarrollo» + «sistema»"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1551737-20-COT26"
-    },
-    {
-      "codigo": "1305560-71-COT26",
-      "nombre": "AI - INT-2026-00071 Arriendo de sistema web de control de asistencia",
-      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE VALDIVIA",
-      "region": "Región de Los Ríos",
-      "cierre": "2026-12-07 11:00",
-      "monto": "3.500.000 CLP",
-      "monto_clp": 3500000,
-      "cotizaciones": 0,
-      "puntaje": 10,
-      "razones": [
-        "«sistema web» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1305560-71-COT26"
-    }
-  ],
+  "compra_agil": [],
   "oportunidades": [
     {
-      "codigo": "5240-116-LE26",
-      "nombre": "ACTUALIZACIÓN DE SOFTWARE FORENSE",
-      "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS",
-      "unidad": "Direccion de Compras Publicas de Carabineros",
+      "codigo": "1456841-6-LE26",
+      "nombre": "Software de Presupuesto Compras e Inventario SLEP",
+      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
+      "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
       "tipo": "LE",
-      "cierre": "2026-12-18T15:30:00",
-      "habiles_restantes": 9,
+      "cierre": "2026-12-14T15:00:00",
+      "habiles_restantes": 5,
       "nuevo": true,
       "visto_desde": "2026-12-04",
-      "monto": "70.631.757 CLP",
+      "monto": "53.000.000 CLP",
       "precio": {
         "nivel": "verde",
         "etiqueta": "presupuesto razonable",
-        "detalle": "$70.6M contra ~$3M de costo estimado (1.7 meses-persona).",
-        "monto_clp": 70631757,
+        "detalle": "$53.0M contra ~$6M de costo estimado (2.9 meses-persona), $4.4M al mes por 12 meses.",
+        "monto_clp": 53000000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
+        "mensual": 4416667
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43231503",
+        "«software» en el título",
+        "«software de gestion» en el detalle",
+        "ruido: «capacitacion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1456841-6-LE26",
+      "descripcion": "Contratar, bajo modalidad de software como servicio, la suscripción, configuración, implementación, capacitación, soporte, mantenimiento y actualización de una plataforma integral para la gestión presupuestaria y de compras y para la administración del inventario y activo fijo del SLEP Talagante"
+    },
+    {
+      "codigo": "3416-100-LE26",
+      "nombre": "SERVICIO DE HOSTING",
+      "organismo": "DIVISION LOGISTICA DEL EJERCITO",
+      "unidad": "Escuela Militar",
+      "tipo": "LE",
+      "cierre": "2026-12-15T15:00:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-04",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~3.7 meses-persona, o sea del orden de $7M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 11.0,
+        "esfuerzo_mp": 3.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 15,
+      "razones": [
+        "rubro ONU 81112105",
+        "«hosting» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3416-100-LE26",
+      "descripcion": "PARA LA ESCUELA MILITAR"
+    },
+    {
+      "codigo": "769-109-L126",
+      "nombre": "PLATAFORMA DESARROLLO RECLUTAMIENTO PERSONAL SSA PP 136-2026",
+      "organismo": "SERVICIO DE SALUD ANTOFAGASTA DIRECCION",
+      "unidad": "SERVICIO DE SALUD ANTOFAGASTA DIRECCION",
+      "tipo": "L1",
+      "cierre": "2026-12-15T15:00:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-04",
+      "monto": "6.500.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$6.5M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 6500000,
         "meses_contrato": null,
         "esfuerzo_mp": 1.7,
         "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 9,
+      "puntaje": 12,
       "razones": [
-        "rubro ONU 43232307",
-        "«software» en el título"
+        "combinación: «desarrollo» + «plataforma»"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5240-116-LE26",
-      "descripcion": "MATERIALIZAR LA ACTUALIZACIÓN DE SOFTWARE FORENSE PARA LA OBTENCIÓN DE DATOS DESDE DISPOSITIVOS MÓVILES PARA CARABINEROS DE CHILE"
-    },
-    {
-      "codigo": "4027-1-LP26",
-      "nombre": "ARRIENDO SISTEMA ERP MUNICIPAL SAAS ANTUCO",
-      "organismo": "I MUNICIPALIDAD DE ANTUCO",
-      "unidad": "Unidad De Adquisiciones",
-      "tipo": "LP",
-      "cierre": "2026-12-23T15:00:00",
-      "habiles_restantes": 12,
-      "nuevo": true,
-      "visto_desde": "2026-12-04",
-      "monto": "65.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$65.0M contra ~$20M de costo estimado (9.8 meses-persona), $5.4M al mes por 12 meses.",
-        "monto_clp": 65000000,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 9.8,
-        "mensual": 5416667
-      },
-      "veredicto": "revisar",
-      "puntaje": 9,
-      "razones": [
-        "rubro ONU 43231602",
-        "«erp» en el título",
-        "«software» en el detalle",
-        "ruido: «capacitacion» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4027-1-LP26",
-      "descripcion": "Contratación del arriendo, implementación, migración del 100% de datos históricos, capacitación y soporte de un Sistema Integrado de Gestión Municipal ERP modalidad SaaS, para un mínimo de 25 usuarios concurrentes, por 12 meses de arriendo efectivo y hasta 30 días corridos de implementación a costo cero, conforme a bases aprobadas por Decreto Alcaldicio N.º 7481."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=769-109-L126",
+      "descripcion": "La Dirección del Servicio de Salud, a través de su Unidad de Reclutamiento y Selección, busca contar con el “Servicio de Plataforma Digital para el Desarrollo de Evaluaciones Psicométricas, Psicolaborales y Técnicas en los Procesos de Provisión de Personas, Requeridos a la Unidad de Reclutamiento y Selección de la Dirección de Servicio de Salud Antofagasta”. \nSe deben completar y adjuntar en la oferta los anexos 1 al 6 (el  3 es formato del proveedor), de lo contrario la oferta será descartada "
     }
   ]
 }
