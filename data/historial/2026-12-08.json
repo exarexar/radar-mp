@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08 18:17",
+  "generado": "2026-12-08 20:27",
   "fecha": "2026-12-08",
   "horizonte": 20,
   "fecha_hasta": "2027-01-07",
@@ -11,7 +11,7 @@
     "nuevas": 0,
     "por_cerrar": 7,
     "compra_agil": 0,
-    "compra_agil_estado": "4889 publicadas revisadas, 106 consultas",
+    "compra_agil_estado": "4844 publicadas revisadas, 106 consultas",
     "llamadas_api": 1,
     "desde_cache": 381,
     "consultas_frenadas": 0,
