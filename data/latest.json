@@ -1,116 +1,24 @@
 {
-  "generado": "2026-12-07 19:45",
+  "generado": "2026-12-07 22:47",
   "fecha": "2026-12-07",
   "horizonte": 20,
   "fecha_hasta": "2027-01-07",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 4379,
-    "detalles_consultados": 380,
-    "nuevas": 3,
+    "activas_revisadas": 4365,
+    "detalles_consultados": 382,
+    "nuevas": 0,
     "por_cerrar": 8,
-    "compra_agil": 4,
-    "compra_agil_estado": "6230 publicadas revisadas, 133 consultas",
-    "llamadas_api": 227,
-    "desde_cache": 282,
-    "consultas_frenadas": 128,
-    "consultas_fallidas": 3
+    "compra_agil": 0,
+    "compra_agil_estado": "6217 publicadas revisadas, 132 consultas",
+    "llamadas_api": 5,
+    "desde_cache": 379,
+    "consultas_frenadas": 1,
+    "consultas_fallidas": 0
   },
   "alertas": [],
-  "nuevas": [
-    {
-      "codigo": "1388974-32-LE26",
-      "nombre": "SERVICIO DE SOFTWARE WEB FUNCIONARIOS APS 2027",
-      "organismo": "CORP MUNICIPAL DE EDUCACION Y SERVICIOS RAMON FREIRE",
-      "unidad": "Departamento de Adquisiciones",
-      "tipo": "LE",
-      "cierre": "2026-12-17T15:00:00",
-      "habiles_restantes": 7,
-      "nuevo": true,
-      "visto_desde": "2026-12-07",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~2.9 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 2.9,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 16,
-      "razones": [
-        "rubro ONU 43231505",
-        "«software» en el título",
-        "«plataforma informatica» en el detalle",
-        "«software de gestion» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1388974-32-LE26",
-      "descripcion": "Contratar el servicio de arriendo, implementación y soporte de una plataforma informática para gestionar integralmente los recursos humanos y la carrera funcionaria Ley N° 19.378 del personal de Atención Primaria de Salud APS."
-    },
-    {
-      "codigo": "2735-194-LE26",
-      "nombre": "PLATAFORMA DE GESTIÓN DE DENUNCIAS Y CONSULTAS",
-      "organismo": "I MUNICIPALIDAD LO BARNECHEA",
-      "unidad": "Municipalidad de lo Barnechea - Adquisiciones - Consistorial",
-      "tipo": "LE",
-      "cierre": "2026-12-18T12:00:00",
-      "habiles_restantes": 8,
-      "nuevo": true,
-      "visto_desde": "2026-12-07",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~6.3 meses-persona, o sea del orden de $13M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 24.0,
-        "esfuerzo_mp": 6.3,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 16,
-      "razones": [
-        "rubro ONU 43232408",
-        "«plataforma web» en el detalle",
-        "«software» en el detalle",
-        "«desarrollo de plataforma» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2735-194-LE26",
-      "descripcion": "Contratación de un servicio de implementación de un sistema que permita la recepción, gestión y seguimiento de denuncias por medio de un “canal único de denuncias y consultas”, de acuerdo con las condiciones y exigencias contenidas en las bases de licitación y especificaciones técnicas, por 24 meses."
-    },
-    {
-      "codigo": "4406-30-LE26",
-      "nombre": "Serv. Plataforma Intranet Gestion Documental",
-      "organismo": "Ilustre Municipalidad de Lumaco",
-      "unidad": "Adquisiciones",
-      "tipo": "LE",
-      "cierre": "2026-12-22T12:00:00",
-      "habiles_restantes": 10,
-      "nuevo": true,
-      "visto_desde": "2026-12-07",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~14.8 meses-persona, o sea del orden de $30M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 49.0,
-        "esfuerzo_mp": 14.8,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 16,
-      "razones": [
-        "rubro ONU 81111510",
-        "«gestion documental» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4406-30-LE26",
-      "descripcion": "Licitacion \"SERVICIO DE PLATAFORMA INTRANET PARA LA GESTIÓN DOCUMENTAL, EXPEDIENTES ADMINISTRATIVOS Y TRÁMITES EN LÍNEA DE LA\r\nMUNICIPALIDAD DE LUMACO Y DE SUS SERVICIOS DE EDUCACIÓN Y SALUD\", segun Bases administrativas, tecnicas y anexos adjuntos, S.C.M. N° 1282.-"
-    }
-  ],
+  "nuevas": [],
   "por_cerrar": [
     {
       "codigo": "1057402-209-LS26",
@@ -277,8 +185,8 @@
       "precio": {
         "nivel": "amarilla",
         "etiqueta": "margen apretado",
-        "detalle": "$6.2M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
-        "monto_clp": 6181733,
+        "detalle": "$6.1M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 6086650,
         "meses_contrato": null,
         "esfuerzo_mp": 5.4,
         "mensual": null
@@ -357,160 +265,6 @@
       "descripcion": "Se requiere adquirir un sistema fácil de utilizar por internet que ordene, calcule de forma automática y transparente la Carrera Funcionaria de la Salud Ley 19.378, y que al mismo tiempo le permita a RR.HH. y a los funcionarios tramitar permisos, viáticos, horas extraordinarias y liquidaciones de sueldo de manera digital sin usar papel. Según Decreto Alcaldicio 3203."
     }
   ],
-  "compra_agil": [
-    {
-      "codigo": "3013-809-COT26",
-      "nombre": "Servicio hosting dedicado VPS-por 12 meses",
-      "organismo": "ILUSTRE MUNICIPALIDAD DE RETIRO",
-      "region": "Región del Maule",
-      "cierre": "2026-12-09 09:00",
-      "monto": "1.800.000 CLP",
-      "monto_clp": 1800000,
-      "cotizaciones": 0,
-      "puntaje": 15,
-      "razones": [
-        "«hosting» en el título",
-        "«vps» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=3013-809-COT26"
-    },
-    {
-      "codigo": "1230771-78-COT26",
-      "nombre": "Implementación Agenda sitio Web, Posicionador de buscador, creación y campaña difusión anual Instagram",
-      "organismo": "Corporación de Desarrollo Social de la Municipalidad de Independencia",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-09 11:00",
-      "monto": "6.969.600 CLP",
-      "monto_clp": 6969600,
-      "cotizaciones": 0,
-      "puntaje": 11,
-      "razones": [
-        "«sitio web» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1230771-78-COT26"
-    },
-    {
-      "codigo": "539819-562-COT26",
-      "nombre": "SERVICIO DE DESARROLLO, MIGRACIÓN Y MANTENCIÓN DEL SITIO WEB CEAC",
-      "organismo": "UNIVERSIDAD DE CHILE",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-09 12:30",
-      "monto": "4.500.000 CLP",
-      "monto_clp": 4500000,
-      "cotizaciones": 0,
-      "puntaje": 11,
-      "razones": [
-        "«sitio web» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=539819-562-COT26"
-    },
-    {
-      "codigo": "2332-1169-COT26",
-      "nombre": "N° 8519 ADQUISICION DE CUPONES DE GAS DE 11, 15 Y 45KG EN FORMATO DIGITAL CON PLATAFORMA WEB Y APP DE GESTION",
-      "organismo": "I MUNICIPALIDAD DE PUERTO MONTT",
-      "region": "Región de los Lagos",
-      "cierre": "2026-12-09 10:00",
-      "monto": "6.500.000 CLP",
-      "monto_clp": 6500000,
-      "cotizaciones": 0,
-      "puntaje": 10,
-      "razones": [
-        "«plataforma web» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2332-1169-COT26"
-    }
-  ],
-  "oportunidades": [
-    {
-      "codigo": "1388974-32-LE26",
-      "nombre": "SERVICIO DE SOFTWARE WEB FUNCIONARIOS APS 2027",
-      "organismo": "CORP MUNICIPAL DE EDUCACION Y SERVICIOS RAMON FREIRE",
-      "unidad": "Departamento de Adquisiciones",
-      "tipo": "LE",
-      "cierre": "2026-12-17T15:00:00",
-      "habiles_restantes": 7,
-      "nuevo": true,
-      "visto_desde": "2026-12-07",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~2.9 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 2.9,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 16,
-      "razones": [
-        "rubro ONU 43231505",
-        "«software» en el título",
-        "«plataforma informatica» en el detalle",
-        "«software de gestion» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1388974-32-LE26",
-      "descripcion": "Contratar el servicio de arriendo, implementación y soporte de una plataforma informática para gestionar integralmente los recursos humanos y la carrera funcionaria Ley N° 19.378 del personal de Atención Primaria de Salud APS."
-    },
-    {
-      "codigo": "2735-194-LE26",
-      "nombre": "PLATAFORMA DE GESTIÓN DE DENUNCIAS Y CONSULTAS",
-      "organismo": "I MUNICIPALIDAD LO BARNECHEA",
-      "unidad": "Municipalidad de lo Barnechea - Adquisiciones - Consistorial",
-      "tipo": "LE",
-      "cierre": "2026-12-18T12:00:00",
-      "habiles_restantes": 8,
-      "nuevo": true,
-      "visto_desde": "2026-12-07",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~6.3 meses-persona, o sea del orden de $13M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 24.0,
-        "esfuerzo_mp": 6.3,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 16,
-      "razones": [
-        "rubro ONU 43232408",
-        "«plataforma web» en el detalle",
-        "«software» en el detalle",
-        "«desarrollo de plataforma» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2735-194-LE26",
-      "descripcion": "Contratación de un servicio de implementación de un sistema que permita la recepción, gestión y seguimiento de denuncias por medio de un “canal único de denuncias y consultas”, de acuerdo con las condiciones y exigencias contenidas en las bases de licitación y especificaciones técnicas, por 24 meses."
-    },
-    {
-      "codigo": "4406-30-LE26",
-      "nombre": "Serv. Plataforma Intranet Gestion Documental",
-      "organismo": "Ilustre Municipalidad de Lumaco",
-      "unidad": "Adquisiciones",
-      "tipo": "LE",
-      "cierre": "2026-12-22T12:00:00",
-      "habiles_restantes": 10,
-      "nuevo": true,
-      "visto_desde": "2026-12-07",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~14.8 meses-persona, o sea del orden de $30M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 49.0,
-        "esfuerzo_mp": 14.8,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 16,
-      "razones": [
-        "rubro ONU 81111510",
-        "«gestion documental» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4406-30-LE26",
-      "descripcion": "Licitacion \"SERVICIO DE PLATAFORMA INTRANET PARA LA GESTIÓN DOCUMENTAL, EXPEDIENTES ADMINISTRATIVOS Y TRÁMITES EN LÍNEA DE LA\r\nMUNICIPALIDAD DE LUMACO Y DE SUS SERVICIOS DE EDUCACIÓN Y SALUD\", segun Bases administrativas, tecnicas y anexos adjuntos, S.C.M. N° 1282.-"
-    }
-  ]
+  "compra_agil": [],
+  "oportunidades": []
 }
