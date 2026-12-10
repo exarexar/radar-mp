@@ -1,0 +1,423 @@
+{
+  "generado": "2026-12-09 21:00",
+  "fecha": "2026-12-09",
+  "horizonte": 20,
+  "fecha_hasta": "2027-01-08",
+  "primera_corrida": false,
+  "modo": "solo desarrollo",
+  "resumen": {
+    "activas_revisadas": 4214,
+    "detalles_consultados": 363,
+    "nuevas": 3,
+    "por_cerrar": 7,
+    "compra_agil": 0,
+    "compra_agil_estado": "7134 publicadas revisadas, 152 consultas",
+    "llamadas_api": 45,
+    "desde_cache": 335,
+    "consultas_frenadas": 16,
+    "consultas_fallidas": 0
+  },
+  "alertas": [],
+  "nuevas": [
+    {
+      "codigo": "2484-31-LE26",
+      "nombre": "SERVICIO DE ARRIENDO DE SOFTWARE CLOUD PARA CONTROL Y GESTION DE ASISTENCIA Y MANTENCION DE RELOJES BIOMETRICOS.",
+      "organismo": "I MUNICIPALIDAD DE QUILICURA",
+      "unidad": "Adquisiciones DESAM",
+      "tipo": "LE",
+      "cierre": "2026-12-15T15:01:00",
+      "habiles_restantes": 4,
+      "nuevo": true,
+      "visto_desde": "2026-12-09",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~1.3 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 4.0,
+        "esfuerzo_mp": 1.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231505",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2484-31-LE26",
+      "descripcion": "NECESIDAD DEL SERVICIO"
+    },
+    {
+      "codigo": "3697-53-LE26",
+      "nombre": "Bases Ctto de Arriendo de Sistema de Gestión de Asistencia para el Personal Municipal.-",
+      "organismo": "I MUNICIPALIDAD DE VICTORIA",
+      "unidad": "Adquisiciones",
+      "tipo": "LE",
+      "cierre": "2026-12-18T15:04:00",
+      "habiles_restantes": 7,
+      "nuevo": true,
+      "visto_desde": "2026-12-09",
+      "monto": "25.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$25.0M contra ~$17M de costo estimado (8.5 meses-persona), $1.0M al mes por 24 meses.",
+        "monto_clp": 25000000,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 8.5,
+        "mensual": 1041667
+      },
+      "veredicto": "revisar",
+      "puntaje": 15,
+      "razones": [
+        "rubro ONU 43231505",
+        "«sistema de gestion» en el título",
+        "«software» en el detalle",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3697-53-LE26",
+      "descripcion": "Bases Ctto de Arriendo de Sistema de Gestión de Asistencia para el Personal Municipal, se adjunta Bases Adm, y Tecnicas.-"
+    },
+    {
+      "codigo": "1590-11-LE26",
+      "nombre": "Adquisición 40 licencias software edición avanzada",
+      "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+      "unidad": "Subsecretaría de Agricultura",
+      "tipo": "LE",
+      "cierre": "2026-12-21T15:00:00",
+      "habiles_restantes": 8,
+      "nuevo": true,
+      "visto_desde": "2026-12-09",
+      "monto": "13.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$13.0M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 13000000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1590-11-LE26",
+      "descripcion": "Nombre de la adquisición: Adquisición de 40 licencias anuales de software de edición avanzada de documentos PDF.\r\n\r\nObjetivo: adquirir licencias destinadas a los equipos del nivel central y de las Secretarías Regionales Ministeriales, con el fin de que los profesionales de la institución cuenten con una herramienta que les permita crear, editar, convertir, combinar y proteger documentos en formato PDF de manera eficiente, facilitando el flujo digital de expedientes, la firma electrónica y el reconocimiento óptico de caracteres OCR en sus labores diarias."
+    }
+  ],
+  "por_cerrar": [
+    {
+      "codigo": "2770-161-LR26",
+      "nombre": "SOLUCIÓN INFORMÁTICA INTEGRAL PARA LA GESTIÓN DE PROCESOS DE LA I. MUNICIPALIDAD DE MAIPÚ",
+      "organismo": "I MUNICIPALIDAD DE MAIPU",
+      "unidad": "I MUNICIPALIDAD DE MAIPU",
+      "tipo": "LR",
+      "cierre": "2026-12-10T14:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-10-29",
+      "monto": "480.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$480.0M contra ~$11M de costo estimado (5.3 meses-persona), $20.0M al mes por 24 meses.",
+        "monto_clp": 480000000,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 5.3,
+        "mensual": 20000000
+      },
+      "veredicto": "revisar",
+      "puntaje": 15,
+      "razones": [
+        "rubro ONU 81111503",
+        "«integracion de sistemas» en el detalle",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2770-161-LR26",
+      "descripcion": "La finalidad de la presente licitación pública es contratar una Solución Informática Integral para la Gestión de Procesos de la I. Municipalidad de Maipú, bajo modalidad de arriendo de software, infraestructura y soporte para los servicios municipales, sobre una plataforma única destinada a gestionar los principales procesos administrativos, financieros y de atención a la comunidad. Asimismo, deberá facilitar la realización de trámites en línea y el acceso oportuno y confiable a la información, contribuyendo a mejorar la eficiencia de la gestión municipal, la calidad y cobertura de los servicios, la toma de decisiones, la transparencia y el control institucional.\r\nTodo lo anterior en virtud de lo dispuesto en las presentes Bases Administrativas, las Bases Técnicas y\r\ntodos sus anexos"
+    },
+    {
+      "codigo": "906816-26-LE26",
+      "nombre": "SERVICIO DE GESTIÓN DOCUMENTAL",
+      "organismo": "I MUNICIPALIDAD DE TALTAL",
+      "unidad": "Secplac",
+      "tipo": "LE",
+      "cierre": "2026-12-10T15:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-11-25",
+      "monto": "39.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$39.0M contra ~$6M de costo estimado (2.8 meses-persona).",
+        "monto_clp": 39000000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 2.8,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 11,
+      "razones": [
+        "rubro ONU 43233405",
+        "«software» en el detalle",
+        "«gestion documental» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=906816-26-LE26",
+      "descripcion": "SERVICIO DE GESTIÓN DOCUMENTAL"
+    },
+    {
+      "codigo": "1316747-43-L126",
+      "nombre": "Servicio ERP en la nube con migración de datos",
+      "organismo": "CORPORACION CULTURAL MUNICIPAL DE LOS ANGELES",
+      "unidad": "Departamento de Administración",
+      "tipo": "L1",
+      "cierre": "2026-12-10T12:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-12-01",
+      "monto": "149 CLF",
+      "precio": {
+        "nivel": "amarilla",
+        "etiqueta": "margen apretado",
+        "detalle": "$6.1M contra ~$11M de costo estimado (5.4 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 6086650,
+        "meses_contrato": null,
+        "esfuerzo_mp": 5.4,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43231602",
+        "«erp» en el título",
+        "«sistema de gestion» en el detalle",
+        "«software» en el detalle",
+        "ruido: «capacitacion»"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1316747-43-L126",
+      "descripcion": "La Corporación Cultural Municipal de Los Ángeles es una entidad de derecho privado sin fines de lucro, financiada principalmente mediante subvención municipal anual. Para su gestión administrativa, contable, financiera y de personas requiere contar con un sistema de gestión empresarial ERP integrado, en modalidad nube, que cubra contabilidad, tesorería, compras y abastecimiento, ventas y facturación electrónica, honorarios, inventario, activo fijo, remuneraciones y recursos humanos y firma electrónica de documentos laborales."
+    },
+    {
+      "codigo": "552578-69-LE26",
+      "nombre": "ARRIENDO DE LICENCIAS DIGITALES",
+      "organismo": "I MUNICIPALIDAD DE SAN RAFAEL",
+      "unidad": "SECPLAN",
+      "tipo": "LE",
+      "cierre": "2026-12-10T16:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-11-26",
+      "monto": "10.900.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$10.9M contra ~$8M de costo estimado (3.9 meses-persona), $0.9M al mes por 12 meses.",
+        "monto_clp": 10900000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 3.9,
+        "mensual": 908333
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el detalle",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=552578-69-LE26",
+      "descripcion": "ARRIENDO DE LICENCIAS DIGITALES"
+    },
+    {
+      "codigo": "4090-27-L126",
+      "nombre": "SOFTWARE CARRERA FUNCIONARIA DESAM",
+      "organismo": "I MUNICIPALIDAD DE MAULLIN",
+      "unidad": "Departamento de Salud  ",
+      "tipo": "L1",
+      "cierre": "2026-12-10T11:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-12-03",
+      "monto": "2.700.000 CLP",
+      "precio": {
+        "nivel": "amarilla",
+        "etiqueta": "margen apretado",
+        "detalle": "$2.7M contra ~$3M de costo estimado (1.7 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 2700000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 9,
+      "razones": [
+        "rubro ONU 43231505",
+        "«software» en el título",
+        "«software de gestion» en el detalle",
+        "ruido: «internet» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4090-27-L126",
+      "descripcion": "Se requiere adquirir un sistema fácil de utilizar por internet que ordene, calcule de forma automática y transparente la Carrera Funcionaria de la Salud Ley 19.378, y que al mismo tiempo le permita a RR.HH. y a los funcionarios tramitar permisos, viáticos, horas extraordinarias y liquidaciones de sueldo de manera digital sin usar papel. Según Decreto Alcaldicio 3203."
+    },
+    {
+      "codigo": "2026-101-LR26",
+      "nombre": "ADQUISICIÓN SISTEMA ERP Y GESTOR DOCUMENTAL HBQP",
+      "organismo": "SERVICIO SALUD VINA DEL MAR QUILLOTA",
+      "unidad": "Servicio de Salud Viña del Mar - Quillota",
+      "tipo": "LR",
+      "cierre": "2026-12-11T18:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-12",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~5.4 meses-persona, o sea del orden de $11M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": null,
+        "esfuerzo_mp": 5.4,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 13,
+      "razones": [
+        "rubro ONU 43231513",
+        "«erp» en el título",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2026-101-LR26",
+      "descripcion": "ADQUISICIÓN SISTEMA ERP Y GESTOR DOCUMENTAL PARA HOSPITAL BIPROVINCIAL QUILLOTA PETORCA"
+    },
+    {
+      "codigo": "2658-377-L126",
+      "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
+      "organismo": "I MUNICIPALIDAD DE ANCUD",
+      "unidad": "Municipalidad de Ancud",
+      "tipo": "L1",
+      "cierre": "2026-12-11T15:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-03",
+      "monto": "2.500.000 CLP",
+      "precio": {
+        "nivel": "amarilla",
+        "etiqueta": "margen apretado",
+        "detalle": "$2.5M contra ~$3M de costo estimado (1.7 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 2500000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-377-L126",
+      "descripcion": "Servicio que será utilizado para uso Profesional en la elaboración de proyectos."
+    }
+  ],
+  "compra_agil": [],
+  "oportunidades": [
+    {
+      "codigo": "2484-31-LE26",
+      "nombre": "SERVICIO DE ARRIENDO DE SOFTWARE CLOUD PARA CONTROL Y GESTION DE ASISTENCIA Y MANTENCION DE RELOJES BIOMETRICOS.",
+      "organismo": "I MUNICIPALIDAD DE QUILICURA",
+      "unidad": "Adquisiciones DESAM",
+      "tipo": "LE",
+      "cierre": "2026-12-15T15:01:00",
+      "habiles_restantes": 4,
+      "nuevo": true,
+      "visto_desde": "2026-12-09",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~1.3 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 4.0,
+        "esfuerzo_mp": 1.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231505",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2484-31-LE26",
+      "descripcion": "NECESIDAD DEL SERVICIO"
+    },
+    {
+      "codigo": "3697-53-LE26",
+      "nombre": "Bases Ctto de Arriendo de Sistema de Gestión de Asistencia para el Personal Municipal.-",
+      "organismo": "I MUNICIPALIDAD DE VICTORIA",
+      "unidad": "Adquisiciones",
+      "tipo": "LE",
+      "cierre": "2026-12-18T15:04:00",
+      "habiles_restantes": 7,
+      "nuevo": true,
+      "visto_desde": "2026-12-09",
+      "monto": "25.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$25.0M contra ~$17M de costo estimado (8.5 meses-persona), $1.0M al mes por 24 meses.",
+        "monto_clp": 25000000,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 8.5,
+        "mensual": 1041667
+      },
+      "veredicto": "revisar",
+      "puntaje": 15,
+      "razones": [
+        "rubro ONU 43231505",
+        "«sistema de gestion» en el título",
+        "«software» en el detalle",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3697-53-LE26",
+      "descripcion": "Bases Ctto de Arriendo de Sistema de Gestión de Asistencia para el Personal Municipal, se adjunta Bases Adm, y Tecnicas.-"
+    },
+    {
+      "codigo": "1590-11-LE26",
+      "nombre": "Adquisición 40 licencias software edición avanzada",
+      "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+      "unidad": "Subsecretaría de Agricultura",
+      "tipo": "LE",
+      "cierre": "2026-12-21T15:00:00",
+      "habiles_restantes": 8,
+      "nuevo": true,
+      "visto_desde": "2026-12-09",
+      "monto": "13.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$13.0M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 13000000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1590-11-LE26",
+      "descripcion": "Nombre de la adquisición: Adquisición de 40 licencias anuales de software de edición avanzada de documentos PDF.\r\n\r\nObjetivo: adquirir licencias destinadas a los equipos del nivel central y de las Secretarías Regionales Ministeriales, con el fin de que los profesionales de la institución cuenten con una herramienta que les permita crear, editar, convertir, combinar y proteger documentos en formato PDF de manera eficiente, facilitando el flujo digital de expedientes, la firma electrónica y el reconocimiento óptico de caracteres OCR en sus labores diarias."
+    }
+  ]
+}
