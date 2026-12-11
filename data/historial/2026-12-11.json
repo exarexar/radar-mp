@@ -1,0 +1,360 @@
+{
+  "generado": "2026-12-11 02:45",
+  "fecha": "2026-12-11",
+  "horizonte": 20,
+  "fecha_hasta": "2027-01-12",
+  "primera_corrida": false,
+  "modo": "solo desarrollo",
+  "resumen": {
+    "activas_revisadas": 4078,
+    "detalles_consultados": 351,
+    "nuevas": 0,
+    "por_cerrar": 11,
+    "compra_agil": 0,
+    "compra_agil_estado": "7758 publicadas revisadas, 164 consultas — LISTADO PARCIAL",
+    "llamadas_api": 4,
+    "desde_cache": 349,
+    "consultas_frenadas": 1,
+    "consultas_fallidas": 0
+  },
+  "alertas": [],
+  "nuevas": [],
+  "por_cerrar": [
+    {
+      "codigo": "2026-101-LR26",
+      "nombre": "ADQUISICIÓN SISTEMA ERP Y GESTOR DOCUMENTAL HBQP",
+      "organismo": "SERVICIO SALUD VINA DEL MAR QUILLOTA",
+      "unidad": "Servicio de Salud Viña del Mar - Quillota",
+      "tipo": "LR",
+      "cierre": "2026-12-11T18:00:00",
+      "habiles_restantes": 0,
+      "nuevo": false,
+      "visto_desde": "2026-11-12",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~5.4 meses-persona, o sea del orden de $11M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": null,
+        "esfuerzo_mp": 5.4,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 13,
+      "razones": [
+        "rubro ONU 43231513",
+        "«erp» en el título",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2026-101-LR26",
+      "descripcion": "ADQUISICIÓN SISTEMA ERP Y GESTOR DOCUMENTAL PARA HOSPITAL BIPROVINCIAL QUILLOTA PETORCA"
+    },
+    {
+      "codigo": "2658-377-L126",
+      "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
+      "organismo": "I MUNICIPALIDAD DE ANCUD",
+      "unidad": "Municipalidad de Ancud",
+      "tipo": "L1",
+      "cierre": "2026-12-11T15:00:00",
+      "habiles_restantes": 0,
+      "nuevo": false,
+      "visto_desde": "2026-12-03",
+      "monto": "2.500.000 CLP",
+      "precio": {
+        "nivel": "amarilla",
+        "etiqueta": "margen apretado",
+        "detalle": "$2.5M contra ~$3M de costo estimado (1.7 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 2500000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-377-L126",
+      "descripcion": "Servicio que será utilizado para uso Profesional en la elaboración de proyectos."
+    },
+    {
+      "codigo": "1456841-4-LP26",
+      "nombre": "SERVICIO INTEGRAL CLOUD Y HOSTING SLEP TALAGANTE",
+      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
+      "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
+      "tipo": "LP",
+      "cierre": "2026-12-14T15:30:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-12-01",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~11.5 meses-persona, o sea del orden de $23M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 11.5,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 22,
+      "razones": [
+        "rubro ONU 81112105",
+        "«plataforma web» en el detalle",
+        "«ciberseguridad» en el detalle",
+        "«hosting» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1456841-4-LP26",
+      "descripcion": "Servicio integral de nube y alojamiento web administrado para el SLEP Talagante, por 36 meses: alojamiento, administración, operación, seguridad, respaldo y continuidad de sitios web, aplicaciones y bases de datos institucionales; Plataforma Web Multisitio para los establecimientos; Plataforma SIMPLE con al menos dos procesos; y ciberseguridad gestionada"
+    },
+    {
+      "codigo": "1456840-4-LP26",
+      "nombre": "Software de Gestión Integral SLEP del Reloncaví",
+      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DEL RELONCAVÍ",
+      "unidad": "P01 SLEP DEL RELONCAVÍ",
+      "tipo": "LP",
+      "cierre": "2026-12-14T15:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-11-24",
+      "monto": "100.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$100.0M contra ~$13M de costo estimado (6.3 meses-persona), $4.2M al mes por 24 meses.",
+        "monto_clp": 100000000,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 6.3,
+        "mensual": 4166667
+      },
+      "veredicto": "revisar",
+      "puntaje": 14,
+      "razones": [
+        "rubro ONU 43232915",
+        "«software» en el título",
+        "«software de gestion» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1456840-4-LP26",
+      "descripcion": "Conforme a la Ley de Compras Públicas 19.886, sus modificaciones y el Decreto 661 que fija su Reglamento, el Servicio Local de Educación Pública del Reloncaví, llama a Licitación Pública a personas naturales o jurídicas, empresas o proveedores del rubro, o unión temporal de proveedores, para disponer de una plataforma tecnológica integral que permita digitalizar, centralizar y dar trazabilidad completa al ciclo de gestión presupuestaria, abastecimiento, control financiero y otras áreas de los Programas 01 Nivel Central y 02 Establecimientos Educacionales del Servicio Local de Educación Pública del Reloncaví. A través de este servicio, se busca optimizar la planificación anual de compras, el seguimiento de requerimientos, la recepción conforme y el control de facturas y pagos, asegurando la eficiencia del gasto público, el cumplimiento oportuno de los plazos financieros."
+    },
+    {
+      "codigo": "1562-97-LE26",
+      "nombre": "LICENCIAS SOFTWARE - DISEÑO DE VENTILACIÓN MINERA",
+      "organismo": "SERVICIO NACIONAL DE GEOLOGIA Y MINERIA",
+      "unidad": "Servicio Nacional de Geología y Minería",
+      "tipo": "LE",
+      "cierre": "2026-12-14T16:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-12-03",
+      "monto": "13.650.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$13.7M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 13650000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1562-97-LE26",
+      "descripcion": "SERNAGEOMIN, requiere adquirir para Subdirección Nacional de Minería el software para diseño de Ventilación Minera teniendo como referencia el software Ventsim Software TOTAL Ventsim DESIGN PREMIUM"
+    },
+    {
+      "codigo": "1057898-85-LR26",
+      "nombre": "ADQUISICIÓN DE SOFTWARES HIS-ESB-BI Y ERP PARA EL NUEVO HOSPITAL REGIONAL DE ÑUBLE",
+      "organismo": "SERVICIO DE SALUD NUBLE",
+      "unidad": "Activos Fijos",
+      "tipo": "LR",
+      "cierre": "2026-12-14T15:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-10-26",
+      "monto": "19.373.825.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$19373.8M contra ~$87M de costo estimado (43.4 meses-persona), $201.8M al mes por 96 meses.",
+        "monto_clp": 19373825000,
+        "meses_contrato": 96.0,
+        "esfuerzo_mp": 43.4,
+        "mensual": 201810677
+      },
+      "veredicto": "revisar",
+      "puntaje": 11,
+      "razones": [
+        "rubro ONU 43232804",
+        "«erp» en el título",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057898-85-LR26",
+      "descripcion": "El Servicio de Salud Ñuble requiere efectuar la ADQUISICIÓN DE SOFTWARES HIS-ESB-BI Y ERP PARA EL NUEVO HOSPITAL REGIONAL DE ÑUBLE, de acuerdo a las Bases Administrativas adjuntas y sus respectivos Anexos."
+    },
+    {
+      "codigo": "1456841-6-LE26",
+      "nombre": "Software de Presupuesto Compras e Inventario SLEP",
+      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
+      "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
+      "tipo": "LE",
+      "cierre": "2026-12-14T15:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-12-04",
+      "monto": "53.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$53.0M contra ~$6M de costo estimado (2.9 meses-persona), $4.4M al mes por 12 meses.",
+        "monto_clp": 53000000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
+        "mensual": 4416667
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43231503",
+        "«software» en el título",
+        "«software de gestion» en el detalle",
+        "ruido: «capacitacion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1456841-6-LE26",
+      "descripcion": "Contratar, bajo modalidad de software como servicio, la suscripción, configuración, implementación, capacitación, soporte, mantenimiento y actualización de una plataforma integral para la gestión presupuestaria y de compras y para la administración del inventario y activo fijo del SLEP Talagante"
+    },
+    {
+      "codigo": "885-112-LP26",
+      "nombre": "Implementación y soporte nueva plataforma de aprendizaje virtual LMS de código cerrado para la CGR",
+      "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
+      "unidad": "Contraloría General de la República",
+      "tipo": "LP",
+      "cierre": "2026-12-14T16:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-12-01",
+      "monto": "360.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$360.0M contra ~$20M de costo estimado (10.2 meses-persona), $11.6M al mes por 31 meses.",
+        "monto_clp": 360000000,
+        "meses_contrato": 31.0,
+        "esfuerzo_mp": 10.2,
+        "mensual": 11612903
+      },
+      "veredicto": "revisar",
+      "puntaje": 9,
+      "razones": [
+        "rubro ONU 43232502",
+        "«sistema de gestion» en el detalle",
+        "«software» en el detalle",
+        "combinación: «implementacion» + «plataforma»",
+        "ruido: «computador»"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=885-112-LP26",
+      "descripcion": "Servicios de una nueva plataforma de Sistema de Gestión del Aprendizaje Virtual (LMS) de código cerrado, incluyendo el soporte técnico especializado y migración de la actual plataforma de aprendizaje virtual de la institución, por un período de 36 meses."
+    },
+    {
+      "codigo": "722-10-LE26",
+      "nombre": "Sistemas de desarrollo plataforma GORE",
+      "organismo": "GOBIERNO REGIONAL DE LA ARAUCANIA",
+      "unidad": "Gobierno Regional de La Araucanía",
+      "tipo": "LE",
+      "cierre": "2026-12-15T15:01:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-23",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~13.5 meses-persona, o sea del orden de $27M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 60.0,
+        "esfuerzo_mp": 13.5,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 28,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo de plataforma» en el detalle",
+        "combinación: «desarrollo» + «sistemas»"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=722-10-LE26",
+      "descripcion": "El objeto de la presente licitación es contratar el análisis acotado, desarrollo, integración, pruebas, puesta en producción y garantía de mejoras funcionales de la Intranet y de los sistemas de Gestión de Personas y Finanzas del Gobierno\r\nRegional de La Araucanía. Según Art. 3 de las Bases Administrativas"
+    },
+    {
+      "codigo": "2484-31-LE26",
+      "nombre": "SERVICIO DE ARRIENDO DE SOFTWARE CLOUD PARA CONTROL Y GESTION DE ASISTENCIA Y MANTENCION DE RELOJES BIOMETRICOS.",
+      "organismo": "I MUNICIPALIDAD DE QUILICURA",
+      "unidad": "Adquisiciones DESAM",
+      "tipo": "LE",
+      "cierre": "2026-12-15T15:01:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-09",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~1.3 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 4.0,
+        "esfuerzo_mp": 1.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231505",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2484-31-LE26",
+      "descripcion": "NECESIDAD DEL SERVICIO"
+    },
+    {
+      "codigo": "769-109-L126",
+      "nombre": "PLATAFORMA DESARROLLO RECLUTAMIENTO PERSONAL SSA PP 136-2026",
+      "organismo": "SERVICIO DE SALUD ANTOFAGASTA DIRECCION",
+      "unidad": "SERVICIO DE SALUD ANTOFAGASTA DIRECCION",
+      "tipo": "L1",
+      "cierre": "2026-12-15T15:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-04",
+      "monto": "6.500.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$6.5M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 6500000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "combinación: «desarrollo» + «plataforma»"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=769-109-L126",
+      "descripcion": "La Dirección del Servicio de Salud, a través de su Unidad de Reclutamiento y Selección, busca contar con el “Servicio de Plataforma Digital para el Desarrollo de Evaluaciones Psicométricas, Psicolaborales y Técnicas en los Procesos de Provisión de Personas, Requeridos a la Unidad de Reclutamiento y Selección de la Dirección de Servicio de Salud Antofagasta”. \nSe deben completar y adjuntar en la oferta los anexos 1 al 6 (el  3 es formato del proveedor), de lo contrario la oferta será descartada "
+    }
+  ],
+  "compra_agil": [],
+  "oportunidades": []
+}
