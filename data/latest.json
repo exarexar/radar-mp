@@ -1,85 +1,151 @@
 {
-  "generado": "2026-12-11 02:45",
+  "generado": "2026-12-11 23:23",
   "fecha": "2026-12-11",
   "horizonte": 20,
   "fecha_hasta": "2027-01-12",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 4078,
-    "detalles_consultados": 351,
-    "nuevas": 0,
-    "por_cerrar": 11,
-    "compra_agil": 0,
-    "compra_agil_estado": "7758 publicadas revisadas, 164 consultas — LISTADO PARCIAL",
-    "llamadas_api": 4,
-    "desde_cache": 349,
-    "consultas_frenadas": 1,
+    "activas_revisadas": 4122,
+    "detalles_consultados": 336,
+    "nuevas": 4,
+    "por_cerrar": 8,
+    "compra_agil": 3,
+    "compra_agil_estado": "6835 publicadas revisadas, 144 consultas",
+    "llamadas_api": 94,
+    "desde_cache": 287,
+    "consultas_frenadas": 44,
     "consultas_fallidas": 0
   },
   "alertas": [],
-  "nuevas": [],
-  "por_cerrar": [
+  "nuevas": [
     {
-      "codigo": "2026-101-LR26",
-      "nombre": "ADQUISICIÓN SISTEMA ERP Y GESTOR DOCUMENTAL HBQP",
-      "organismo": "SERVICIO SALUD VINA DEL MAR QUILLOTA",
-      "unidad": "Servicio de Salud Viña del Mar - Quillota",
-      "tipo": "LR",
-      "cierre": "2026-12-11T18:00:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-11-12",
+      "codigo": "1062018-37-LE26",
+      "nombre": "DESARROLLO E IMPLEMENTACIÓN DE PLATAFORMA",
+      "organismo": "DEFENSORIA DE LOS DERECHOS DE LA NIÑEZ",
+      "unidad": "Unidad de Gestión Institucional",
+      "tipo": "LE",
+      "cierre": "2026-12-17T12:02:00",
+      "habiles_restantes": 4,
+      "nuevo": true,
+      "visto_desde": "2026-12-11",
       "monto": "no informado",
       "precio": {
         "nivel": "sin_monto",
         "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~5.4 meses-persona, o sea del orden de $11M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "detalle": "El organismo no informó presupuesto. Estimo ~4 meses-persona, o sea del orden de $8M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
         "monto_clp": null,
-        "meses_contrato": null,
-        "esfuerzo_mp": 5.4,
+        "meses_contrato": 6.0,
+        "esfuerzo_mp": 4.0,
         "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 13,
+      "puntaje": 38,
       "razones": [
-        "rubro ONU 43231513",
-        "«erp» en el título",
-        "«software» en el detalle"
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo de plataforma» en el detalle",
+        "«desarrollo e implementacion» en el título",
+        "combinación: «desarrollo» + «plataforma»"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2026-101-LR26",
-      "descripcion": "ADQUISICIÓN SISTEMA ERP Y GESTOR DOCUMENTAL PARA HOSPITAL BIPROVINCIAL QUILLOTA PETORCA"
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1062018-37-LE26",
+      "descripcion": "LICITACIÓN PÚBLICA PARA LA CONTRATACIÓN DEL SERVICIO DE DESARROLLO E IMPLEMENTACIÓN DE PLATAFORMA TECNOLÓGICA ESCALABLE Y APLICATIVOS INTEGRADOS ESNNA, SEGUIMIENTO DE RECOMENDACIONES Y RECLAMACIONES PARA LA DEFENSORÍA DE LOS DERECHOS DE LA NIÑEZ"
     },
     {
-      "codigo": "2658-377-L126",
-      "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
-      "organismo": "I MUNICIPALIDAD DE ANCUD",
-      "unidad": "Municipalidad de Ancud",
-      "tipo": "L1",
-      "cierre": "2026-12-11T15:00:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-12-03",
-      "monto": "2.500.000 CLP",
+      "codigo": "701-34-LE26",
+      "nombre": "SERVICIO DE SOPORTE Y MANTENIMIENTO DEL SITIO WEB",
+      "organismo": "SERV NACIONAL DE PESCA",
+      "unidad": "D.N - Servicio Nacional de Pesca y Acuicultura",
+      "tipo": "LE",
+      "cierre": "2026-12-21T16:00:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-11",
+      "monto": "no informado",
       "precio": {
-        "nivel": "amarilla",
-        "etiqueta": "margen apretado",
-        "detalle": "$2.5M contra ~$3M de costo estimado (1.7 meses-persona). Se puede, pero sin espacio para imprevistos.",
-        "monto_clp": 2500000,
-        "meses_contrato": null,
-        "esfuerzo_mp": 1.7,
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
         "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 12,
+      "puntaje": 23,
+      "razones": [
+        "rubro ONU 81111506",
+        "«programacion» en el detalle",
+        "«sitio web» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=701-34-LE26",
+      "descripcion": "Para el mantenimiento o readecuación de los sistemas informáticos, para mantener su vigencia o utilidad se requiere proporcionar un servicio integral de soporte y mantenimiento del sitio web SERNAPESCA y los Sistemas informáticos desarrollados en lenguaje de código abierto PHP, tanto para las aplicaciones y módulos que actualmente están en operación y también para servicios externos y complementarios dependientes de éste y de apoyo a la gestión de SERNAPESCA."
+    },
+    {
+      "codigo": "1415862-25-LE26",
+      "nombre": "SUSCRIPCIÓN DE SOFTWARE DE CONTENIDO PARA EL ISL",
+      "organismo": "INSTITUTO DE SEGURIDAD LABORAL",
+      "unidad": "ISl Departamento de Tecnologías de la Información",
+      "tipo": "LE",
+      "cierre": "2027-01-08T15:00:00",
+      "habiles_restantes": 18,
+      "nuevo": true,
+      "visto_desde": "2026-12-11",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~0.7 meses-persona, o sea del orden de $1M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": null,
+        "esfuerzo_mp": 0.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 9,
       "razones": [
         "rubro ONU 43231512",
+        "«base de datos» en el detalle",
         "«software» en el título",
-        "«software de gestion» en el detalle"
+        "«software de gestion» en el detalle",
+        "ruido: «licenciamiento» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-377-L126",
-      "descripcion": "Servicio que será utilizado para uso Profesional en la elaboración de proyectos."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1415862-25-LE26",
+      "descripcion": "SGP: 00966-2026  SUSCRIPCIÓN DE SOFTWARE DE CONTENIDO  SEGÚN RESOLUCIÓN EXENTA N 1177 DEL 10 DE DICIEMBRE DEL 2026, QUE APRUEBA BASES Y LLAMA A LICITACIÓN PÚBLICA. \r\n\r\nEl Instituto de Seguridad Laboral requiere contratar por 12 meses las suscripciones necesarias para asegurar la continuidad de su plataforma institucional de analítica e inteligencia de negocios en la nube y de su plataforma de base de datos analítica empresarial, incluyendo los derechos de licenciamiento, actualización y soporte oficial del fabricante contemplados en las respectivas suscripciones."
     },
+    {
+      "codigo": "188-121-LP26",
+      "nombre": "CONTRATACIÓN DE UN SOFTWARE DE GESTIÓN",
+      "organismo": "CORP MUNICIPAL DE EDUC SALUD CULTURA Y RECREACION DE LA FLORIDA",
+      "unidad": "Corporación Municipal de la Florida",
+      "tipo": "LP",
+      "cierre": "2027-01-12T15:01:00",
+      "habiles_restantes": 20,
+      "nuevo": true,
+      "visto_desde": "2026-12-11",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~6.3 meses-persona, o sea del orden de $13M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 6.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 14,
+      "razones": [
+        "rubro ONU 43231601",
+        "«software» en el título",
+        "«software de gestion» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=188-121-LP26",
+      "descripcion": "CONTRATACIÓN DE UN SOFTWARE DE GESTIÓN ADMINISTRATIVA INTEGRADA PARA LA CORPORACIÓN MUNICIPAL DE LA FLORIDA - COMUDEF"
+    }
+  ],
+  "por_cerrar": [
     {
       "codigo": "1456841-4-LP26",
       "nombre": "SERVICIO INTEGRAL CLOUD Y HOSTING SLEP TALAGANTE",
@@ -200,37 +266,6 @@
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057898-85-LR26",
       "descripcion": "El Servicio de Salud Ñuble requiere efectuar la ADQUISICIÓN DE SOFTWARES HIS-ESB-BI Y ERP PARA EL NUEVO HOSPITAL REGIONAL DE ÑUBLE, de acuerdo a las Bases Administrativas adjuntas y sus respectivos Anexos."
-    },
-    {
-      "codigo": "1456841-6-LE26",
-      "nombre": "Software de Presupuesto Compras e Inventario SLEP",
-      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
-      "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
-      "tipo": "LE",
-      "cierre": "2026-12-14T15:00:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-12-04",
-      "monto": "53.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$53.0M contra ~$6M de costo estimado (2.9 meses-persona), $4.4M al mes por 12 meses.",
-        "monto_clp": 53000000,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 2.9,
-        "mensual": 4416667
-      },
-      "veredicto": "revisar",
-      "puntaje": 10,
-      "razones": [
-        "rubro ONU 43231503",
-        "«software» en el título",
-        "«software de gestion» en el detalle",
-        "ruido: «capacitacion» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1456841-6-LE26",
-      "descripcion": "Contratar, bajo modalidad de software como servicio, la suscripción, configuración, implementación, capacitación, soporte, mantenimiento y actualización de una plataforma integral para la gestión presupuestaria y de compras y para la administración del inventario y activo fijo del SLEP Talagante"
     },
     {
       "codigo": "885-112-LP26",
@@ -355,6 +390,181 @@
       "descripcion": "La Dirección del Servicio de Salud, a través de su Unidad de Reclutamiento y Selección, busca contar con el “Servicio de Plataforma Digital para el Desarrollo de Evaluaciones Psicométricas, Psicolaborales y Técnicas en los Procesos de Provisión de Personas, Requeridos a la Unidad de Reclutamiento y Selección de la Dirección de Servicio de Salud Antofagasta”. \nSe deben completar y adjuntar en la oferta los anexos 1 al 6 (el  3 es formato del proveedor), de lo contrario la oferta será descartada "
     }
   ],
-  "compra_agil": [],
-  "oportunidades": []
+  "compra_agil": [
+    {
+      "codigo": "1232828-67-COT26",
+      "nombre": "SERVICIO DE DESARROLLO DE PLATAFORMA WEB DE GESTIÓN INTERNA, CONFIGURACIÓN Y ARRIENDO DE HOSTING",
+      "organismo": "CORPORACION MUNICIPAL DE DEPORTES Y DESARROLLO SOCIAL DE LA COMUNA DE QUINTERO",
+      "region": "Región de Valparaíso",
+      "cierre": "2026-12-15 09:00",
+      "monto": "5.895.000 CLP",
+      "monto_clp": 5895000,
+      "cotizaciones": 0,
+      "puntaje": 42,
+      "razones": [
+        "«plataforma web» en el título",
+        "«desarrollo de plataforma» en el título",
+        "«hosting» en el título",
+        "combinación: «desarrollo» + «plataforma»"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1232828-67-COT26"
+    },
+    {
+      "codigo": "1422039-391-COT26",
+      "nombre": "SC135 DESARROLLO E INTEGRACIÓN DE PLATAFORMA DIGITAL GEORREFERENCIADA DE ACCESO PÚBLICO PARA LA RED DE REFUGIOS CLIMÁTICOS - REFUGIOS CLIMÁTICOS",
+      "organismo": "CORPORACION DE DESARROLLO TERRITORIAL Y TURISMO DE LA REGION METROPOLITANA",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-14 08:00",
+      "monto": "7.165.092 CLP",
+      "monto_clp": 7165092,
+      "cotizaciones": 0,
+      "puntaje": 12,
+      "razones": [
+        "combinación: «desarrollo» + «plataforma»"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1422039-391-COT26"
+    },
+    {
+      "codigo": "2699-19-COT26",
+      "nombre": "\"SERVICIO DE PLATAFORMA WEB PARA GESTIÓN DE CAUSAS JUDICIALES PARA LA MUNICIPALIDAD DE LA REINA\"",
+      "organismo": "I MUNICIPALIDAD DE LA REINA",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-16 12:00",
+      "monto": "1.654.000 CLP",
+      "monto_clp": 1654000,
+      "cotizaciones": 0,
+      "puntaje": 10,
+      "razones": [
+        "«plataforma web» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2699-19-COT26"
+    }
+  ],
+  "oportunidades": [
+    {
+      "codigo": "1062018-37-LE26",
+      "nombre": "DESARROLLO E IMPLEMENTACIÓN DE PLATAFORMA",
+      "organismo": "DEFENSORIA DE LOS DERECHOS DE LA NIÑEZ",
+      "unidad": "Unidad de Gestión Institucional",
+      "tipo": "LE",
+      "cierre": "2026-12-17T12:02:00",
+      "habiles_restantes": 4,
+      "nuevo": true,
+      "visto_desde": "2026-12-11",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~4 meses-persona, o sea del orden de $8M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 6.0,
+        "esfuerzo_mp": 4.0,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 38,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo de plataforma» en el detalle",
+        "«desarrollo e implementacion» en el título",
+        "combinación: «desarrollo» + «plataforma»"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1062018-37-LE26",
+      "descripcion": "LICITACIÓN PÚBLICA PARA LA CONTRATACIÓN DEL SERVICIO DE DESARROLLO E IMPLEMENTACIÓN DE PLATAFORMA TECNOLÓGICA ESCALABLE Y APLICATIVOS INTEGRADOS ESNNA, SEGUIMIENTO DE RECOMENDACIONES Y RECLAMACIONES PARA LA DEFENSORÍA DE LOS DERECHOS DE LA NIÑEZ"
+    },
+    {
+      "codigo": "701-34-LE26",
+      "nombre": "SERVICIO DE SOPORTE Y MANTENIMIENTO DEL SITIO WEB",
+      "organismo": "SERV NACIONAL DE PESCA",
+      "unidad": "D.N - Servicio Nacional de Pesca y Acuicultura",
+      "tipo": "LE",
+      "cierre": "2026-12-21T16:00:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-11",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 23,
+      "razones": [
+        "rubro ONU 81111506",
+        "«programacion» en el detalle",
+        "«sitio web» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=701-34-LE26",
+      "descripcion": "Para el mantenimiento o readecuación de los sistemas informáticos, para mantener su vigencia o utilidad se requiere proporcionar un servicio integral de soporte y mantenimiento del sitio web SERNAPESCA y los Sistemas informáticos desarrollados en lenguaje de código abierto PHP, tanto para las aplicaciones y módulos que actualmente están en operación y también para servicios externos y complementarios dependientes de éste y de apoyo a la gestión de SERNAPESCA."
+    },
+    {
+      "codigo": "1415862-25-LE26",
+      "nombre": "SUSCRIPCIÓN DE SOFTWARE DE CONTENIDO PARA EL ISL",
+      "organismo": "INSTITUTO DE SEGURIDAD LABORAL",
+      "unidad": "ISl Departamento de Tecnologías de la Información",
+      "tipo": "LE",
+      "cierre": "2027-01-08T15:00:00",
+      "habiles_restantes": 18,
+      "nuevo": true,
+      "visto_desde": "2026-12-11",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~0.7 meses-persona, o sea del orden de $1M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": null,
+        "esfuerzo_mp": 0.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 9,
+      "razones": [
+        "rubro ONU 43231512",
+        "«base de datos» en el detalle",
+        "«software» en el título",
+        "«software de gestion» en el detalle",
+        "ruido: «licenciamiento» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1415862-25-LE26",
+      "descripcion": "SGP: 00966-2026  SUSCRIPCIÓN DE SOFTWARE DE CONTENIDO  SEGÚN RESOLUCIÓN EXENTA N 1177 DEL 10 DE DICIEMBRE DEL 2026, QUE APRUEBA BASES Y LLAMA A LICITACIÓN PÚBLICA. \r\n\r\nEl Instituto de Seguridad Laboral requiere contratar por 12 meses las suscripciones necesarias para asegurar la continuidad de su plataforma institucional de analítica e inteligencia de negocios en la nube y de su plataforma de base de datos analítica empresarial, incluyendo los derechos de licenciamiento, actualización y soporte oficial del fabricante contemplados en las respectivas suscripciones."
+    },
+    {
+      "codigo": "188-121-LP26",
+      "nombre": "CONTRATACIÓN DE UN SOFTWARE DE GESTIÓN",
+      "organismo": "CORP MUNICIPAL DE EDUC SALUD CULTURA Y RECREACION DE LA FLORIDA",
+      "unidad": "Corporación Municipal de la Florida",
+      "tipo": "LP",
+      "cierre": "2027-01-12T15:01:00",
+      "habiles_restantes": 20,
+      "nuevo": true,
+      "visto_desde": "2026-12-11",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~6.3 meses-persona, o sea del orden de $13M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 6.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 14,
+      "razones": [
+        "rubro ONU 43231601",
+        "«software» en el título",
+        "«software de gestion» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=188-121-LP26",
+      "descripcion": "CONTRATACIÓN DE UN SOFTWARE DE GESTIÓN ADMINISTRATIVA INTEGRADA PARA LA CORPORACIÓN MUNICIPAL DE LA FLORIDA - COMUDEF"
+    }
+  ]
 }
