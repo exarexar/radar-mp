@@ -1,24 +1,54 @@
 {
-  "generado": "2026-12-16 16:25",
+  "generado": "2026-12-16 17:58",
   "fecha": "2026-12-16",
   "horizonte": 20,
   "fecha_hasta": "2027-01-15",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3844,
-    "detalles_consultados": 327,
-    "nuevas": 0,
+    "activas_revisadas": 3898,
+    "detalles_consultados": 333,
+    "nuevas": 1,
     "por_cerrar": 7,
-    "compra_agil": 2,
-    "compra_agil_estado": "6598 publicadas revisadas, 142 consultas",
-    "llamadas_api": 23,
-    "desde_cache": 311,
-    "consultas_frenadas": 6,
+    "compra_agil": 1,
+    "compra_agil_estado": "6629 publicadas revisadas, 150 consultas",
+    "llamadas_api": 15,
+    "desde_cache": 324,
+    "consultas_frenadas": 5,
     "consultas_fallidas": 0
   },
   "alertas": [],
-  "nuevas": [],
+  "nuevas": [
+    {
+      "codigo": "881-24-LE26",
+      "nombre": "SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA",
+      "organismo": "GOBIERNO REGIONAL DE ANTOFAGASTA",
+      "unidad": "GORE ANTOFAGASTA PROGRAMA 01 FUNCIONAMIENTO",
+      "tipo": "LE",
+      "cierre": "2026-12-28T15:01:00",
+      "habiles_restantes": 7,
+      "nuevo": true,
+      "visto_desde": "2026-12-16",
+      "monto": "43.500.000 CLP",
+      "precio": {
+        "nivel": "roja",
+        "etiqueta": "no paga ni una persona",
+        "detalle": "$43.5M repartidos en 60 meses son $0.7M al mes. No alcanza ni para tener a una persona dedicada.",
+        "monto_clp": 43500000,
+        "meses_contrato": 60.0,
+        "esfuerzo_mp": 12.5,
+        "mensual": 725000
+      },
+      "veredicto": "nogo",
+      "puntaje": 18,
+      "razones": [
+        "rubro ONU 81112103",
+        "«sitio web» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=881-24-LE26",
+      "descripcion": "El Gobierno Regional de Antofagasta llama a licitación pública para contratar el servicio “DISEÑO, DESARROLLO, IMPLEMENTACIÓN, ALOJAMIENTO, MANTENCIÓN Y SOPORTE DEL SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA POR 60 MESES”, conforme a las presentes Bases Administrativas, a los Términos de Referencia Bases Técnicas y a los anexos de ambos documentos."
+    }
+  ],
   "por_cerrar": [
     {
       "codigo": "1062018-37-LE26",
@@ -239,35 +269,50 @@
   ],
   "compra_agil": [
     {
-      "codigo": "1037199-26-COT26",
-      "nombre": "MANTENCIÓN, SEGURIDAD Y DESARROLLO DEL SITIO WEB DEL TDLC Y ENVÍO DE BOLETÍN DE NOTICIAS DEL SITIO WEB POR 24 MESES",
-      "organismo": "TRIBUNAL DE DEFENSA DE LA LIBRE COMPETENCIA",
+      "codigo": "188-547-COT26",
+      "nombre": "MEMO N.° 146 “ADQUISICIÓN SERVICIO DE PLATAFORMA INFORMATICA PARA LA GESTIÓN DE EXPEDIENTES INSTITUCIONALES POR 3 MESES “.",
+      "organismo": "CORP MUNICIPAL DE EDUC SALUD CULTURA Y RECREACION DE LA FLORIDA",
       "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-17 13:00",
-      "monto": "170 CLF",
-      "monto_clp": 170,
+      "cierre": "2026-12-17 16:55",
+      "monto": "2.700.000 CLP",
+      "monto_clp": 2700000,
       "cotizaciones": 0,
-      "puntaje": 11,
+      "puntaje": 9,
       "razones": [
-        "«sitio web» en el título"
+        "«plataforma informatica» en el título"
       ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1037199-26-COT26"
-    },
-    {
-      "codigo": "2297-1676-COT26",
-      "nombre": "ADQUISICION DE DOMINIO PARA PAGINA WEB DE TARJETA VECINA OSORNO",
-      "organismo": "I MUNICIPALIDAD DE OSORNO",
-      "region": "Región de los Lagos",
-      "cierre": "2026-12-17 11:00",
-      "monto": "100.000 CLP",
-      "monto_clp": 100000,
-      "cotizaciones": 0,
-      "puntaje": 10,
-      "razones": [
-        "«pagina web» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2297-1676-COT26"
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=188-547-COT26"
     }
   ],
-  "oportunidades": []
+  "oportunidades": [
+    {
+      "codigo": "881-24-LE26",
+      "nombre": "SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA",
+      "organismo": "GOBIERNO REGIONAL DE ANTOFAGASTA",
+      "unidad": "GORE ANTOFAGASTA PROGRAMA 01 FUNCIONAMIENTO",
+      "tipo": "LE",
+      "cierre": "2026-12-28T15:01:00",
+      "habiles_restantes": 7,
+      "nuevo": true,
+      "visto_desde": "2026-12-16",
+      "monto": "43.500.000 CLP",
+      "precio": {
+        "nivel": "roja",
+        "etiqueta": "no paga ni una persona",
+        "detalle": "$43.5M repartidos en 60 meses son $0.7M al mes. No alcanza ni para tener a una persona dedicada.",
+        "monto_clp": 43500000,
+        "meses_contrato": 60.0,
+        "esfuerzo_mp": 12.5,
+        "mensual": 725000
+      },
+      "veredicto": "nogo",
+      "puntaje": 18,
+      "razones": [
+        "rubro ONU 81112103",
+        "«sitio web» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=881-24-LE26",
+      "descripcion": "El Gobierno Regional de Antofagasta llama a licitación pública para contratar el servicio “DISEÑO, DESARROLLO, IMPLEMENTACIÓN, ALOJAMIENTO, MANTENCIÓN Y SOPORTE DEL SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA POR 60 MESES”, conforme a las presentes Bases Administrativas, a los Términos de Referencia Bases Técnicas y a los anexos de ambos documentos."
+    }
+  ]
 }
