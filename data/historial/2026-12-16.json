@@ -1,85 +1,25 @@
 {
-  "generado": "2026-12-16 02:51",
+  "generado": "2026-12-16 16:25",
   "fecha": "2026-12-16",
   "horizonte": 20,
   "fecha_hasta": "2027-01-15",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3838,
-    "detalles_consultados": 328,
+    "activas_revisadas": 3844,
+    "detalles_consultados": 327,
     "nuevas": 0,
-    "por_cerrar": 9,
-    "compra_agil": 0,
-    "compra_agil_estado": "6969 publicadas revisadas, 147 consultas — LISTADO PARCIAL",
-    "llamadas_api": 1,
-    "desde_cache": 328,
-    "consultas_frenadas": 0,
+    "por_cerrar": 7,
+    "compra_agil": 2,
+    "compra_agil_estado": "6598 publicadas revisadas, 142 consultas",
+    "llamadas_api": 23,
+    "desde_cache": 311,
+    "consultas_frenadas": 6,
     "consultas_fallidas": 0
   },
   "alertas": [],
   "nuevas": [],
   "por_cerrar": [
-    {
-      "codigo": "3416-100-LE26",
-      "nombre": "SERVICIO DE HOSTING",
-      "organismo": "DIVISION LOGISTICA DEL EJERCITO",
-      "unidad": "Escuela Militar",
-      "tipo": "LE",
-      "cierre": "2026-12-16T15:00:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-12-04",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~3.7 meses-persona, o sea del orden de $7M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 11.0,
-        "esfuerzo_mp": 3.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 15,
-      "razones": [
-        "rubro ONU 81112105",
-        "«hosting» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3416-100-LE26",
-      "descripcion": "PARA LA ESCUELA MILITAR"
-    },
-    {
-      "codigo": "1456841-6-LE26",
-      "nombre": "Software de Presupuesto Compras e Inventario SLEP",
-      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
-      "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
-      "tipo": "LE",
-      "cierre": "2026-12-16T15:00:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-12-04",
-      "monto": "53.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$53.0M contra ~$6M de costo estimado (2.9 meses-persona), $4.4M al mes por 12 meses.",
-        "monto_clp": 53000000,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 2.9,
-        "mensual": 4416667
-      },
-      "veredicto": "revisar",
-      "puntaje": 10,
-      "razones": [
-        "rubro ONU 43231503",
-        "«software» en el título",
-        "«software de gestion» en el detalle",
-        "ruido: «capacitacion» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1456841-6-LE26",
-      "descripcion": "Contratar, bajo modalidad de software como servicio, la suscripción, configuración, implementación, capacitación, soporte, mantenimiento y actualización de una plataforma integral para la gestión presupuestaria y de compras y para la administración del inventario y activo fijo del SLEP Talagante"
-    },
     {
       "codigo": "1062018-37-LE26",
       "nombre": "DESARROLLO E IMPLEMENTACIÓN DE PLATAFORMA",
@@ -297,6 +237,37 @@
       "descripcion": "MATERIALIZAR LA ACTUALIZACIÓN DE SOFTWARE FORENSE PARA LA OBTENCIÓN DE DATOS DESDE DISPOSITIVOS MÓVILES PARA CARABINEROS DE CHILE"
     }
   ],
-  "compra_agil": [],
+  "compra_agil": [
+    {
+      "codigo": "1037199-26-COT26",
+      "nombre": "MANTENCIÓN, SEGURIDAD Y DESARROLLO DEL SITIO WEB DEL TDLC Y ENVÍO DE BOLETÍN DE NOTICIAS DEL SITIO WEB POR 24 MESES",
+      "organismo": "TRIBUNAL DE DEFENSA DE LA LIBRE COMPETENCIA",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-17 13:00",
+      "monto": "170 CLF",
+      "monto_clp": 170,
+      "cotizaciones": 0,
+      "puntaje": 11,
+      "razones": [
+        "«sitio web» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1037199-26-COT26"
+    },
+    {
+      "codigo": "2297-1676-COT26",
+      "nombre": "ADQUISICION DE DOMINIO PARA PAGINA WEB DE TARJETA VECINA OSORNO",
+      "organismo": "I MUNICIPALIDAD DE OSORNO",
+      "region": "Región de los Lagos",
+      "cierre": "2026-12-17 11:00",
+      "monto": "100.000 CLP",
+      "monto_clp": 100000,
+      "cotizaciones": 0,
+      "puntaje": 10,
+      "razones": [
+        "«pagina web» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2297-1676-COT26"
+    }
+  ],
   "oportunidades": []
 }
