@@ -1,58 +1,24 @@
 {
-  "generado": "2026-12-17 12:45",
+  "generado": "2026-12-17 14:52",
   "fecha": "2026-12-17",
   "horizonte": 20,
   "fecha_hasta": "2027-01-18",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3978,
-    "detalles_consultados": 334,
-    "nuevas": 1,
+    "activas_revisadas": 4013,
+    "detalles_consultados": 335,
+    "nuevas": 0,
     "por_cerrar": 12,
-    "compra_agil": 1,
-    "compra_agil_estado": "6189 publicadas revisadas, 131 consultas",
-    "llamadas_api": 32,
-    "desde_cache": 320,
-    "consultas_frenadas": 11,
-    "consultas_fallidas": 1
+    "compra_agil": 2,
+    "compra_agil_estado": "6107 publicadas revisadas, 135 consultas",
+    "llamadas_api": 16,
+    "desde_cache": 333,
+    "consultas_frenadas": 6,
+    "consultas_fallidas": 2
   },
   "alertas": [],
-  "nuevas": [
-    {
-      "codigo": "229-136-LE26",
-      "nombre": "ADQUISICIÓN YO CONTRATACIÓN DE PLATAFORMA WEB GESTIÓN DOCUMENTAL Y CONTROL DE FLUJO USO INSTITUCIONAL MUNICIPALIDAD DE COIHUECO",
-      "organismo": "I MUNICIPALIDAD DE COIHUECO",
-      "unidad": "Departamento de Administración y Finanzas",
-      "tipo": "LE",
-      "cierre": "2027-01-04T15:01:00",
-      "habiles_restantes": 10,
-      "nuevo": true,
-      "visto_desde": "2026-12-17",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~5.5 meses-persona, o sea del orden de $11M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 5.5,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 30,
-      "razones": [
-        "rubro ONU 43232408",
-        "«plataforma web» en el título",
-        "«transformacion digital» en el detalle",
-        "«software» en el detalle",
-        "«gestion documental» en el título",
-        "«desarrollo de plataforma» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=229-136-LE26",
-      "descripcion": "La presente licitación pública corresponde a la contratación del servicio de plataforma \r\nweb gestión documental y control de flujo, para uso institucional de la Municipalidad, \r\ncon la finalidad de mejorar la gestión interna y avanzar en la digitalización de la \r\ninstitución teniendo como marco de referencia la Ley N° 21.180 de Transformación Digital \r\ndel Estado. Se requiere una plataforma en su versión final y el almacenamiento de la \r\ninformación, probada en gestión dentro de instituciones, no la construcción o desarrollo \r\na la medida de ésta."
-    }
-  ],
+  "nuevas": [],
   "por_cerrar": [
     {
       "codigo": "1388974-32-LE26",
@@ -421,54 +387,36 @@
   ],
   "compra_agil": [
     {
-      "codigo": "1593-214-COT26",
-      "nombre": "Servicio tecnológico (plataforma web) de análisis relacional y debida diligencia preventiva",
-      "organismo": "SUPERINTENDENCIA DE SERVICIOS SANITARIOS",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-18 13:00",
-      "monto": "7.280.200 CLP",
-      "monto_clp": 7280200,
+      "codigo": "3694-461-COT26",
+      "nombre": "SERVICIO DE SOPORTE Y MANTENIMIENTO DE SISTEMA DE GESTIÓN DOCUMENTAL MUNICIPAL (SGDOC) – MUNICIPALIDAD DE EL QUISCO, UNIDAD DE INFORMÁTICA.",
+      "organismo": "I MUNICIPALIDAD DE EL QUISCO",
+      "region": "Región de Valparaíso",
+      "cierre": "2026-12-19 11:00",
+      "monto": "6.000.000 CLP",
+      "monto_clp": 6000000,
       "cotizaciones": 0,
-      "puntaje": 10,
+      "puntaje": 11,
       "razones": [
-        "«plataforma web» en el título"
+        "«sistema de gestion» en el título",
+        "«gestion documental» en el título"
       ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1593-214-COT26"
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=3694-461-COT26"
+    },
+    {
+      "codigo": "1422272-7-COT26",
+      "nombre": "Mantencion Sitio Web Wordpress, seguridad, seccion fotos aereas y Licencia Pro.",
+      "organismo": "ASOCIACION DE MUNICIPIOS COSTA ARAUCANIA",
+      "region": "Región de la Araucanía",
+      "cierre": "2026-12-21 13:00",
+      "monto": "340.000 CLP",
+      "monto_clp": 340000,
+      "cotizaciones": 0,
+      "puntaje": 11,
+      "razones": [
+        "«sitio web» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1422272-7-COT26"
     }
   ],
-  "oportunidades": [
-    {
-      "codigo": "229-136-LE26",
-      "nombre": "ADQUISICIÓN YO CONTRATACIÓN DE PLATAFORMA WEB GESTIÓN DOCUMENTAL Y CONTROL DE FLUJO USO INSTITUCIONAL MUNICIPALIDAD DE COIHUECO",
-      "organismo": "I MUNICIPALIDAD DE COIHUECO",
-      "unidad": "Departamento de Administración y Finanzas",
-      "tipo": "LE",
-      "cierre": "2027-01-04T15:01:00",
-      "habiles_restantes": 10,
-      "nuevo": true,
-      "visto_desde": "2026-12-17",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~5.5 meses-persona, o sea del orden de $11M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 5.5,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 30,
-      "razones": [
-        "rubro ONU 43232408",
-        "«plataforma web» en el título",
-        "«transformacion digital» en el detalle",
-        "«software» en el detalle",
-        "«gestion documental» en el título",
-        "«desarrollo de plataforma» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=229-136-LE26",
-      "descripcion": "La presente licitación pública corresponde a la contratación del servicio de plataforma \r\nweb gestión documental y control de flujo, para uso institucional de la Municipalidad, \r\ncon la finalidad de mejorar la gestión interna y avanzar en la digitalización de la \r\ninstitución teniendo como marco de referencia la Ley N° 21.180 de Transformación Digital \r\ndel Estado. Se requiere una plataforma en su versión final y el almacenamiento de la \r\ninformación, probada en gestión dentro de instituciones, no la construcción o desarrollo \r\na la medida de ésta."
-    }
-  ]
+  "oportunidades": []
 }
