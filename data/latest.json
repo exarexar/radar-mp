@@ -1,119 +1,59 @@
 {
-  "generado": "2026-12-16 17:58",
-  "fecha": "2026-12-16",
+  "generado": "2026-12-17 12:45",
+  "fecha": "2026-12-17",
   "horizonte": 20,
-  "fecha_hasta": "2027-01-15",
+  "fecha_hasta": "2027-01-18",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3898,
-    "detalles_consultados": 333,
+    "activas_revisadas": 3978,
+    "detalles_consultados": 334,
     "nuevas": 1,
-    "por_cerrar": 7,
+    "por_cerrar": 12,
     "compra_agil": 1,
-    "compra_agil_estado": "6629 publicadas revisadas, 150 consultas",
-    "llamadas_api": 15,
-    "desde_cache": 324,
-    "consultas_frenadas": 5,
-    "consultas_fallidas": 0
+    "compra_agil_estado": "6189 publicadas revisadas, 131 consultas",
+    "llamadas_api": 32,
+    "desde_cache": 320,
+    "consultas_frenadas": 11,
+    "consultas_fallidas": 1
   },
   "alertas": [],
   "nuevas": [
     {
-      "codigo": "881-24-LE26",
-      "nombre": "SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA",
-      "organismo": "GOBIERNO REGIONAL DE ANTOFAGASTA",
-      "unidad": "GORE ANTOFAGASTA PROGRAMA 01 FUNCIONAMIENTO",
+      "codigo": "229-136-LE26",
+      "nombre": "ADQUISICIÓN YO CONTRATACIÓN DE PLATAFORMA WEB GESTIÓN DOCUMENTAL Y CONTROL DE FLUJO USO INSTITUCIONAL MUNICIPALIDAD DE COIHUECO",
+      "organismo": "I MUNICIPALIDAD DE COIHUECO",
+      "unidad": "Departamento de Administración y Finanzas",
       "tipo": "LE",
-      "cierre": "2026-12-28T15:01:00",
-      "habiles_restantes": 7,
+      "cierre": "2027-01-04T15:01:00",
+      "habiles_restantes": 10,
       "nuevo": true,
-      "visto_desde": "2026-12-16",
-      "monto": "43.500.000 CLP",
+      "visto_desde": "2026-12-17",
+      "monto": "no informado",
       "precio": {
-        "nivel": "roja",
-        "etiqueta": "no paga ni una persona",
-        "detalle": "$43.5M repartidos en 60 meses son $0.7M al mes. No alcanza ni para tener a una persona dedicada.",
-        "monto_clp": 43500000,
-        "meses_contrato": 60.0,
-        "esfuerzo_mp": 12.5,
-        "mensual": 725000
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~5.5 meses-persona, o sea del orden de $11M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 5.5,
+        "mensual": null
       },
-      "veredicto": "nogo",
-      "puntaje": 18,
+      "veredicto": "revisar",
+      "puntaje": 30,
       "razones": [
-        "rubro ONU 81112103",
-        "«sitio web» en el título"
+        "rubro ONU 43232408",
+        "«plataforma web» en el título",
+        "«transformacion digital» en el detalle",
+        "«software» en el detalle",
+        "«gestion documental» en el título",
+        "«desarrollo de plataforma» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=881-24-LE26",
-      "descripcion": "El Gobierno Regional de Antofagasta llama a licitación pública para contratar el servicio “DISEÑO, DESARROLLO, IMPLEMENTACIÓN, ALOJAMIENTO, MANTENCIÓN Y SOPORTE DEL SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA POR 60 MESES”, conforme a las presentes Bases Administrativas, a los Términos de Referencia Bases Técnicas y a los anexos de ambos documentos."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=229-136-LE26",
+      "descripcion": "La presente licitación pública corresponde a la contratación del servicio de plataforma \r\nweb gestión documental y control de flujo, para uso institucional de la Municipalidad, \r\ncon la finalidad de mejorar la gestión interna y avanzar en la digitalización de la \r\ninstitución teniendo como marco de referencia la Ley N° 21.180 de Transformación Digital \r\ndel Estado. Se requiere una plataforma en su versión final y el almacenamiento de la \r\ninformación, probada en gestión dentro de instituciones, no la construcción o desarrollo \r\na la medida de ésta."
     }
   ],
   "por_cerrar": [
-    {
-      "codigo": "1062018-37-LE26",
-      "nombre": "DESARROLLO E IMPLEMENTACIÓN DE PLATAFORMA",
-      "organismo": "DEFENSORIA DE LOS DERECHOS DE LA NIÑEZ",
-      "unidad": "Unidad de Gestión Institucional",
-      "tipo": "LE",
-      "cierre": "2026-12-17T12:02:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-12-11",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~4 meses-persona, o sea del orden de $8M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 6.0,
-        "esfuerzo_mp": 4.0,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 38,
-      "razones": [
-        "rubro ONU 43232408",
-        "«plataforma web» en el detalle",
-        "«software» en el detalle",
-        "«desarrollo de plataforma» en el detalle",
-        "«desarrollo e implementacion» en el título",
-        "combinación: «desarrollo» + «plataforma»"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1062018-37-LE26",
-      "descripcion": "LICITACIÓN PÚBLICA PARA LA CONTRATACIÓN DEL SERVICIO DE DESARROLLO E IMPLEMENTACIÓN DE PLATAFORMA TECNOLÓGICA ESCALABLE Y APLICATIVOS INTEGRADOS ESNNA, SEGUIMIENTO DE RECOMENDACIONES Y RECLAMACIONES PARA LA DEFENSORÍA DE LOS DERECHOS DE LA NIÑEZ"
-    },
-    {
-      "codigo": "4301-77-LR26",
-      "nombre": "implementación y arriendo plataforma de software",
-      "organismo": "I MUNICIPALIDAD DE ZAPALLAR",
-      "unidad": "IMUNI_ ZAPALLAR",
-      "tipo": "LR",
-      "cierre": "2026-12-17T10:00:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-11-18",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~11.1 meses-persona, o sea del orden de $22M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 48.0,
-        "esfuerzo_mp": 11.1,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 19,
-      "razones": [
-        "rubro ONU 43231605",
-        "«software» en el título",
-        "«software de gestion» en el detalle",
-        "combinación: «implementacion» + «plataforma»"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4301-77-LR26",
-      "descripcion": "implementación y arriendo plataforma de software de gestión municipal"
-    },
     {
       "codigo": "1388974-32-LE26",
       "nombre": "SERVICIO DE SOFTWARE WEB FUNCIONARIOS APS 2027",
@@ -121,7 +61,7 @@
       "unidad": "Departamento de Adquisiciones",
       "tipo": "LE",
       "cierre": "2026-12-17T15:00:00",
-      "habiles_restantes": 1,
+      "habiles_restantes": 0,
       "nuevo": false,
       "visto_desde": "2026-12-07",
       "monto": "no informado",
@@ -152,7 +92,7 @@
       "unidad": "I MUNICIPALIDAD DE RENCA",
       "tipo": "LE",
       "cierre": "2026-12-17T15:01:00",
-      "habiles_restantes": 1,
+      "habiles_restantes": 0,
       "nuevo": false,
       "visto_desde": "2026-12-03",
       "monto": "23.000.000 CLP",
@@ -182,7 +122,7 @@
       "unidad": "Municipalidad de lo Barnechea - Adquisiciones - Consistorial",
       "tipo": "LE",
       "cierre": "2026-12-18T12:00:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-07",
       "monto": "no informado",
@@ -213,7 +153,7 @@
       "unidad": "Adquisiciones",
       "tipo": "LE",
       "cierre": "2026-12-18T15:04:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-09",
       "monto": "25.000.000 CLP",
@@ -244,7 +184,7 @@
       "unidad": "Direccion de Compras Publicas de Carabineros",
       "tipo": "LE",
       "cierre": "2026-12-18T15:30:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-04",
       "monto": "70.631.757 CLP",
@@ -265,54 +205,270 @@
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5240-116-LE26",
       "descripcion": "MATERIALIZAR LA ACTUALIZACIÓN DE SOFTWARE FORENSE PARA LA OBTENCIÓN DE DATOS DESDE DISPOSITIVOS MÓVILES PARA CARABINEROS DE CHILE"
+    },
+    {
+      "codigo": "701-34-LE26",
+      "nombre": "SERVICIO DE SOPORTE Y MANTENIMIENTO DEL SITIO WEB",
+      "organismo": "SERV NACIONAL DE PESCA",
+      "unidad": "D.N - Servicio Nacional de Pesca y Acuicultura",
+      "tipo": "LE",
+      "cierre": "2026-12-21T16:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-11",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 23,
+      "razones": [
+        "rubro ONU 81111506",
+        "«programacion» en el detalle",
+        "«sitio web» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=701-34-LE26",
+      "descripcion": "Para el mantenimiento o readecuación de los sistemas informáticos, para mantener su vigencia o utilidad se requiere proporcionar un servicio integral de soporte y mantenimiento del sitio web SERNAPESCA y los Sistemas informáticos desarrollados en lenguaje de código abierto PHP, tanto para las aplicaciones y módulos que actualmente están en operación y también para servicios externos y complementarios dependientes de éste y de apoyo a la gestión de SERNAPESCA."
+    },
+    {
+      "codigo": "3784-86-L126",
+      "nombre": "HOSTING PLATAFORMA GESTION DOCUMENTAL 2FA RESPALDO SOPORTE MANTENCION Y ACTUALIZACION. ADMINISTRACION MUNICIPAL.",
+      "organismo": "I MUNICIPALIDAD DE COELEMU",
+      "unidad": "Adquisiciones ",
+      "tipo": "L1",
+      "cierre": "2026-12-21T15:25:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-15",
+      "monto": "3.000.000 CLP",
+      "precio": {
+        "nivel": "roja",
+        "etiqueta": "no paga ni una persona",
+        "detalle": "$3.0M repartidos en 12 meses son $0.2M al mes. No alcanza ni para tener a una persona dedicada.",
+        "monto_clp": 3000000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 5.5,
+        "mensual": 250000
+      },
+      "veredicto": "nogo",
+      "puntaje": 21,
+      "razones": [
+        "rubro ONU 81112105",
+        "«gestion documental» en el título",
+        "«hosting» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3784-86-L126",
+      "descripcion": "HOSTING PLATAFORMA GESTION DOCUMENTAL, 2FA, RESPALDO, SOPORTE, MANTENCION Y ACTUALIZACION. ADMINISTRACION MUNICIPAL."
+    },
+    {
+      "codigo": "601-20-CO26",
+      "nombre": "SERVICIO DE HOSTING INFRAESTRUCTURA Y OTROS",
+      "organismo": "SUPERINTENDENCIA DE SALUD",
+      "unidad": "Superintendencia de Salud",
+      "tipo": "CO",
+      "cierre": "2026-12-21T15:10:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-10",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~5.3 meses-persona, o sea del orden de $11M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 5.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 20,
+      "razones": [
+        "rubro ONU 81112105",
+        "«sitio web» en el detalle",
+        "«hosting» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=601-20-CO26",
+      "descripcion": "La Superintendencia de Salud, en adelante e indistintamente “la Superintendencia”, convoca a Licitación Privada a las personas naturales y jurídicas para que participen y presenten propuestas en el actual proceso de licitación de esta entidad, que administra a través del Portal de Mercado Público para la contratación de los servicios de hosting, infraestructura, almacenamiento, diseño, desarrollo, mantención, soporte y migración del contenido de su actual sitio web."
+    },
+    {
+      "codigo": "3382-15-L126",
+      "nombre": "CONTRATO DE SERVICIO DE SOFTWARE DE GESTION DE PERSONAL CON SOPORTE Y ACCESORIOS PARA CONTROL DE ASISTENCIAL",
+      "organismo": "DIVISION LOGISTICA DEL EJERCITO",
+      "unidad": "Centro Clínico Militar Concepción",
+      "tipo": "L1",
+      "cierre": "2026-12-21T15:30:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-15",
+      "monto": "6.400.000 CLP",
+      "precio": {
+        "nivel": "amarilla",
+        "etiqueta": "margen apretado",
+        "detalle": "$6.4M contra ~$6M de costo estimado (2.8 meses-persona). Se puede, pero sin espacio para imprevistos.",
+        "monto_clp": 6400000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 2.8,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 18,
+      "razones": [
+        "rubro ONU 43231505",
+        "«sistema de gestion» en el detalle",
+        "«software» en el título",
+        "«software de gestion» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3382-15-L126",
+      "descripcion": "El objetivo de la presente contratación es implementar un Sistema de Gestión de Personas para el CCM “Concepción” y sus unidades dependientes, orientado a dar solución a los requerimientos derivados de las funciones comunes y diarias de la institución."
+    },
+    {
+      "codigo": "1177296-26-LE26",
+      "nombre": "PLATAFORMA DE ASIGNACIÓN RENDICIÓN DE GASTOS ETC",
+      "organismo": "SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA NIÑEZ Y ADOLESCENCI",
+      "unidad": "SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA",
+      "tipo": "LE",
+      "cierre": "2026-12-21T15:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-30",
+      "monto": "48.001.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$48.0M contra ~$14M de costo estimado (6.9 meses-persona), $1.8M al mes por 27 meses.",
+        "monto_clp": 48001000,
+        "meses_contrato": 27.0,
+        "esfuerzo_mp": 6.9,
+        "mensual": 1777815
+      },
+      "veredicto": "revisar",
+      "puntaje": 16,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo de plataforma» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1177296-26-LE26",
+      "descripcion": "SERVICIO DE PLATAFORMA DE ASIGNACIÓN, RENDICIÓN DE GASTOS, CONTROL\r\nY TRAZABILIDAD DE TARJETAS GIFT CARD"
+    },
+    {
+      "codigo": "1562-100-LE26",
+      "nombre": "SOFTWARE CATALYST PROFESSIONAL – PAQUETE SATELLITE",
+      "organismo": "SERVICIO NACIONAL DE GEOLOGIA Y MINERIA",
+      "unidad": "Servicio Nacional de Geología y Minería",
+      "tipo": "LE",
+      "cierre": "2026-12-21T15:30:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-10",
+      "monto": "12.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$12.0M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 12000000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1562-100-LE26",
+      "descripcion": "El Servicio Nacional de Geología y Minería SERNAGEOMIN, a través del Subdepartamento de Analítica Territorial, requiere la adquisición de una suscripción anual del software CATALYST Professional PCI Geomatics, en su paquete Satellite Optical, destinada al procesamiento fotogramétrico y al análisis de imágenes satelitales ópticas de alta y muy alta resolución."
+    },
+    {
+      "codigo": "1590-11-LE26",
+      "nombre": "Adquisición 40 licencias software edición avanzada",
+      "organismo": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+      "unidad": "Subsecretaría de Agricultura",
+      "tipo": "LE",
+      "cierre": "2026-12-21T15:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-09",
+      "monto": "13.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$13.0M contra ~$3M de costo estimado (1.7 meses-persona).",
+        "monto_clp": 13000000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1590-11-LE26",
+      "descripcion": "Nombre de la adquisición: Adquisición de 40 licencias anuales de software de edición avanzada de documentos PDF.\r\n\r\nObjetivo: adquirir licencias destinadas a los equipos del nivel central y de las Secretarías Regionales Ministeriales, con el fin de que los profesionales de la institución cuenten con una herramienta que les permita crear, editar, convertir, combinar y proteger documentos en formato PDF de manera eficiente, facilitando el flujo digital de expedientes, la firma electrónica y el reconocimiento óptico de caracteres OCR en sus labores diarias."
     }
   ],
   "compra_agil": [
     {
-      "codigo": "188-547-COT26",
-      "nombre": "MEMO N.° 146 “ADQUISICIÓN SERVICIO DE PLATAFORMA INFORMATICA PARA LA GESTIÓN DE EXPEDIENTES INSTITUCIONALES POR 3 MESES “.",
-      "organismo": "CORP MUNICIPAL DE EDUC SALUD CULTURA Y RECREACION DE LA FLORIDA",
+      "codigo": "1593-214-COT26",
+      "nombre": "Servicio tecnológico (plataforma web) de análisis relacional y debida diligencia preventiva",
+      "organismo": "SUPERINTENDENCIA DE SERVICIOS SANITARIOS",
       "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-17 16:55",
-      "monto": "2.700.000 CLP",
-      "monto_clp": 2700000,
+      "cierre": "2026-12-18 13:00",
+      "monto": "7.280.200 CLP",
+      "monto_clp": 7280200,
       "cotizaciones": 0,
-      "puntaje": 9,
+      "puntaje": 10,
       "razones": [
-        "«plataforma informatica» en el título"
+        "«plataforma web» en el título"
       ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=188-547-COT26"
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1593-214-COT26"
     }
   ],
   "oportunidades": [
     {
-      "codigo": "881-24-LE26",
-      "nombre": "SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA",
-      "organismo": "GOBIERNO REGIONAL DE ANTOFAGASTA",
-      "unidad": "GORE ANTOFAGASTA PROGRAMA 01 FUNCIONAMIENTO",
+      "codigo": "229-136-LE26",
+      "nombre": "ADQUISICIÓN YO CONTRATACIÓN DE PLATAFORMA WEB GESTIÓN DOCUMENTAL Y CONTROL DE FLUJO USO INSTITUCIONAL MUNICIPALIDAD DE COIHUECO",
+      "organismo": "I MUNICIPALIDAD DE COIHUECO",
+      "unidad": "Departamento de Administración y Finanzas",
       "tipo": "LE",
-      "cierre": "2026-12-28T15:01:00",
-      "habiles_restantes": 7,
+      "cierre": "2027-01-04T15:01:00",
+      "habiles_restantes": 10,
       "nuevo": true,
-      "visto_desde": "2026-12-16",
-      "monto": "43.500.000 CLP",
+      "visto_desde": "2026-12-17",
+      "monto": "no informado",
       "precio": {
-        "nivel": "roja",
-        "etiqueta": "no paga ni una persona",
-        "detalle": "$43.5M repartidos en 60 meses son $0.7M al mes. No alcanza ni para tener a una persona dedicada.",
-        "monto_clp": 43500000,
-        "meses_contrato": 60.0,
-        "esfuerzo_mp": 12.5,
-        "mensual": 725000
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~5.5 meses-persona, o sea del orden de $11M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 5.5,
+        "mensual": null
       },
-      "veredicto": "nogo",
-      "puntaje": 18,
+      "veredicto": "revisar",
+      "puntaje": 30,
       "razones": [
-        "rubro ONU 81112103",
-        "«sitio web» en el título"
+        "rubro ONU 43232408",
+        "«plataforma web» en el título",
+        "«transformacion digital» en el detalle",
+        "«software» en el detalle",
+        "«gestion documental» en el título",
+        "«desarrollo de plataforma» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=881-24-LE26",
-      "descripcion": "El Gobierno Regional de Antofagasta llama a licitación pública para contratar el servicio “DISEÑO, DESARROLLO, IMPLEMENTACIÓN, ALOJAMIENTO, MANTENCIÓN Y SOPORTE DEL SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA POR 60 MESES”, conforme a las presentes Bases Administrativas, a los Términos de Referencia Bases Técnicas y a los anexos de ambos documentos."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=229-136-LE26",
+      "descripcion": "La presente licitación pública corresponde a la contratación del servicio de plataforma \r\nweb gestión documental y control de flujo, para uso institucional de la Municipalidad, \r\ncon la finalidad de mejorar la gestión interna y avanzar en la digitalización de la \r\ninstitución teniendo como marco de referencia la Ley N° 21.180 de Transformación Digital \r\ndel Estado. Se requiere una plataforma en su versión final y el almacenamiento de la \r\ninformación, probada en gestión dentro de instituciones, no la construcción o desarrollo \r\na la medida de ésta."
     }
   ]
 }
