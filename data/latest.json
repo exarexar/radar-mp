@@ -1,24 +1,57 @@
 {
-  "generado": "2026-12-18 12:42",
+  "generado": "2026-12-18 14:38",
   "fecha": "2026-12-18",
   "horizonte": 20,
   "fecha_hasta": "2027-01-19",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 4033,
-    "detalles_consultados": 334,
-    "nuevas": 0,
+    "activas_revisadas": 4084,
+    "detalles_consultados": 339,
+    "nuevas": 1,
     "por_cerrar": 11,
-    "compra_agil": 3,
-    "compra_agil_estado": "5392 publicadas revisadas, 117 consultas",
-    "llamadas_api": 122,
-    "desde_cache": 285,
-    "consultas_frenadas": 43,
+    "compra_agil": 1,
+    "compra_agil_estado": "5337 publicadas revisadas, 115 consultas",
+    "llamadas_api": 47,
+    "desde_cache": 333,
+    "consultas_frenadas": 11,
     "consultas_fallidas": 6
   },
   "alertas": [],
-  "nuevas": [],
+  "nuevas": [
+    {
+      "codigo": "1232911-12-LE26",
+      "nombre": "SERVICIO DE PAGINA WEB CORPORATIVA",
+      "organismo": "Corporación Municipal de Deportes de Colina",
+      "unidad": "Corporación Municipal de Deportes de Colina",
+      "tipo": "LE",
+      "cierre": "2026-12-29T14:00:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-18",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 17,
+      "razones": [
+        "rubro ONU 43232107",
+        "«pagina web» en el título",
+        "«software» en el detalle",
+        "«hosting» en el detalle",
+        "ruido: «licenciamiento» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1232911-12-LE26",
+      "descripcion": "2.1 Servicio Software SaaS\r\nDeberá entregarse como un servicio de suscripción licenciamiento de uso, alojado en infraestructura en la nube provista y administrada por el oferente adjudicado, incluyendo dentro del precio del servicio, sin costo adicional para la Corporación:\r\n•\tEl hospedaje hosting, mantención, actualización de versiones y seguridad de la plataforma.\r\n•\tLos respaldos periódicos de la información y su disponibilidad conforme al nivel de servicio SLA exigido en el punto 4.19 de las presentes Bases Técnicas.\r\n•\tLas actualizaciones funcionales y correctivas del sistema durante toda la vigencia del contrato, sin costos adicionales por desarrollo.\r\n•\tEl soporte técnico y funcional descrito en el punto 4.19.\r\nEl oferente deberá indicar expresamente en su propuesta que el servicio se presta bajo modalidad SaaS, describiendo el modelo de suscripción, la infraestructura tecnológica"
+    }
+  ],
   "por_cerrar": [
     {
       "codigo": "3697-53-LE26",
@@ -354,52 +387,53 @@
   ],
   "compra_agil": [
     {
-      "codigo": "5178-6125-COT26",
-      "nombre": "SERVICIO INTEGRAL DE DISENO, DESARROLLO, IMPLEMENTACION, CONFIGURACION Y PUESTA EN MARCHA DE UNA PLATAFORMA WEB EDUCATIVA DESTINADA/SP 1074664  KS",
-      "organismo": "UNIVERSIDAD DE CHILE",
+      "codigo": "1211839-698-COT26",
+      "nombre": "DIAGNOSTICO, DISEÑO Y DESARROLLO DE PROYECTO ELECTRICO EN OFICINAS DE NEUROPUENTE",
+      "organismo": "CORP MUNIC EDUC SALUD Y ATENCION",
       "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-21 11:30",
-      "monto": "780.000 CLP",
-      "monto_clp": 780000,
+      "cierre": "2026-12-21 09:00",
+      "monto": "2.000.000 CLP",
+      "monto_clp": 2000000,
       "cotizaciones": 0,
-      "puntaje": 22,
+      "puntaje": 11,
       "razones": [
-        "«plataforma web» en el título",
-        "combinación: «desarrollo» + «plataforma»"
+        "«diseno y desarrollo» en el título"
       ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=5178-6125-COT26"
-    },
-    {
-      "codigo": "1224953-820-COT26",
-      "nombre": "SERVICIO DE ARRIENDO DE SOFTWARE DE GESTIÓN DE CARRERA FUNCIONARIA Y RECURSOS HUMANOS 2027 - DESAM ANCUD",
-      "organismo": "CORP MUNICIP ANCUD PARA LA EDUCAC SALUD",
-      "region": "Región de los Lagos",
-      "cierre": "2026-12-18 16:00",
-      "monto": "4.300.000 CLP",
-      "monto_clp": 4300000,
-      "cotizaciones": 0,
-      "puntaje": 10,
-      "razones": [
-        "«software» en el título",
-        "«software de gestion» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1224953-820-COT26"
-    },
-    {
-      "codigo": "1404452-86-COT26",
-      "nombre": "Servicio de implementación, habilitación y operación de plataforma digital SaaS",
-      "organismo": "ASOCIACION DE MUNICIPALIDADES PARQUE CORDILLERA",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-21 15:00",
-      "monto": "7.208.000 CLP",
-      "monto_clp": 7208000,
-      "cotizaciones": 0,
-      "puntaje": 9,
-      "razones": [
-        "combinación: «implementacion» + «plataforma»"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1404452-86-COT26"
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1211839-698-COT26"
     }
   ],
-  "oportunidades": []
+  "oportunidades": [
+    {
+      "codigo": "1232911-12-LE26",
+      "nombre": "SERVICIO DE PAGINA WEB CORPORATIVA",
+      "organismo": "Corporación Municipal de Deportes de Colina",
+      "unidad": "Corporación Municipal de Deportes de Colina",
+      "tipo": "LE",
+      "cierre": "2026-12-29T14:00:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-18",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 17,
+      "razones": [
+        "rubro ONU 43232107",
+        "«pagina web» en el título",
+        "«software» en el detalle",
+        "«hosting» en el detalle",
+        "ruido: «licenciamiento» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1232911-12-LE26",
+      "descripcion": "2.1 Servicio Software SaaS\r\nDeberá entregarse como un servicio de suscripción licenciamiento de uso, alojado en infraestructura en la nube provista y administrada por el oferente adjudicado, incluyendo dentro del precio del servicio, sin costo adicional para la Corporación:\r\n•\tEl hospedaje hosting, mantención, actualización de versiones y seguridad de la plataforma.\r\n•\tLos respaldos periódicos de la información y su disponibilidad conforme al nivel de servicio SLA exigido en el punto 4.19 de las presentes Bases Técnicas.\r\n•\tLas actualizaciones funcionales y correctivas del sistema durante toda la vigencia del contrato, sin costos adicionales por desarrollo.\r\n•\tEl soporte técnico y funcional descrito en el punto 4.19.\r\nEl oferente deberá indicar expresamente en su propuesta que el servicio se presta bajo modalidad SaaS, describiendo el modelo de suscripción, la infraestructura tecnológica"
+    }
+  ]
 }
