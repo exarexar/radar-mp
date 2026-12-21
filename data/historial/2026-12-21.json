@@ -1,88 +1,24 @@
 {
-  "generado": "2026-12-21 15:51",
+  "generado": "2026-12-21 17:59",
   "fecha": "2026-12-21",
   "horizonte": 20,
   "fecha_hasta": "2027-01-20",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3838,
-    "detalles_consultados": 307,
-    "nuevas": 2,
+    "activas_revisadas": 3742,
+    "detalles_consultados": 306,
+    "nuevas": 0,
     "por_cerrar": 5,
     "compra_agil": 0,
-    "compra_agil_estado": "3774 publicadas revisadas, 87 consultas",
-    "llamadas_api": 169,
-    "desde_cache": 236,
-    "consultas_frenadas": 69,
+    "compra_agil_estado": "4402 publicadas revisadas, 99 consultas",
+    "llamadas_api": 61,
+    "desde_cache": 294,
+    "consultas_frenadas": 13,
     "consultas_fallidas": 7
   },
   "alertas": [],
-  "nuevas": [
-    {
-      "codigo": "3960-103-L126",
-      "nombre": "SERVICIO DE HOSTING VPS SERVIDOR VIRTUAL",
-      "organismo": "I MUNICIPALIDAD DE HUALANE",
-      "unidad": "Finanzas Municipales",
-      "tipo": "L1",
-      "cierre": "2026-12-28T15:01:00",
-      "habiles_restantes": 4,
-      "nuevo": true,
-      "visto_desde": "2026-12-21",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~2.9 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 2.9,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 31,
-      "razones": [
-        "rubro ONU 81112105",
-        "«ciberseguridad» en el detalle",
-        "«hosting» en el título",
-        "«vps» en el título",
-        "«servidor virtual» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3960-103-L126",
-      "descripcion": "La Ilustre Municipalidad de Hualañé requiere contratar un Servicio de Servidor Virtual\r\nEnterprise VPS semidedicado para hospedar los sitios web y servicios de la\r\nMunicipalidad de Hualañé, incluyendo migración completa desde el proveedor actual,\r\noperación continua, soporte 247 y medidas de ciberseguridad y continuidad operativa\r\nconforme a la normativa vigente ver numeral 23, a través de su Departamento de\r\nInformática perteneciente a la Administración Municipal, según lo establecido en las\r\npresentes Bases de Licitación."
-    },
-    {
-      "codigo": "2343-42-LE26",
-      "nombre": "Servicio Integral de Plataforma Cloud",
-      "organismo": "I MUNICIPALIDAD DE SANTIAGO",
-      "unidad": "DEPARTAMENTO DE COMPRAS",
-      "tipo": "LE",
-      "cierre": "2027-01-04T15:01:00",
-      "habiles_restantes": 8,
-      "nuevo": true,
-      "visto_desde": "2026-12-21",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~3.9 meses-persona, o sea del orden de $8M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 3.9,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 16,
-      "razones": [
-        "rubro ONU 43232408",
-        "«plataforma web» en el detalle",
-        "«software» en el detalle",
-        "«desarrollo de plataforma» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2343-42-LE26",
-      "descripcion": "La Ilustre Municipalidad de Santiago en el cumplimiento de sus funciones establecidas en la Ley N°18.695 Orgánica Constitucional de Municipalidad, requiere contratar la ejecución de la iniciativa denominada “SERVICIO INTEGRAL DE PLATAFORMA CLOUD PARA LA GESTIÓN DE INTERACCIONES VECINALES Y RESPUESTA A INCIDENTES DE SEGURIDAD COMUNAL.”"
-    }
-  ],
+  "nuevas": [],
   "por_cerrar": [
     {
       "codigo": "4406-30-LE26",
@@ -236,69 +172,5 @@
     }
   ],
   "compra_agil": [],
-  "oportunidades": [
-    {
-      "codigo": "3960-103-L126",
-      "nombre": "SERVICIO DE HOSTING VPS SERVIDOR VIRTUAL",
-      "organismo": "I MUNICIPALIDAD DE HUALANE",
-      "unidad": "Finanzas Municipales",
-      "tipo": "L1",
-      "cierre": "2026-12-28T15:01:00",
-      "habiles_restantes": 4,
-      "nuevo": true,
-      "visto_desde": "2026-12-21",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~2.9 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 2.9,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 31,
-      "razones": [
-        "rubro ONU 81112105",
-        "«ciberseguridad» en el detalle",
-        "«hosting» en el título",
-        "«vps» en el título",
-        "«servidor virtual» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3960-103-L126",
-      "descripcion": "La Ilustre Municipalidad de Hualañé requiere contratar un Servicio de Servidor Virtual\r\nEnterprise VPS semidedicado para hospedar los sitios web y servicios de la\r\nMunicipalidad de Hualañé, incluyendo migración completa desde el proveedor actual,\r\noperación continua, soporte 247 y medidas de ciberseguridad y continuidad operativa\r\nconforme a la normativa vigente ver numeral 23, a través de su Departamento de\r\nInformática perteneciente a la Administración Municipal, según lo establecido en las\r\npresentes Bases de Licitación."
-    },
-    {
-      "codigo": "2343-42-LE26",
-      "nombre": "Servicio Integral de Plataforma Cloud",
-      "organismo": "I MUNICIPALIDAD DE SANTIAGO",
-      "unidad": "DEPARTAMENTO DE COMPRAS",
-      "tipo": "LE",
-      "cierre": "2027-01-04T15:01:00",
-      "habiles_restantes": 8,
-      "nuevo": true,
-      "visto_desde": "2026-12-21",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~3.9 meses-persona, o sea del orden de $8M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 3.9,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 16,
-      "razones": [
-        "rubro ONU 43232408",
-        "«plataforma web» en el detalle",
-        "«software» en el detalle",
-        "«desarrollo de plataforma» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2343-42-LE26",
-      "descripcion": "La Ilustre Municipalidad de Santiago en el cumplimiento de sus funciones establecidas en la Ley N°18.695 Orgánica Constitucional de Municipalidad, requiere contratar la ejecución de la iniciativa denominada “SERVICIO INTEGRAL DE PLATAFORMA CLOUD PARA LA GESTIÓN DE INTERACCIONES VECINALES Y RESPUESTA A INCIDENTES DE SEGURIDAD COMUNAL.”"
-    }
-  ]
+  "oportunidades": []
 }
