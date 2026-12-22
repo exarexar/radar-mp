@@ -1,113 +1,55 @@
 {
-  "generado": "2026-12-22 13:39",
+  "generado": "2026-12-22 16:07",
   "fecha": "2026-12-22",
   "horizonte": 20,
   "fecha_hasta": "2027-01-21",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3767,
-    "detalles_consultados": 308,
-    "nuevas": 3,
+    "activas_revisadas": 3675,
+    "detalles_consultados": 299,
+    "nuevas": 1,
     "por_cerrar": 6,
-    "compra_agil": 2,
-    "compra_agil_estado": "4502 publicadas revisadas, 98 consultas",
-    "llamadas_api": 79,
-    "desde_cache": 280,
-    "consultas_frenadas": 17,
-    "consultas_fallidas": 7
+    "compra_agil": 0,
+    "compra_agil_estado": "4429 publicadas revisadas, 97 consultas",
+    "llamadas_api": 55,
+    "desde_cache": 294,
+    "consultas_frenadas": 7,
+    "consultas_fallidas": 8
   },
   "alertas": [],
   "nuevas": [
     {
-      "codigo": "885-123-LE26",
-      "nombre": "Servicio de soporte especializado mantenimiento y continuidad operacional de la plataforma institucional de gestión de identidades y control de acceso de la Contraloría General de la República",
-      "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
-      "unidad": "Contraloría General de la República",
+      "codigo": "840405-16-LE26",
+      "nombre": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA",
+      "organismo": "I MUNICIPALIDAD DE RIO CLARO",
+      "unidad": "SECPLAN",
       "tipo": "LE",
-      "cierre": "2027-01-04T16:00:00",
-      "habiles_restantes": 7,
+      "cierre": "2026-12-30T09:30:00",
+      "habiles_restantes": 5,
       "nuevo": true,
       "visto_desde": "2026-12-22",
-      "monto": "60.000.000 CLP",
+      "monto": "no informado",
       "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$60.0M contra ~$6M de costo estimado (2.9 meses-persona), $5.0M al mes por 12 meses.",
-        "monto_clp": 60000000,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 2.9,
-        "mensual": 5000000
-      },
-      "veredicto": "revisar",
-      "puntaje": 10,
-      "razones": [
-        "rubro ONU 81111812"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=885-123-LE26",
-      "descripcion": "La Contraloría General de la República –en adelante CGR- llama a presentar ofertas para contratar los servicios de soporte especializado, mantenimiento y continuidad operacional de la Plataforma Institucional de Gestión de Identidades y Control de Acceso de la Contraloría General de la República, por un período de 12 meses."
-    },
-    {
-      "codigo": "5586-206-LE26",
-      "nombre": "DESARROLLO DE SOFTWARE PARA ACTUALIZACIÓN Y NUEVAS VISUALIZACIONES DEL SISTEMA DE SEGUIMIENTO DE PREGRADO Y POSTGRADO",
-      "organismo": "UNIVERSIDAD DE LA FRONTERA",
-      "unidad": "Universidad de la Frontera",
-      "tipo": "LE",
-      "cierre": "2027-01-08T17:00:00",
-      "habiles_restantes": 11,
-      "nuevo": true,
-      "visto_desde": "2026-12-22",
-      "monto": "42.990.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$43.0M contra ~$11M de costo estimado (5.4 meses-persona).",
-        "monto_clp": 42990000,
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~2.8 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
         "meses_contrato": null,
-        "esfuerzo_mp": 5.4,
+        "esfuerzo_mp": 2.8,
         "mensual": null
       },
-      "veredicto": "go",
-      "puntaje": 36,
-      "razones": [
-        "rubro ONU 43231512",
-        "«desarrollo de software» en el título",
-        "«software» en el título",
-        "«software de gestion» en el detalle",
-        "combinación: «desarrollo» + «sistema»"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5586-206-LE26",
-      "descripcion": "DESARROLLO DE SOFTWARE PARA ACTUALIZACIÓN Y NUEVAS VISUALIZACIONES DEL SISTEMA DE SEGUIMIENTO DE PREGRADO Y POSTGRADO"
-    },
-    {
-      "codigo": "4451-142-LE26",
-      "nombre": "CONTRATACION SOFTWAREEQUIPAMIENTO Y ARRIENDO LICENCIA INVENTARIO",
-      "organismo": "I MUNICIPALIDAD DE SAN CLEMENTE",
-      "unidad": "UNIDAD DE COMPRAS MUNICIPALES",
-      "tipo": "LE",
-      "cierre": "2027-01-14T15:00:00",
-      "habiles_restantes": 15,
-      "nuevo": true,
-      "visto_desde": "2026-12-22",
-      "monto": "40.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$40.0M contra ~$13M de costo estimado (6.3 meses-persona), $1.7M al mes por 24 meses.",
-        "monto_clp": 40000000,
-        "meses_contrato": 24.0,
-        "esfuerzo_mp": 6.3,
-        "mensual": 1666667
-      },
       "veredicto": "revisar",
-      "puntaje": 10,
+      "puntaje": 22,
       "razones": [
-        "rubro ONU 43231508",
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
         "«software» en el detalle",
-        "«software de gestion» en el detalle"
+        "«gestion documental» en el título",
+        "«desarrollo de plataforma» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4451-142-LE26",
-      "descripcion": "Requiere la  contratación de software, equipamiento y Arriendo de licencias para la implementación de un sistema de inventario municipal mediante tecnología RFID”. el cual será financiado por la I. Municipalidad de San Clemente a través del presupuesto 2026 y posteriores."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=840405-16-LE26",
+      "descripcion": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA "
     }
   ],
   "por_cerrar": [
@@ -296,129 +238,39 @@
       "descripcion": "Que es necesario establecer Convenio para el normal funcionamiento del Hospital de Castro, según bases y requerimientos técnicos adjuntos."
     }
   ],
-  "compra_agil": [
-    {
-      "codigo": "623663-98-COT26",
-      "nombre": "Servicio de Desarrollo, Mantenimiento y Soporte Especializado de Plataforma Odoo 16",
-      "organismo": "AGENCIA CHILENA DE EFICIENCIA ENERGETICA",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-23 15:00",
-      "monto": "7.200.000 CLP",
-      "monto_clp": 7200000,
-      "cotizaciones": 0,
-      "puntaje": 12,
-      "razones": [
-        "combinación: «desarrollo» + «plataforma»"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=623663-98-COT26"
-    },
-    {
-      "codigo": "2324-1469-COT26",
-      "nombre": "TÓTEM DE AUTOATENCIÓN Y 2 MONITORES DE LLAMADO DE TURNOS CON SOFTWARE DE GESTIÓN DE FILAS Y SOPORTE POR 6 MESES/ DEPTO. DE LICENCIAS DE CONDUCIR- DIRECCIÓN DE TRÁNSITO",
-      "organismo": "I MUNICIPALIDAD DE PUERTO MONTT",
-      "region": "Región de los Lagos",
-      "cierre": "2026-12-23 16:00",
-      "monto": "4.802.840 CLP",
-      "monto_clp": 4802840,
-      "cotizaciones": 0,
-      "puntaje": 10,
-      "razones": [
-        "«software» en el título",
-        "«software de gestion» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2324-1469-COT26"
-    }
-  ],
+  "compra_agil": [],
   "oportunidades": [
     {
-      "codigo": "885-123-LE26",
-      "nombre": "Servicio de soporte especializado mantenimiento y continuidad operacional de la plataforma institucional de gestión de identidades y control de acceso de la Contraloría General de la República",
-      "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
-      "unidad": "Contraloría General de la República",
+      "codigo": "840405-16-LE26",
+      "nombre": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA",
+      "organismo": "I MUNICIPALIDAD DE RIO CLARO",
+      "unidad": "SECPLAN",
       "tipo": "LE",
-      "cierre": "2027-01-04T16:00:00",
-      "habiles_restantes": 7,
+      "cierre": "2026-12-30T09:30:00",
+      "habiles_restantes": 5,
       "nuevo": true,
       "visto_desde": "2026-12-22",
-      "monto": "60.000.000 CLP",
+      "monto": "no informado",
       "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$60.0M contra ~$6M de costo estimado (2.9 meses-persona), $5.0M al mes por 12 meses.",
-        "monto_clp": 60000000,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 2.9,
-        "mensual": 5000000
-      },
-      "veredicto": "revisar",
-      "puntaje": 10,
-      "razones": [
-        "rubro ONU 81111812"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=885-123-LE26",
-      "descripcion": "La Contraloría General de la República –en adelante CGR- llama a presentar ofertas para contratar los servicios de soporte especializado, mantenimiento y continuidad operacional de la Plataforma Institucional de Gestión de Identidades y Control de Acceso de la Contraloría General de la República, por un período de 12 meses."
-    },
-    {
-      "codigo": "5586-206-LE26",
-      "nombre": "DESARROLLO DE SOFTWARE PARA ACTUALIZACIÓN Y NUEVAS VISUALIZACIONES DEL SISTEMA DE SEGUIMIENTO DE PREGRADO Y POSTGRADO",
-      "organismo": "UNIVERSIDAD DE LA FRONTERA",
-      "unidad": "Universidad de la Frontera",
-      "tipo": "LE",
-      "cierre": "2027-01-08T17:00:00",
-      "habiles_restantes": 11,
-      "nuevo": true,
-      "visto_desde": "2026-12-22",
-      "monto": "42.990.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$43.0M contra ~$11M de costo estimado (5.4 meses-persona).",
-        "monto_clp": 42990000,
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~2.8 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
         "meses_contrato": null,
-        "esfuerzo_mp": 5.4,
+        "esfuerzo_mp": 2.8,
         "mensual": null
       },
-      "veredicto": "go",
-      "puntaje": 36,
-      "razones": [
-        "rubro ONU 43231512",
-        "«desarrollo de software» en el título",
-        "«software» en el título",
-        "«software de gestion» en el detalle",
-        "combinación: «desarrollo» + «sistema»"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5586-206-LE26",
-      "descripcion": "DESARROLLO DE SOFTWARE PARA ACTUALIZACIÓN Y NUEVAS VISUALIZACIONES DEL SISTEMA DE SEGUIMIENTO DE PREGRADO Y POSTGRADO"
-    },
-    {
-      "codigo": "4451-142-LE26",
-      "nombre": "CONTRATACION SOFTWAREEQUIPAMIENTO Y ARRIENDO LICENCIA INVENTARIO",
-      "organismo": "I MUNICIPALIDAD DE SAN CLEMENTE",
-      "unidad": "UNIDAD DE COMPRAS MUNICIPALES",
-      "tipo": "LE",
-      "cierre": "2027-01-14T15:00:00",
-      "habiles_restantes": 15,
-      "nuevo": true,
-      "visto_desde": "2026-12-22",
-      "monto": "40.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$40.0M contra ~$13M de costo estimado (6.3 meses-persona), $1.7M al mes por 24 meses.",
-        "monto_clp": 40000000,
-        "meses_contrato": 24.0,
-        "esfuerzo_mp": 6.3,
-        "mensual": 1666667
-      },
       "veredicto": "revisar",
-      "puntaje": 10,
+      "puntaje": 22,
       "razones": [
-        "rubro ONU 43231508",
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
         "«software» en el detalle",
-        "«software de gestion» en el detalle"
+        "«gestion documental» en el título",
+        "«desarrollo de plataforma» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4451-142-LE26",
-      "descripcion": "Requiere la  contratación de software, equipamiento y Arriendo de licencias para la implementación de un sistema de inventario municipal mediante tecnología RFID”. el cual será financiado por la I. Municipalidad de San Clemente a través del presupuesto 2026 y posteriores."
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=840405-16-LE26",
+      "descripcion": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA "
     }
   ]
 }
