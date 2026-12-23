@@ -1,116 +1,25 @@
 {
-  "generado": "2026-12-23 13:29",
+  "generado": "2026-12-23 15:55",
   "fecha": "2026-12-23",
   "horizonte": 20,
   "fecha_hasta": "2027-01-22",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3838,
-    "detalles_consultados": 314,
+    "activas_revisadas": 3770,
+    "detalles_consultados": 298,
     "nuevas": 0,
-    "por_cerrar": 9,
-    "compra_agil": 3,
-    "compra_agil_estado": "4274 publicadas revisadas, 94 consultas",
-    "llamadas_api": 79,
-    "desde_cache": 291,
-    "consultas_frenadas": 16,
-    "consultas_fallidas": 8
+    "por_cerrar": 7,
+    "compra_agil": 2,
+    "compra_agil_estado": "4117 publicadas revisadas, 102 consultas",
+    "llamadas_api": 59,
+    "desde_cache": 295,
+    "consultas_frenadas": 14,
+    "consultas_fallidas": 9
   },
   "alertas": [],
   "nuevas": [],
   "por_cerrar": [
-    {
-      "codigo": "3784-86-L126",
-      "nombre": "HOSTING PLATAFORMA GESTION DOCUMENTAL 2FA RESPALDO SOPORTE MANTENCION Y ACTUALIZACION. ADMINISTRACION MUNICIPAL.",
-      "organismo": "I MUNICIPALIDAD DE COELEMU",
-      "unidad": "Adquisiciones ",
-      "tipo": "L1",
-      "cierre": "2026-12-23T15:25:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-12-15",
-      "monto": "3.000.000 CLP",
-      "precio": {
-        "nivel": "roja",
-        "etiqueta": "no paga ni una persona",
-        "detalle": "$3.0M repartidos en 12 meses son $0.2M al mes. No alcanza ni para tener a una persona dedicada.",
-        "monto_clp": 3000000,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 5.5,
-        "mensual": 250000
-      },
-      "veredicto": "nogo",
-      "puntaje": 21,
-      "razones": [
-        "rubro ONU 81112105",
-        "«gestion documental» en el título",
-        "«hosting» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3784-86-L126",
-      "descripcion": "HOSTING PLATAFORMA GESTION DOCUMENTAL, 2FA, RESPALDO, SOPORTE, MANTENCION Y ACTUALIZACION. ADMINISTRACION MUNICIPAL."
-    },
-    {
-      "codigo": "1562-100-LE26",
-      "nombre": "SOFTWARE CATALYST PROFESSIONAL – PAQUETE SATELLITE",
-      "organismo": "SERVICIO NACIONAL DE GEOLOGIA Y MINERIA",
-      "unidad": "Servicio Nacional de Geología y Minería",
-      "tipo": "LE",
-      "cierre": "2026-12-23T15:30:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-12-10",
-      "monto": "12.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$12.0M contra ~$3M de costo estimado (1.7 meses-persona).",
-        "monto_clp": 12000000,
-        "meses_contrato": null,
-        "esfuerzo_mp": 1.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 12,
-      "razones": [
-        "rubro ONU 43231512",
-        "«software» en el título",
-        "«software de gestion» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1562-100-LE26",
-      "descripcion": "El Servicio Nacional de Geología y Minería SERNAGEOMIN, a través del Subdepartamento de Analítica Territorial, requiere la adquisición de una suscripción anual del software CATALYST Professional PCI Geomatics, en su paquete Satellite Optical, destinada al procesamiento fotogramétrico y al análisis de imágenes satelitales ópticas de alta y muy alta resolución."
-    },
-    {
-      "codigo": "4027-1-LP26",
-      "nombre": "ARRIENDO SISTEMA ERP MUNICIPAL SAAS ANTUCO",
-      "organismo": "I MUNICIPALIDAD DE ANTUCO",
-      "unidad": "Unidad De Adquisiciones",
-      "tipo": "LP",
-      "cierre": "2026-12-23T15:00:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-12-04",
-      "monto": "65.000.000 CLP",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$65.0M contra ~$20M de costo estimado (9.8 meses-persona), $5.4M al mes por 12 meses.",
-        "monto_clp": 65000000,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 9.8,
-        "mensual": 5416667
-      },
-      "veredicto": "revisar",
-      "puntaje": 9,
-      "razones": [
-        "rubro ONU 43231602",
-        "«erp» en el título",
-        "«software» en el detalle",
-        "ruido: «capacitacion» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4027-1-LP26",
-      "descripcion": "Contratación del arriendo, implementación, migración del 100% de datos históricos, capacitación y soporte de un Sistema Integrado de Gestión Municipal ERP modalidad SaaS, para un mínimo de 25 usuarios concurrentes, por 12 meses de arriendo efectivo y hasta 30 días corridos de implementación a costo cero, conforme a bases aprobadas por Decreto Alcaldicio N.º 7481."
-    },
     {
       "codigo": "701-34-LE26",
       "nombre": "SERVICIO DE SOPORTE Y MANTENIMIENTO DEL SITIO WEB",
@@ -269,6 +178,36 @@
       "descripcion": "Las presentes Bases de licitación orientan, fijan y determinan las normas y procedimientos por las que deben regirse las personas naturales o jurídicas interesadas en participar en el llamado a licitación para la “IMPLEMENTACIÓN DE UN SISTEMA DE GESTIÓN DE TURNOS, CONTROL HORARIO Y CÁLCULO DE COMPENSACIONES CON ARRIENDO DE RELOJES CONTROL, SOPORTE Y MANTENCIÓN”, por un periodo de 24 meses, con el objetivo de mejorar la gestión de turnos de manera transversal en todo el establecimiento dentro de un plazo acotado."
     },
     {
+      "codigo": "3784-86-L126",
+      "nombre": "HOSTING PLATAFORMA GESTION DOCUMENTAL 2FA RESPALDO SOPORTE MANTENCION Y ACTUALIZACION. ADMINISTRACION MUNICIPAL.",
+      "organismo": "I MUNICIPALIDAD DE COELEMU",
+      "unidad": "Adquisiciones ",
+      "tipo": "L1",
+      "cierre": "2026-12-28T15:25:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-15",
+      "monto": "3.000.000 CLP",
+      "precio": {
+        "nivel": "roja",
+        "etiqueta": "no paga ni una persona",
+        "detalle": "$3.0M repartidos en 12 meses son $0.2M al mes. No alcanza ni para tener a una persona dedicada.",
+        "monto_clp": 3000000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 5.5,
+        "mensual": 250000
+      },
+      "veredicto": "nogo",
+      "puntaje": 21,
+      "razones": [
+        "rubro ONU 81112105",
+        "«gestion documental» en el título",
+        "«hosting» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3784-86-L126",
+      "descripcion": "HOSTING PLATAFORMA GESTION DOCUMENTAL, 2FA, RESPALDO, SOPORTE, MANTENCION Y ACTUALIZACION. ADMINISTRACION MUNICIPAL."
+    },
+    {
       "codigo": "4085-64-LR26",
       "nombre": "PLATAFORMA INTEGRAL DE GESTIÓN MUNICIPAL.",
       "organismo": "I MUNICIPALIDAD DE LONGAVI",
@@ -303,51 +242,35 @@
   ],
   "compra_agil": [
     {
-      "codigo": "5431-105-COT26",
-      "nombre": "Migración, Diseño, Desarrollo, Mantención y Hosting del Sitio Web radio.uchile.cl",
-      "organismo": "UNIVERSIDAD DE CHILE",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2027-01-04 11:30",
-      "monto": "7.200.000 CLP",
-      "monto_clp": 7200000,
+      "codigo": "2910-233-COT26",
+      "nombre": "SERVICIO DE SALUD DIGITAL (IA, HOSTING, BASE DE DATOS, CLOUD, API MENSAJERIA META) (SPI 2747/2026)",
+      "organismo": "I MUNICIPALIDAD DE FUTRONO",
+      "region": "Región de Los Ríos",
+      "cierre": "2026-12-30 09:00",
+      "monto": "5.370.000 CLP",
+      "monto_clp": 5370000,
       "cotizaciones": 0,
-      "puntaje": 19,
+      "puntaje": 13,
       "razones": [
-        "«sitio web» en el título",
+        "«base de datos» en el título",
         "«hosting» en el título"
       ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=5431-105-COT26"
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2910-233-COT26"
     },
     {
-      "codigo": "188-563-COT26",
-      "nombre": "MEMO N.° 146 “ADQUISICIÓN SERVICIO DE PLATAFORMA INFORMATICA PARA LA GESTIÓN DE EXPEDIENTES INSTITUCIONALES POR 3 MESES “.",
-      "organismo": "CORP MUNICIPAL DE EDUC SALUD CULTURA Y RECREACION DE LA FLORIDA",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-23 17:20",
-      "monto": "2.700.000 CLP",
-      "monto_clp": 2700000,
+      "codigo": "1663-1153-COT26",
+      "nombre": "Desarrollo e Implementación de Dashboard Servicio de Urgencia",
+      "organismo": "Hospital de Quellón",
+      "region": "Región de los Lagos",
+      "cierre": "2026-12-24 14:00",
+      "monto": "6.000.000 CLP",
+      "monto_clp": 6000000,
       "cotizaciones": 0,
-      "puntaje": 9,
+      "puntaje": 10,
       "razones": [
-        "«plataforma informatica» en el título"
+        "«desarrollo e implementacion» en el título"
       ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=188-563-COT26"
-    },
-    {
-      "codigo": "585-84-COT26",
-      "nombre": "Consultoría SAP para realizar corrección y parametrización contable-presupuestaria XML para integración SIGFE en software ERP SAP.",
-      "organismo": "SERVICIO DE COOPERACION TECNICA",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-23 19:50",
-      "monto": "2.250.000 CLP",
-      "monto_clp": 2250000,
-      "cotizaciones": 1,
-      "puntaje": 9,
-      "razones": [
-        "«erp» en el título",
-        "«software» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=585-84-COT26"
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1663-1153-COT26"
     }
   ],
   "oportunidades": []
