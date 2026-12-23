@@ -1,57 +1,24 @@
 {
-  "generado": "2026-12-22 16:07",
-  "fecha": "2026-12-22",
+  "generado": "2026-12-23 13:29",
+  "fecha": "2026-12-23",
   "horizonte": 20,
-  "fecha_hasta": "2027-01-21",
+  "fecha_hasta": "2027-01-22",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3675,
-    "detalles_consultados": 299,
-    "nuevas": 1,
-    "por_cerrar": 6,
-    "compra_agil": 0,
-    "compra_agil_estado": "4429 publicadas revisadas, 97 consultas",
-    "llamadas_api": 55,
-    "desde_cache": 294,
-    "consultas_frenadas": 7,
+    "activas_revisadas": 3838,
+    "detalles_consultados": 314,
+    "nuevas": 0,
+    "por_cerrar": 9,
+    "compra_agil": 3,
+    "compra_agil_estado": "4274 publicadas revisadas, 94 consultas",
+    "llamadas_api": 79,
+    "desde_cache": 291,
+    "consultas_frenadas": 16,
     "consultas_fallidas": 8
   },
   "alertas": [],
-  "nuevas": [
-    {
-      "codigo": "840405-16-LE26",
-      "nombre": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA",
-      "organismo": "I MUNICIPALIDAD DE RIO CLARO",
-      "unidad": "SECPLAN",
-      "tipo": "LE",
-      "cierre": "2026-12-30T09:30:00",
-      "habiles_restantes": 5,
-      "nuevo": true,
-      "visto_desde": "2026-12-22",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~2.8 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": null,
-        "esfuerzo_mp": 2.8,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 22,
-      "razones": [
-        "rubro ONU 43232408",
-        "«plataforma web» en el detalle",
-        "«software» en el detalle",
-        "«gestion documental» en el título",
-        "«desarrollo de plataforma» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=840405-16-LE26",
-      "descripcion": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA "
-    }
-  ],
+  "nuevas": [],
   "por_cerrar": [
     {
       "codigo": "3784-86-L126",
@@ -60,7 +27,7 @@
       "unidad": "Adquisiciones ",
       "tipo": "L1",
       "cierre": "2026-12-23T15:25:00",
-      "habiles_restantes": 1,
+      "habiles_restantes": 0,
       "nuevo": false,
       "visto_desde": "2026-12-15",
       "monto": "3.000.000 CLP",
@@ -90,7 +57,7 @@
       "unidad": "Servicio Nacional de Geología y Minería",
       "tipo": "LE",
       "cierre": "2026-12-23T15:30:00",
-      "habiles_restantes": 1,
+      "habiles_restantes": 0,
       "nuevo": false,
       "visto_desde": "2026-12-10",
       "monto": "12.000.000 CLP",
@@ -120,7 +87,7 @@
       "unidad": "Unidad De Adquisiciones",
       "tipo": "LP",
       "cierre": "2026-12-23T15:00:00",
-      "habiles_restantes": 1,
+      "habiles_restantes": 0,
       "nuevo": false,
       "visto_desde": "2026-12-04",
       "monto": "65.000.000 CLP",
@@ -151,7 +118,7 @@
       "unidad": "D.N - Servicio Nacional de Pesca y Acuicultura",
       "tipo": "LE",
       "cierre": "2026-12-24T11:59:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-11",
       "monto": "no informado",
@@ -181,7 +148,7 @@
       "unidad": "QUILAMAPU",
       "tipo": "LE",
       "cierre": "2026-12-24T11:58:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-15",
       "monto": "no informado",
@@ -214,7 +181,7 @@
       "unidad": "Hospital de Castro",
       "tipo": "LP",
       "cierre": "2026-12-24T11:58:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-11-26",
       "monto": "no informado",
@@ -236,41 +203,152 @@
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1514-147-LP26",
       "descripcion": "Que es necesario establecer Convenio para el normal funcionamiento del Hospital de Castro, según bases y requerimientos técnicos adjuntos."
-    }
-  ],
-  "compra_agil": [],
-  "oportunidades": [
+    },
     {
-      "codigo": "840405-16-LE26",
-      "nombre": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA",
-      "organismo": "I MUNICIPALIDAD DE RIO CLARO",
-      "unidad": "SECPLAN",
-      "tipo": "LE",
-      "cierre": "2026-12-30T09:30:00",
-      "habiles_restantes": 5,
-      "nuevo": true,
-      "visto_desde": "2026-12-22",
+      "codigo": "3960-103-L126",
+      "nombre": "SERVICIO DE HOSTING VPS SERVIDOR VIRTUAL",
+      "organismo": "I MUNICIPALIDAD DE HUALANE",
+      "unidad": "Finanzas Municipales",
+      "tipo": "L1",
+      "cierre": "2026-12-28T15:01:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-21",
       "monto": "no informado",
       "precio": {
         "nivel": "sin_monto",
         "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~2.8 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "detalle": "El organismo no informó presupuesto. Estimo ~2.9 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
         "monto_clp": null,
-        "meses_contrato": null,
-        "esfuerzo_mp": 2.8,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
         "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 22,
+      "puntaje": 31,
+      "razones": [
+        "rubro ONU 81112105",
+        "«ciberseguridad» en el detalle",
+        "«hosting» en el título",
+        "«vps» en el título",
+        "«servidor virtual» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3960-103-L126",
+      "descripcion": "La Ilustre Municipalidad de Hualañé requiere contratar un Servicio de Servidor Virtual\r\nEnterprise VPS semidedicado para hospedar los sitios web y servicios de la\r\nMunicipalidad de Hualañé, incluyendo migración completa desde el proveedor actual,\r\noperación continua, soporte 247 y medidas de ciberseguridad y continuidad operativa\r\nconforme a la normativa vigente ver numeral 23, a través de su Departamento de\r\nInformática perteneciente a la Administración Municipal, según lo establecido en las\r\npresentes Bases de Licitación."
+    },
+    {
+      "codigo": "1374899-62-LP26",
+      "nombre": "IMPLEMENTACIÓN DE UN SISTEMA DE GESTIÓN DE TURNOS CONTROL HORARIO Y CÁLCULO DE COMPENSACIONES CON ARRIENDO DE RELOJES CONTROL SOPORTE Y MANTENCIÓN",
+      "organismo": "HOSPITAL DE QUILPUE",
+      "unidad": "Hospital Marga Marga",
+      "tipo": "LP",
+      "cierre": "2026-12-28T15:01:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-16",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~8.5 meses-persona, o sea del orden de $17M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 8.5,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 21,
       "razones": [
         "rubro ONU 43232408",
         "«plataforma web» en el detalle",
+        "«sistema de gestion» en el título",
         "«software» en el detalle",
-        "«gestion documental» en el título",
         "«desarrollo de plataforma» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=840405-16-LE26",
-      "descripcion": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA "
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1374899-62-LP26",
+      "descripcion": "Las presentes Bases de licitación orientan, fijan y determinan las normas y procedimientos por las que deben regirse las personas naturales o jurídicas interesadas en participar en el llamado a licitación para la “IMPLEMENTACIÓN DE UN SISTEMA DE GESTIÓN DE TURNOS, CONTROL HORARIO Y CÁLCULO DE COMPENSACIONES CON ARRIENDO DE RELOJES CONTROL, SOPORTE Y MANTENCIÓN”, por un periodo de 24 meses, con el objetivo de mejorar la gestión de turnos de manera transversal en todo el establecimiento dentro de un plazo acotado."
+    },
+    {
+      "codigo": "4085-64-LR26",
+      "nombre": "PLATAFORMA INTEGRAL DE GESTIÓN MUNICIPAL.",
+      "organismo": "I MUNICIPALIDAD DE LONGAVI",
+      "unidad": "Depto. de Secplan",
+      "tipo": "LR",
+      "cierre": "2026-12-28T17:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-11-20",
+      "monto": "10.080 CLF",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$411.8M contra ~$1M de costo estimado (0.7 meses-persona).",
+        "monto_clp": 411768000,
+        "meses_contrato": null,
+        "esfuerzo_mp": 0.7,
+        "mensual": null
+      },
+      "veredicto": "go",
+      "puntaje": 19,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«transformacion digital» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo de plataforma» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4085-64-LR26",
+      "descripcion": "Las presentes bases administrativas y técnicas norman el proceso de la propuesta pública que efectúa la Ilustre Municipalidad de Longaví, donde el Municipio actúa como unidad técnica para la licitación denominada: “CONTRATACIÓN DE UNA PLATAFORMA INTEGRAL DE GESTIÓN MUNICIPAL, TRANSFORMACIÓN DIGITAL, INTEROPERABILIDAD Y SOPORTE TECNOLÓGICO PARA LA ILUSTRE MUNICIPALIDAD DE LONGAVÍ”, que consiste en la contratación de una solución informática que permita cumplir de manera satisfactoria, no sólo con los requerimientos presentes, sino que igualmente debe permitir incorporar todas aquellas nuevas funcionalidades que posibiliten cumplir futuras necesidades que deriven tanto de la operación como de los nuevos requerimientos que se generen producto de la evolución de las Tecnologías de Información TI. Esto por una duración de 6 años.\r\n\r\nEn caso de haber cualquier discrepancia entre estas Bases Ad"
     }
-  ]
+  ],
+  "compra_agil": [
+    {
+      "codigo": "5431-105-COT26",
+      "nombre": "Migración, Diseño, Desarrollo, Mantención y Hosting del Sitio Web radio.uchile.cl",
+      "organismo": "UNIVERSIDAD DE CHILE",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2027-01-04 11:30",
+      "monto": "7.200.000 CLP",
+      "monto_clp": 7200000,
+      "cotizaciones": 0,
+      "puntaje": 19,
+      "razones": [
+        "«sitio web» en el título",
+        "«hosting» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=5431-105-COT26"
+    },
+    {
+      "codigo": "188-563-COT26",
+      "nombre": "MEMO N.° 146 “ADQUISICIÓN SERVICIO DE PLATAFORMA INFORMATICA PARA LA GESTIÓN DE EXPEDIENTES INSTITUCIONALES POR 3 MESES “.",
+      "organismo": "CORP MUNICIPAL DE EDUC SALUD CULTURA Y RECREACION DE LA FLORIDA",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-23 17:20",
+      "monto": "2.700.000 CLP",
+      "monto_clp": 2700000,
+      "cotizaciones": 0,
+      "puntaje": 9,
+      "razones": [
+        "«plataforma informatica» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=188-563-COT26"
+    },
+    {
+      "codigo": "585-84-COT26",
+      "nombre": "Consultoría SAP para realizar corrección y parametrización contable-presupuestaria XML para integración SIGFE en software ERP SAP.",
+      "organismo": "SERVICIO DE COOPERACION TECNICA",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-23 19:50",
+      "monto": "2.250.000 CLP",
+      "monto_clp": 2250000,
+      "cotizaciones": 1,
+      "puntaje": 9,
+      "razones": [
+        "«erp» en el título",
+        "«software» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=585-84-COT26"
+    }
+  ],
+  "oportunidades": []
 }
