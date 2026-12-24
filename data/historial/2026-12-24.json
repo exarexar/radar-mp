@@ -1,55 +1,24 @@
 {
-  "generado": "2026-12-24 13:23",
+  "generado": "2026-12-24 15:38",
   "fecha": "2026-12-24",
   "horizonte": 20,
   "fecha_hasta": "2027-01-25",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3790,
+    "activas_revisadas": 3785,
     "detalles_consultados": 296,
-    "nuevas": 1,
+    "nuevas": 0,
     "por_cerrar": 5,
-    "compra_agil": 3,
-    "compra_agil_estado": "3473 publicadas revisadas, 78 consultas",
-    "llamadas_api": 113,
-    "desde_cache": 268,
-    "consultas_frenadas": 34,
+    "compra_agil": 0,
+    "compra_agil_estado": "3215 publicadas revisadas, 71 consultas",
+    "llamadas_api": 67,
+    "desde_cache": 296,
+    "consultas_frenadas": 20,
     "consultas_fallidas": 11
   },
   "alertas": [],
-  "nuevas": [
-    {
-      "codigo": "2658-394-E226",
-      "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
-      "organismo": "I MUNICIPALIDAD DE ANCUD",
-      "unidad": "Municipalidad de Ancud",
-      "tipo": "E2",
-      "cierre": "2026-12-30T15:00:00",
-      "habiles_restantes": 3,
-      "nuevo": true,
-      "visto_desde": "2026-12-24",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~1.7 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": null,
-        "esfuerzo_mp": 1.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 12,
-      "razones": [
-        "rubro ONU 43231512",
-        "«software» en el título",
-        "«software de gestion» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-394-E226",
-      "descripcion": "SUSCRIPCIÓN QUE SE UTILIZARÁ PAR USO PROFESIONAL EN LA ELABORACIÓN DE PROYECTOS."
-    }
-  ],
+  "nuevas": [],
   "por_cerrar": [
     {
       "codigo": "3960-103-L126",
@@ -209,84 +178,6 @@
       "descripcion": "Contar con un servicio especializado para desarrollar, implementar, administrar y mantener una plataforma tecnológica y aplicación móvil que fortalezca la participación ciudadana, facilitando la inscripción, gestión y seguimiento de usuarios en los programas, talleres, actividades y recintos deportivos de la Corporación Municipal de Deportes y Fomento Comunal de San Joaquín."
     }
   ],
-  "compra_agil": [
-    {
-      "codigo": "4050-1032-COT26",
-      "nombre": "ADQUISICIÓN DE HOSTING WEB WORDPRESS PARA SITIO WEB MUNICIPAL",
-      "organismo": "I MUNICIPALIDAD DE LONQUIMAY",
-      "region": "Región de la Araucanía",
-      "cierre": "2026-12-25 12:00",
-      "monto": "200.000 CLP",
-      "monto_clp": 200000,
-      "cotizaciones": 0,
-      "puntaje": 19,
-      "razones": [
-        "«sitio web» en el título",
-        "«hosting» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=4050-1032-COT26"
-    },
-    {
-      "codigo": "2910-234-COT26",
-      "nombre": "SERVICIO DE ARRIENDO DE PLATAFORMA WEB DE CONTROL DE CARRERA FUNCIONARIA EN APS  (SPI 2761/2026)",
-      "organismo": "I MUNICIPALIDAD DE FUTRONO",
-      "region": "Región de Los Ríos",
-      "cierre": "2026-12-28 09:00",
-      "monto": "4.426.800 CLP",
-      "monto_clp": 4426800,
-      "cotizaciones": 0,
-      "puntaje": 10,
-      "razones": [
-        "«plataforma web» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2910-234-COT26"
-    },
-    {
-      "codigo": "1305541-41-COT26",
-      "nombre": "SERVICIO DE ARRIENDO POR UN PERÍODO DE 12 MESES DE UNA PLATAFORMA WEB DE INFORMACIÓN JURÍDICA PARA EL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
-      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-28 13:00",
-      "monto": "4.000.000 CLP",
-      "monto_clp": 4000000,
-      "cotizaciones": 0,
-      "puntaje": 10,
-      "razones": [
-        "«plataforma web» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1305541-41-COT26"
-    }
-  ],
-  "oportunidades": [
-    {
-      "codigo": "2658-394-E226",
-      "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
-      "organismo": "I MUNICIPALIDAD DE ANCUD",
-      "unidad": "Municipalidad de Ancud",
-      "tipo": "E2",
-      "cierre": "2026-12-30T15:00:00",
-      "habiles_restantes": 3,
-      "nuevo": true,
-      "visto_desde": "2026-12-24",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~1.7 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": null,
-        "esfuerzo_mp": 1.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 12,
-      "razones": [
-        "rubro ONU 43231512",
-        "«software» en el título",
-        "«software de gestion» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-394-E226",
-      "descripcion": "SUSCRIPCIÓN QUE SE UTILIZARÁ PAR USO PROFESIONAL EN LA ELABORACIÓN DE PROYECTOS."
-    }
-  ]
+  "compra_agil": [],
+  "oportunidades": []
 }
