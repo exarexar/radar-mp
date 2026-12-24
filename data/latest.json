@@ -1,118 +1,56 @@
 {
-  "generado": "2026-12-23 15:55",
-  "fecha": "2026-12-23",
+  "generado": "2026-12-24 13:23",
+  "fecha": "2026-12-24",
   "horizonte": 20,
-  "fecha_hasta": "2027-01-22",
+  "fecha_hasta": "2027-01-25",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3770,
-    "detalles_consultados": 298,
-    "nuevas": 0,
-    "por_cerrar": 7,
-    "compra_agil": 2,
-    "compra_agil_estado": "4117 publicadas revisadas, 102 consultas",
-    "llamadas_api": 59,
-    "desde_cache": 295,
-    "consultas_frenadas": 14,
-    "consultas_fallidas": 9
+    "activas_revisadas": 3790,
+    "detalles_consultados": 296,
+    "nuevas": 1,
+    "por_cerrar": 5,
+    "compra_agil": 3,
+    "compra_agil_estado": "3473 publicadas revisadas, 78 consultas",
+    "llamadas_api": 113,
+    "desde_cache": 268,
+    "consultas_frenadas": 34,
+    "consultas_fallidas": 11
   },
   "alertas": [],
-  "nuevas": [],
-  "por_cerrar": [
+  "nuevas": [
     {
-      "codigo": "701-34-LE26",
-      "nombre": "SERVICIO DE SOPORTE Y MANTENIMIENTO DEL SITIO WEB",
-      "organismo": "SERV NACIONAL DE PESCA",
-      "unidad": "D.N - Servicio Nacional de Pesca y Acuicultura",
-      "tipo": "LE",
-      "cierre": "2026-12-24T11:59:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-12-11",
+      "codigo": "2658-394-E226",
+      "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
+      "organismo": "I MUNICIPALIDAD DE ANCUD",
+      "unidad": "Municipalidad de Ancud",
+      "tipo": "E2",
+      "cierre": "2026-12-30T15:00:00",
+      "habiles_restantes": 3,
+      "nuevo": true,
+      "visto_desde": "2026-12-24",
       "monto": "no informado",
       "precio": {
         "nivel": "sin_monto",
         "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 36.0,
-        "esfuerzo_mp": 7.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 23,
-      "razones": [
-        "rubro ONU 81111506",
-        "«programacion» en el detalle",
-        "«sitio web» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=701-34-LE26",
-      "descripcion": "Para el mantenimiento o readecuación de los sistemas informáticos, para mantener su vigencia o utilidad se requiere proporcionar un servicio integral de soporte y mantenimiento del sitio web SERNAPESCA y los Sistemas informáticos desarrollados en lenguaje de código abierto PHP, tanto para las aplicaciones y módulos que actualmente están en operación y también para servicios externos y complementarios dependientes de éste y de apoyo a la gestión de SERNAPESCA."
-    },
-    {
-      "codigo": "1107279-2-LE26",
-      "nombre": "SERVICIO DE PROGRAMACIÓN Y DESARROLLO PULSO INIA",
-      "organismo": "INIA",
-      "unidad": "QUILAMAPU",
-      "tipo": "LE",
-      "cierre": "2026-12-24T11:58:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-12-15",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~0.7 meses-persona, o sea del orden de $1M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "detalle": "El organismo no informó presupuesto. Estimo ~1.7 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
         "monto_clp": null,
         "meses_contrato": null,
-        "esfuerzo_mp": 0.7,
+        "esfuerzo_mp": 1.7,
         "mensual": null
       },
       "veredicto": "revisar",
-      "puntaje": 13,
+      "puntaje": 12,
       "razones": [
-        "rubro ONU 81111801",
-        "«programacion» en el título",
-        "«sitio web» en el detalle",
-        "«desarrollo web» en el detalle",
-        "«base de datos» en el detalle",
-        "ruido: «computadores»"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1107279-2-LE26",
-      "descripcion": "contratar un servicio de programación y desarrollo web para implementar una plataforma agroclimática modular y segura, integrar datos meteorológicos mediante API, implementar controles de calidad de datos, habilitar visualizaciones y generar recomendaciones según los parámetros y fuentes definidos en las Bases Técnicas. La contratación incluye entrega de código fuente, documentación y soporte correctivo posterior. Las prestaciones exigibles serán las expresamente definidas como entregables verificables en las Bases Técnicas."
-    },
-    {
-      "codigo": "1514-147-LP26",
-      "nombre": "Convenio para la Implementación de un Sistema de Control de Asistencia y Gestión de Turnos SICA provisión e instalación de equipos biométricos integración con la red biométrica existente e interoperabilidad con SIRH",
-      "organismo": "SERVICIO DE SALUD CHILOE",
-      "unidad": "Hospital de Castro",
-      "tipo": "LP",
-      "cierre": "2026-12-24T11:58:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-11-26",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~8.7 meses-persona, o sea del orden de $17M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 36.0,
-        "esfuerzo_mp": 8.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 10,
-      "razones": [
-        "rubro ONU 43231505",
-        "«software» en el detalle",
+        "rubro ONU 43231512",
+        "«software» en el título",
         "«software de gestion» en el detalle"
       ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1514-147-LP26",
-      "descripcion": "Que es necesario establecer Convenio para el normal funcionamiento del Hospital de Castro, según bases y requerimientos técnicos adjuntos."
-    },
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-394-E226",
+      "descripcion": "SUSCRIPCIÓN QUE SE UTILIZARÁ PAR USO PROFESIONAL EN LA ELABORACIÓN DE PROYECTOS."
+    }
+  ],
+  "por_cerrar": [
     {
       "codigo": "3960-103-L126",
       "nombre": "SERVICIO DE HOSTING VPS SERVIDOR VIRTUAL",
@@ -120,7 +58,7 @@
       "unidad": "Finanzas Municipales",
       "tipo": "L1",
       "cierre": "2026-12-28T15:01:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-21",
       "monto": "no informado",
@@ -146,45 +84,13 @@
       "descripcion": "La Ilustre Municipalidad de Hualañé requiere contratar un Servicio de Servidor Virtual\r\nEnterprise VPS semidedicado para hospedar los sitios web y servicios de la\r\nMunicipalidad de Hualañé, incluyendo migración completa desde el proveedor actual,\r\noperación continua, soporte 247 y medidas de ciberseguridad y continuidad operativa\r\nconforme a la normativa vigente ver numeral 23, a través de su Departamento de\r\nInformática perteneciente a la Administración Municipal, según lo establecido en las\r\npresentes Bases de Licitación."
     },
     {
-      "codigo": "1374899-62-LP26",
-      "nombre": "IMPLEMENTACIÓN DE UN SISTEMA DE GESTIÓN DE TURNOS CONTROL HORARIO Y CÁLCULO DE COMPENSACIONES CON ARRIENDO DE RELOJES CONTROL SOPORTE Y MANTENCIÓN",
-      "organismo": "HOSPITAL DE QUILPUE",
-      "unidad": "Hospital Marga Marga",
-      "tipo": "LP",
-      "cierre": "2026-12-28T15:01:00",
-      "habiles_restantes": 2,
-      "nuevo": false,
-      "visto_desde": "2026-12-16",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~8.5 meses-persona, o sea del orden de $17M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 24.0,
-        "esfuerzo_mp": 8.5,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 21,
-      "razones": [
-        "rubro ONU 43232408",
-        "«plataforma web» en el detalle",
-        "«sistema de gestion» en el título",
-        "«software» en el detalle",
-        "«desarrollo de plataforma» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1374899-62-LP26",
-      "descripcion": "Las presentes Bases de licitación orientan, fijan y determinan las normas y procedimientos por las que deben regirse las personas naturales o jurídicas interesadas en participar en el llamado a licitación para la “IMPLEMENTACIÓN DE UN SISTEMA DE GESTIÓN DE TURNOS, CONTROL HORARIO Y CÁLCULO DE COMPENSACIONES CON ARRIENDO DE RELOJES CONTROL, SOPORTE Y MANTENCIÓN”, por un periodo de 24 meses, con el objetivo de mejorar la gestión de turnos de manera transversal en todo el establecimiento dentro de un plazo acotado."
-    },
-    {
       "codigo": "3784-86-L126",
       "nombre": "HOSTING PLATAFORMA GESTION DOCUMENTAL 2FA RESPALDO SOPORTE MANTENCION Y ACTUALIZACION. ADMINISTRACION MUNICIPAL.",
       "organismo": "I MUNICIPALIDAD DE COELEMU",
       "unidad": "Adquisiciones ",
       "tipo": "L1",
       "cierre": "2026-12-28T15:25:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-15",
       "monto": "3.000.000 CLP",
@@ -214,15 +120,15 @@
       "unidad": "Depto. de Secplan",
       "tipo": "LR",
       "cierre": "2026-12-28T17:00:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-11-20",
       "monto": "10.080 CLF",
       "precio": {
         "nivel": "verde",
         "etiqueta": "presupuesto razonable",
-        "detalle": "$411.8M contra ~$1M de costo estimado (0.7 meses-persona).",
-        "monto_clp": 411768000,
+        "detalle": "$419.6M contra ~$1M de costo estimado (0.7 meses-persona).",
+        "monto_clp": 419552179,
         "meses_contrato": null,
         "esfuerzo_mp": 0.7,
         "mensual": null
@@ -238,40 +144,149 @@
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4085-64-LR26",
       "descripcion": "Las presentes bases administrativas y técnicas norman el proceso de la propuesta pública que efectúa la Ilustre Municipalidad de Longaví, donde el Municipio actúa como unidad técnica para la licitación denominada: “CONTRATACIÓN DE UNA PLATAFORMA INTEGRAL DE GESTIÓN MUNICIPAL, TRANSFORMACIÓN DIGITAL, INTEROPERABILIDAD Y SOPORTE TECNOLÓGICO PARA LA ILUSTRE MUNICIPALIDAD DE LONGAVÍ”, que consiste en la contratación de una solución informática que permita cumplir de manera satisfactoria, no sólo con los requerimientos presentes, sino que igualmente debe permitir incorporar todas aquellas nuevas funcionalidades que posibiliten cumplir futuras necesidades que deriven tanto de la operación como de los nuevos requerimientos que se generen producto de la evolución de las Tecnologías de Información TI. Esto por una duración de 6 años.\r\n\r\nEn caso de haber cualquier discrepancia entre estas Bases Ad"
+    },
+    {
+      "codigo": "1232911-12-LE26",
+      "nombre": "SERVICIO DE PAGINA WEB CORPORATIVA",
+      "organismo": "Corporación Municipal de Deportes de Colina",
+      "unidad": "Corporación Municipal de Deportes de Colina",
+      "tipo": "LE",
+      "cierre": "2026-12-29T14:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-18",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 17,
+      "razones": [
+        "rubro ONU 43232107",
+        "«pagina web» en el título",
+        "«software» en el detalle",
+        "«hosting» en el detalle",
+        "ruido: «licenciamiento» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1232911-12-LE26",
+      "descripcion": "2.1 Servicio Software SaaS\r\nDeberá entregarse como un servicio de suscripción licenciamiento de uso, alojado en infraestructura en la nube provista y administrada por el oferente adjudicado, incluyendo dentro del precio del servicio, sin costo adicional para la Corporación:\r\n•\tEl hospedaje hosting, mantención, actualización de versiones y seguridad de la plataforma.\r\n•\tLos respaldos periódicos de la información y su disponibilidad conforme al nivel de servicio SLA exigido en el punto 4.19 de las presentes Bases Técnicas.\r\n•\tLas actualizaciones funcionales y correctivas del sistema durante toda la vigencia del contrato, sin costos adicionales por desarrollo.\r\n•\tEl soporte técnico y funcional descrito en el punto 4.19.\r\nEl oferente deberá indicar expresamente en su propuesta que el servicio se presta bajo modalidad SaaS, describiendo el modelo de suscripción, la infraestructura tecnológica"
+    },
+    {
+      "codigo": "1230615-7-LE26",
+      "nombre": "PLATAFORMA DIGITAL PARA LA PARTICIPACIÓN CIUDADANA",
+      "organismo": "Corporación Municipal de Deportes de San Joaquín",
+      "unidad": "Corporación Municipal de Deportes de San Joaquín",
+      "tipo": "LE",
+      "cierre": "2026-12-29T13:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-15",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~6.3 meses-persona, o sea del orden de $13M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 6.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 15,
+      "razones": [
+        "rubro ONU 43231512",
+        "«aplicacion movil» en el detalle",
+        "«software» en el detalle",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1230615-7-LE26",
+      "descripcion": "Contar con un servicio especializado para desarrollar, implementar, administrar y mantener una plataforma tecnológica y aplicación móvil que fortalezca la participación ciudadana, facilitando la inscripción, gestión y seguimiento de usuarios en los programas, talleres, actividades y recintos deportivos de la Corporación Municipal de Deportes y Fomento Comunal de San Joaquín."
     }
   ],
   "compra_agil": [
     {
-      "codigo": "2910-233-COT26",
-      "nombre": "SERVICIO DE SALUD DIGITAL (IA, HOSTING, BASE DE DATOS, CLOUD, API MENSAJERIA META) (SPI 2747/2026)",
-      "organismo": "I MUNICIPALIDAD DE FUTRONO",
-      "region": "Región de Los Ríos",
-      "cierre": "2026-12-30 09:00",
-      "monto": "5.370.000 CLP",
-      "monto_clp": 5370000,
+      "codigo": "4050-1032-COT26",
+      "nombre": "ADQUISICIÓN DE HOSTING WEB WORDPRESS PARA SITIO WEB MUNICIPAL",
+      "organismo": "I MUNICIPALIDAD DE LONQUIMAY",
+      "region": "Región de la Araucanía",
+      "cierre": "2026-12-25 12:00",
+      "monto": "200.000 CLP",
+      "monto_clp": 200000,
       "cotizaciones": 0,
-      "puntaje": 13,
+      "puntaje": 19,
       "razones": [
-        "«base de datos» en el título",
+        "«sitio web» en el título",
         "«hosting» en el título"
       ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2910-233-COT26"
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=4050-1032-COT26"
     },
     {
-      "codigo": "1663-1153-COT26",
-      "nombre": "Desarrollo e Implementación de Dashboard Servicio de Urgencia",
-      "organismo": "Hospital de Quellón",
-      "region": "Región de los Lagos",
-      "cierre": "2026-12-24 14:00",
-      "monto": "6.000.000 CLP",
-      "monto_clp": 6000000,
+      "codigo": "2910-234-COT26",
+      "nombre": "SERVICIO DE ARRIENDO DE PLATAFORMA WEB DE CONTROL DE CARRERA FUNCIONARIA EN APS  (SPI 2761/2026)",
+      "organismo": "I MUNICIPALIDAD DE FUTRONO",
+      "region": "Región de Los Ríos",
+      "cierre": "2026-12-28 09:00",
+      "monto": "4.426.800 CLP",
+      "monto_clp": 4426800,
       "cotizaciones": 0,
       "puntaje": 10,
       "razones": [
-        "«desarrollo e implementacion» en el título"
+        "«plataforma web» en el título"
       ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1663-1153-COT26"
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2910-234-COT26"
+    },
+    {
+      "codigo": "1305541-41-COT26",
+      "nombre": "SERVICIO DE ARRIENDO POR UN PERÍODO DE 12 MESES DE UNA PLATAFORMA WEB DE INFORMACIÓN JURÍDICA PARA EL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
+      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-28 13:00",
+      "monto": "4.000.000 CLP",
+      "monto_clp": 4000000,
+      "cotizaciones": 0,
+      "puntaje": 10,
+      "razones": [
+        "«plataforma web» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1305541-41-COT26"
     }
   ],
-  "oportunidades": []
+  "oportunidades": [
+    {
+      "codigo": "2658-394-E226",
+      "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
+      "organismo": "I MUNICIPALIDAD DE ANCUD",
+      "unidad": "Municipalidad de Ancud",
+      "tipo": "E2",
+      "cierre": "2026-12-30T15:00:00",
+      "habiles_restantes": 3,
+      "nuevo": true,
+      "visto_desde": "2026-12-24",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~1.7 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-394-E226",
+      "descripcion": "SUSCRIPCIÓN QUE SE UTILIZARÁ PAR USO PROFESIONAL EN LA ELABORACIÓN DE PROYECTOS."
+    }
+  ]
 }
