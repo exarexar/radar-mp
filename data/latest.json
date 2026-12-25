@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-24 15:38",
-  "fecha": "2026-12-24",
+  "generado": "2026-12-25 13:28",
+  "fecha": "2026-12-25",
   "horizonte": 20,
   "fecha_hasta": "2027-01-25",
   "primera_corrida": false,
@@ -11,10 +11,10 @@
     "nuevas": 0,
     "por_cerrar": 5,
     "compra_agil": 0,
-    "compra_agil_estado": "3215 publicadas revisadas, 71 consultas",
-    "llamadas_api": 67,
-    "desde_cache": 296,
-    "consultas_frenadas": 20,
+    "compra_agil_estado": "2294 publicadas revisadas, 52 consultas",
+    "llamadas_api": 158,
+    "desde_cache": 240,
+    "consultas_frenadas": 48,
     "consultas_fallidas": 11
   },
   "alertas": [],
@@ -97,7 +97,7 @@
         "nivel": "verde",
         "etiqueta": "presupuesto razonable",
         "detalle": "$419.6M contra ~$1M de costo estimado (0.7 meses-persona).",
-        "monto_clp": 419552179,
+        "monto_clp": 419633222,
         "meses_contrato": null,
         "esfuerzo_mp": 0.7,
         "mensual": null
