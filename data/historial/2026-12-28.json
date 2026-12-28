@@ -1,57 +1,25 @@
 {
-  "generado": "2026-12-28 16:57",
+  "generado": "2026-12-28 19:18",
   "fecha": "2026-12-28",
   "horizonte": 20,
   "fecha_hasta": "2027-01-26",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3352,
-    "detalles_consultados": 253,
+    "activas_revisadas": 3290,
+    "detalles_consultados": 251,
     "nuevas": 0,
-    "por_cerrar": 6,
-    "compra_agil": 2,
-    "compra_agil_estado": "2788 publicadas revisadas, 64 consultas",
-    "llamadas_api": 195,
-    "desde_cache": 173,
-    "consultas_frenadas": 55,
-    "consultas_fallidas": 11
+    "por_cerrar": 5,
+    "compra_agil": 0,
+    "compra_agil_estado": "3034 publicadas revisadas, 68 consultas",
+    "llamadas_api": 67,
+    "desde_cache": 247,
+    "consultas_frenadas": 18,
+    "consultas_fallidas": 10
   },
   "alertas": [],
   "nuevas": [],
   "por_cerrar": [
-    {
-      "codigo": "4085-64-LR26",
-      "nombre": "PLATAFORMA INTEGRAL DE GESTIÓN MUNICIPAL.",
-      "organismo": "I MUNICIPALIDAD DE LONGAVI",
-      "unidad": "Depto. de Secplan",
-      "tipo": "LR",
-      "cierre": "2026-12-28T17:00:00",
-      "habiles_restantes": 0,
-      "nuevo": false,
-      "visto_desde": "2026-11-20",
-      "monto": "10.080 CLF",
-      "precio": {
-        "nivel": "verde",
-        "etiqueta": "presupuesto razonable",
-        "detalle": "$419.9M contra ~$1M de costo estimado (0.7 meses-persona).",
-        "monto_clp": 419876150,
-        "meses_contrato": null,
-        "esfuerzo_mp": 0.7,
-        "mensual": null
-      },
-      "veredicto": "go",
-      "puntaje": 19,
-      "razones": [
-        "rubro ONU 43232408",
-        "«plataforma web» en el detalle",
-        "«transformacion digital» en el detalle",
-        "«software» en el detalle",
-        "«desarrollo de plataforma» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4085-64-LR26",
-      "descripcion": "Las presentes bases administrativas y técnicas norman el proceso de la propuesta pública que efectúa la Ilustre Municipalidad de Longaví, donde el Municipio actúa como unidad técnica para la licitación denominada: “CONTRATACIÓN DE UNA PLATAFORMA INTEGRAL DE GESTIÓN MUNICIPAL, TRANSFORMACIÓN DIGITAL, INTEROPERABILIDAD Y SOPORTE TECNOLÓGICO PARA LA ILUSTRE MUNICIPALIDAD DE LONGAVÍ”, que consiste en la contratación de una solución informática que permita cumplir de manera satisfactoria, no sólo con los requerimientos presentes, sino que igualmente debe permitir incorporar todas aquellas nuevas funcionalidades que posibiliten cumplir futuras necesidades que deriven tanto de la operación como de los nuevos requerimientos que se generen producto de la evolución de las Tecnologías de Información TI. Esto por una duración de 6 años.\r\n\r\nEn caso de haber cualquier discrepancia entre estas Bases Ad"
-    },
     {
       "codigo": "1232911-12-LE26",
       "nombre": "SERVICIO DE PAGINA WEB CORPORATIVA",
@@ -208,37 +176,6 @@
       "descripcion": "Que, el Hospital del Salvador necesita contar con sistemas electrónicos de administración y gestión de procesos de atención para pacientes ambulatorios, por un período de doce (12) meses.\r\n\r\nQue, ante las permanentes y crecientes solicitudes de atención de pacientes en el Hospital, surge la necesidad de satisfacer la gestión y administración de los insumos con que éste cuenta, hace que se requiera satisfacer la Unidad de Atención de Pacientes, ante las solicitudes de organización de atención de pacientes que acuden a Unidades del Hospital del Salvador, determina la necesidad de contratar un sistema electrónico que le permita administrar y gestionar la atención;\r\n\r\nQue, los Servicios de sistemas electrónicos de administración y gestión de procesos de atención para pacientes ambulatorios, se encuentra vinculado al proyecto correspondiente al Plan Anual de Compras año 2026;\r\n\r\nQue, por la c"
     }
   ],
-  "compra_agil": [
-    {
-      "codigo": "2281-2274-COT26",
-      "nombre": "CONTRATACIÓN DEL SERVICIO DE APLICACIÓN MÓVIL Y RED SOCIAL DE SEGURIDAD VECINAL PARA LA COMUNA DE VALDIVIA",
-      "organismo": "I MUNICIPALIDAD VALDIVIA",
-      "region": "Región de Los Ríos",
-      "cierre": "2026-12-29 09:30",
-      "monto": "3.800.000 CLP",
-      "monto_clp": 3800000,
-      "cotizaciones": 0,
-      "puntaje": 11,
-      "razones": [
-        "«aplicacion movil» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2281-2274-COT26"
-    },
-    {
-      "codigo": "1211992-332-COT26",
-      "nombre": "ADQUISICION DEL SERVICIO DE ACTUALIZACION DE PAGINA WEB",
-      "organismo": "CORPORACIÓN YUNUS",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-29 10:30",
-      "monto": "520.000 CLP",
-      "monto_clp": 520000,
-      "cotizaciones": 0,
-      "puntaje": 10,
-      "razones": [
-        "«pagina web» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1211992-332-COT26"
-    }
-  ],
+  "compra_agil": [],
   "oportunidades": []
 }
