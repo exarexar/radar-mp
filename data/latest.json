@@ -1,87 +1,25 @@
 {
-  "generado": "2026-12-25 15:38",
-  "fecha": "2026-12-25",
+  "generado": "2026-12-28 16:57",
+  "fecha": "2026-12-28",
   "horizonte": 20,
-  "fecha_hasta": "2027-01-25",
+  "fecha_hasta": "2027-01-26",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3786,
-    "detalles_consultados": 296,
+    "activas_revisadas": 3352,
+    "detalles_consultados": 253,
     "nuevas": 0,
-    "por_cerrar": 5,
-    "compra_agil": 0,
-    "compra_agil_estado": "2244 publicadas revisadas, 52 consultas",
-    "llamadas_api": 67,
-    "desde_cache": 296,
-    "consultas_frenadas": 18,
+    "por_cerrar": 6,
+    "compra_agil": 2,
+    "compra_agil_estado": "2788 publicadas revisadas, 64 consultas",
+    "llamadas_api": 195,
+    "desde_cache": 173,
+    "consultas_frenadas": 55,
     "consultas_fallidas": 11
   },
   "alertas": [],
   "nuevas": [],
   "por_cerrar": [
-    {
-      "codigo": "3960-103-L126",
-      "nombre": "SERVICIO DE HOSTING VPS SERVIDOR VIRTUAL",
-      "organismo": "I MUNICIPALIDAD DE HUALANE",
-      "unidad": "Finanzas Municipales",
-      "tipo": "L1",
-      "cierre": "2026-12-28T15:01:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-12-21",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~2.9 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 2.9,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 31,
-      "razones": [
-        "rubro ONU 81112105",
-        "«ciberseguridad» en el detalle",
-        "«hosting» en el título",
-        "«vps» en el título",
-        "«servidor virtual» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3960-103-L126",
-      "descripcion": "La Ilustre Municipalidad de Hualañé requiere contratar un Servicio de Servidor Virtual\r\nEnterprise VPS semidedicado para hospedar los sitios web y servicios de la\r\nMunicipalidad de Hualañé, incluyendo migración completa desde el proveedor actual,\r\noperación continua, soporte 247 y medidas de ciberseguridad y continuidad operativa\r\nconforme a la normativa vigente ver numeral 23, a través de su Departamento de\r\nInformática perteneciente a la Administración Municipal, según lo establecido en las\r\npresentes Bases de Licitación."
-    },
-    {
-      "codigo": "3784-86-L126",
-      "nombre": "HOSTING PLATAFORMA GESTION DOCUMENTAL 2FA RESPALDO SOPORTE MANTENCION Y ACTUALIZACION. ADMINISTRACION MUNICIPAL.",
-      "organismo": "I MUNICIPALIDAD DE COELEMU",
-      "unidad": "Adquisiciones ",
-      "tipo": "L1",
-      "cierre": "2026-12-28T15:25:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-12-15",
-      "monto": "3.000.000 CLP",
-      "precio": {
-        "nivel": "roja",
-        "etiqueta": "no paga ni una persona",
-        "detalle": "$3.0M repartidos en 12 meses son $0.2M al mes. No alcanza ni para tener a una persona dedicada.",
-        "monto_clp": 3000000,
-        "meses_contrato": 12.0,
-        "esfuerzo_mp": 5.5,
-        "mensual": 250000
-      },
-      "veredicto": "nogo",
-      "puntaje": 21,
-      "razones": [
-        "rubro ONU 81112105",
-        "«gestion documental» en el título",
-        "«hosting» en el título"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3784-86-L126",
-      "descripcion": "HOSTING PLATAFORMA GESTION DOCUMENTAL, 2FA, RESPALDO, SOPORTE, MANTENCION Y ACTUALIZACION. ADMINISTRACION MUNICIPAL."
-    },
     {
       "codigo": "4085-64-LR26",
       "nombre": "PLATAFORMA INTEGRAL DE GESTIÓN MUNICIPAL.",
@@ -89,15 +27,15 @@
       "unidad": "Depto. de Secplan",
       "tipo": "LR",
       "cierre": "2026-12-28T17:00:00",
-      "habiles_restantes": 1,
+      "habiles_restantes": 0,
       "nuevo": false,
       "visto_desde": "2026-11-20",
       "monto": "10.080 CLF",
       "precio": {
         "nivel": "verde",
         "etiqueta": "presupuesto razonable",
-        "detalle": "$419.6M contra ~$1M de costo estimado (0.7 meses-persona).",
-        "monto_clp": 419633222,
+        "detalle": "$419.9M contra ~$1M de costo estimado (0.7 meses-persona).",
+        "monto_clp": 419876150,
         "meses_contrato": null,
         "esfuerzo_mp": 0.7,
         "mensual": null
@@ -121,7 +59,7 @@
       "unidad": "Corporación Municipal de Deportes de Colina",
       "tipo": "LE",
       "cierre": "2026-12-29T14:00:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-18",
       "monto": "no informado",
@@ -153,7 +91,7 @@
       "unidad": "Corporación Municipal de Deportes de San Joaquín",
       "tipo": "LE",
       "cierre": "2026-12-29T13:00:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-15",
       "monto": "no informado",
@@ -176,8 +114,131 @@
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1230615-7-LE26",
       "descripcion": "Contar con un servicio especializado para desarrollar, implementar, administrar y mantener una plataforma tecnológica y aplicación móvil que fortalezca la participación ciudadana, facilitando la inscripción, gestión y seguimiento de usuarios en los programas, talleres, actividades y recintos deportivos de la Corporación Municipal de Deportes y Fomento Comunal de San Joaquín."
+    },
+    {
+      "codigo": "840405-16-LE26",
+      "nombre": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA",
+      "organismo": "I MUNICIPALIDAD DE RIO CLARO",
+      "unidad": "SECPLAN",
+      "tipo": "LE",
+      "cierre": "2026-12-30T09:30:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-22",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~2.8 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": null,
+        "esfuerzo_mp": 2.8,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 22,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«software» en el detalle",
+        "«gestion documental» en el título",
+        "«desarrollo de plataforma» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=840405-16-LE26",
+      "descripcion": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA "
+    },
+    {
+      "codigo": "2658-394-E226",
+      "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
+      "organismo": "I MUNICIPALIDAD DE ANCUD",
+      "unidad": "Municipalidad de Ancud",
+      "tipo": "E2",
+      "cierre": "2026-12-30T15:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-24",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~1.7 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-394-E226",
+      "descripcion": "SUSCRIPCIÓN QUE SE UTILIZARÁ PAR USO PROFESIONAL EN LA ELABORACIÓN DE PROYECTOS."
+    },
+    {
+      "codigo": "1057489-386-LP26",
+      "nombre": "SISTEMAS ELECTRÓNICOS DE ADMINISTRACIÓN Y GESTIÓN DE PROCESOS DE ATENCIÓN PARA PACIENTES AMBULATORIOS.",
+      "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL DEL SALVADOR",
+      "unidad": "Bienes y Servicios",
+      "tipo": "LP",
+      "cierre": "2026-12-30T16:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-10",
+      "monto": "80.763.624 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$80.8M contra ~$8M de costo estimado (3.9 meses-persona), $6.7M al mes por 12 meses.",
+        "monto_clp": 80763624,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 3.9,
+        "mensual": 6730302
+      },
+      "veredicto": "revisar",
+      "puntaje": 11,
+      "razones": [
+        "rubro ONU 43232301",
+        "«software» en el detalle",
+        "«sistema de informacion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057489-386-LP26",
+      "descripcion": "Que, el Hospital del Salvador necesita contar con sistemas electrónicos de administración y gestión de procesos de atención para pacientes ambulatorios, por un período de doce (12) meses.\r\n\r\nQue, ante las permanentes y crecientes solicitudes de atención de pacientes en el Hospital, surge la necesidad de satisfacer la gestión y administración de los insumos con que éste cuenta, hace que se requiera satisfacer la Unidad de Atención de Pacientes, ante las solicitudes de organización de atención de pacientes que acuden a Unidades del Hospital del Salvador, determina la necesidad de contratar un sistema electrónico que le permita administrar y gestionar la atención;\r\n\r\nQue, los Servicios de sistemas electrónicos de administración y gestión de procesos de atención para pacientes ambulatorios, se encuentra vinculado al proyecto correspondiente al Plan Anual de Compras año 2026;\r\n\r\nQue, por la c"
     }
   ],
-  "compra_agil": [],
+  "compra_agil": [
+    {
+      "codigo": "2281-2274-COT26",
+      "nombre": "CONTRATACIÓN DEL SERVICIO DE APLICACIÓN MÓVIL Y RED SOCIAL DE SEGURIDAD VECINAL PARA LA COMUNA DE VALDIVIA",
+      "organismo": "I MUNICIPALIDAD VALDIVIA",
+      "region": "Región de Los Ríos",
+      "cierre": "2026-12-29 09:30",
+      "monto": "3.800.000 CLP",
+      "monto_clp": 3800000,
+      "cotizaciones": 0,
+      "puntaje": 11,
+      "razones": [
+        "«aplicacion movil» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2281-2274-COT26"
+    },
+    {
+      "codigo": "1211992-332-COT26",
+      "nombre": "ADQUISICION DEL SERVICIO DE ACTUALIZACION DE PAGINA WEB",
+      "organismo": "CORPORACIÓN YUNUS",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-29 10:30",
+      "monto": "520.000 CLP",
+      "monto_clp": 520000,
+      "cotizaciones": 0,
+      "puntaje": 10,
+      "razones": [
+        "«pagina web» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1211992-332-COT26"
+    }
+  ],
   "oportunidades": []
 }

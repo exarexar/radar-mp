@@ -1,0 +1,244 @@
+{
+  "generado": "2026-12-28 16:57",
+  "fecha": "2026-12-28",
+  "horizonte": 20,
+  "fecha_hasta": "2027-01-26",
+  "primera_corrida": false,
+  "modo": "solo desarrollo",
+  "resumen": {
+    "activas_revisadas": 3352,
+    "detalles_consultados": 253,
+    "nuevas": 0,
+    "por_cerrar": 6,
+    "compra_agil": 2,
+    "compra_agil_estado": "2788 publicadas revisadas, 64 consultas",
+    "llamadas_api": 195,
+    "desde_cache": 173,
+    "consultas_frenadas": 55,
+    "consultas_fallidas": 11
+  },
+  "alertas": [],
+  "nuevas": [],
+  "por_cerrar": [
+    {
+      "codigo": "4085-64-LR26",
+      "nombre": "PLATAFORMA INTEGRAL DE GESTIÓN MUNICIPAL.",
+      "organismo": "I MUNICIPALIDAD DE LONGAVI",
+      "unidad": "Depto. de Secplan",
+      "tipo": "LR",
+      "cierre": "2026-12-28T17:00:00",
+      "habiles_restantes": 0,
+      "nuevo": false,
+      "visto_desde": "2026-11-20",
+      "monto": "10.080 CLF",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$419.9M contra ~$1M de costo estimado (0.7 meses-persona).",
+        "monto_clp": 419876150,
+        "meses_contrato": null,
+        "esfuerzo_mp": 0.7,
+        "mensual": null
+      },
+      "veredicto": "go",
+      "puntaje": 19,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«transformacion digital» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo de plataforma» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4085-64-LR26",
+      "descripcion": "Las presentes bases administrativas y técnicas norman el proceso de la propuesta pública que efectúa la Ilustre Municipalidad de Longaví, donde el Municipio actúa como unidad técnica para la licitación denominada: “CONTRATACIÓN DE UNA PLATAFORMA INTEGRAL DE GESTIÓN MUNICIPAL, TRANSFORMACIÓN DIGITAL, INTEROPERABILIDAD Y SOPORTE TECNOLÓGICO PARA LA ILUSTRE MUNICIPALIDAD DE LONGAVÍ”, que consiste en la contratación de una solución informática que permita cumplir de manera satisfactoria, no sólo con los requerimientos presentes, sino que igualmente debe permitir incorporar todas aquellas nuevas funcionalidades que posibiliten cumplir futuras necesidades que deriven tanto de la operación como de los nuevos requerimientos que se generen producto de la evolución de las Tecnologías de Información TI. Esto por una duración de 6 años.\r\n\r\nEn caso de haber cualquier discrepancia entre estas Bases Ad"
+    },
+    {
+      "codigo": "1232911-12-LE26",
+      "nombre": "SERVICIO DE PAGINA WEB CORPORATIVA",
+      "organismo": "Corporación Municipal de Deportes de Colina",
+      "unidad": "Corporación Municipal de Deportes de Colina",
+      "tipo": "LE",
+      "cierre": "2026-12-29T14:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-12-18",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 17,
+      "razones": [
+        "rubro ONU 43232107",
+        "«pagina web» en el título",
+        "«software» en el detalle",
+        "«hosting» en el detalle",
+        "ruido: «licenciamiento» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1232911-12-LE26",
+      "descripcion": "2.1 Servicio Software SaaS\r\nDeberá entregarse como un servicio de suscripción licenciamiento de uso, alojado en infraestructura en la nube provista y administrada por el oferente adjudicado, incluyendo dentro del precio del servicio, sin costo adicional para la Corporación:\r\n•\tEl hospedaje hosting, mantención, actualización de versiones y seguridad de la plataforma.\r\n•\tLos respaldos periódicos de la información y su disponibilidad conforme al nivel de servicio SLA exigido en el punto 4.19 de las presentes Bases Técnicas.\r\n•\tLas actualizaciones funcionales y correctivas del sistema durante toda la vigencia del contrato, sin costos adicionales por desarrollo.\r\n•\tEl soporte técnico y funcional descrito en el punto 4.19.\r\nEl oferente deberá indicar expresamente en su propuesta que el servicio se presta bajo modalidad SaaS, describiendo el modelo de suscripción, la infraestructura tecnológica"
+    },
+    {
+      "codigo": "1230615-7-LE26",
+      "nombre": "PLATAFORMA DIGITAL PARA LA PARTICIPACIÓN CIUDADANA",
+      "organismo": "Corporación Municipal de Deportes de San Joaquín",
+      "unidad": "Corporación Municipal de Deportes de San Joaquín",
+      "tipo": "LE",
+      "cierre": "2026-12-29T13:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-12-15",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~6.3 meses-persona, o sea del orden de $13M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 6.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 15,
+      "razones": [
+        "rubro ONU 43231512",
+        "«aplicacion movil» en el detalle",
+        "«software» en el detalle",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1230615-7-LE26",
+      "descripcion": "Contar con un servicio especializado para desarrollar, implementar, administrar y mantener una plataforma tecnológica y aplicación móvil que fortalezca la participación ciudadana, facilitando la inscripción, gestión y seguimiento de usuarios en los programas, talleres, actividades y recintos deportivos de la Corporación Municipal de Deportes y Fomento Comunal de San Joaquín."
+    },
+    {
+      "codigo": "840405-16-LE26",
+      "nombre": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA",
+      "organismo": "I MUNICIPALIDAD DE RIO CLARO",
+      "unidad": "SECPLAN",
+      "tipo": "LE",
+      "cierre": "2026-12-30T09:30:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-22",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~2.8 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": null,
+        "esfuerzo_mp": 2.8,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 22,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«software» en el detalle",
+        "«gestion documental» en el título",
+        "«desarrollo de plataforma» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=840405-16-LE26",
+      "descripcion": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA "
+    },
+    {
+      "codigo": "2658-394-E226",
+      "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
+      "organismo": "I MUNICIPALIDAD DE ANCUD",
+      "unidad": "Municipalidad de Ancud",
+      "tipo": "E2",
+      "cierre": "2026-12-30T15:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-24",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~1.7 meses-persona, o sea del orden de $3M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": null,
+        "esfuerzo_mp": 1.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 12,
+      "razones": [
+        "rubro ONU 43231512",
+        "«software» en el título",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-394-E226",
+      "descripcion": "SUSCRIPCIÓN QUE SE UTILIZARÁ PAR USO PROFESIONAL EN LA ELABORACIÓN DE PROYECTOS."
+    },
+    {
+      "codigo": "1057489-386-LP26",
+      "nombre": "SISTEMAS ELECTRÓNICOS DE ADMINISTRACIÓN Y GESTIÓN DE PROCESOS DE ATENCIÓN PARA PACIENTES AMBULATORIOS.",
+      "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL DEL SALVADOR",
+      "unidad": "Bienes y Servicios",
+      "tipo": "LP",
+      "cierre": "2026-12-30T16:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-10",
+      "monto": "80.763.624 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$80.8M contra ~$8M de costo estimado (3.9 meses-persona), $6.7M al mes por 12 meses.",
+        "monto_clp": 80763624,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 3.9,
+        "mensual": 6730302
+      },
+      "veredicto": "revisar",
+      "puntaje": 11,
+      "razones": [
+        "rubro ONU 43232301",
+        "«software» en el detalle",
+        "«sistema de informacion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057489-386-LP26",
+      "descripcion": "Que, el Hospital del Salvador necesita contar con sistemas electrónicos de administración y gestión de procesos de atención para pacientes ambulatorios, por un período de doce (12) meses.\r\n\r\nQue, ante las permanentes y crecientes solicitudes de atención de pacientes en el Hospital, surge la necesidad de satisfacer la gestión y administración de los insumos con que éste cuenta, hace que se requiera satisfacer la Unidad de Atención de Pacientes, ante las solicitudes de organización de atención de pacientes que acuden a Unidades del Hospital del Salvador, determina la necesidad de contratar un sistema electrónico que le permita administrar y gestionar la atención;\r\n\r\nQue, los Servicios de sistemas electrónicos de administración y gestión de procesos de atención para pacientes ambulatorios, se encuentra vinculado al proyecto correspondiente al Plan Anual de Compras año 2026;\r\n\r\nQue, por la c"
+    }
+  ],
+  "compra_agil": [
+    {
+      "codigo": "2281-2274-COT26",
+      "nombre": "CONTRATACIÓN DEL SERVICIO DE APLICACIÓN MÓVIL Y RED SOCIAL DE SEGURIDAD VECINAL PARA LA COMUNA DE VALDIVIA",
+      "organismo": "I MUNICIPALIDAD VALDIVIA",
+      "region": "Región de Los Ríos",
+      "cierre": "2026-12-29 09:30",
+      "monto": "3.800.000 CLP",
+      "monto_clp": 3800000,
+      "cotizaciones": 0,
+      "puntaje": 11,
+      "razones": [
+        "«aplicacion movil» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2281-2274-COT26"
+    },
+    {
+      "codigo": "1211992-332-COT26",
+      "nombre": "ADQUISICION DEL SERVICIO DE ACTUALIZACION DE PAGINA WEB",
+      "organismo": "CORPORACIÓN YUNUS",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-29 10:30",
+      "monto": "520.000 CLP",
+      "monto_clp": 520000,
+      "cotizaciones": 0,
+      "puntaje": 10,
+      "razones": [
+        "«pagina web» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1211992-332-COT26"
+    }
+  ],
+  "oportunidades": []
+}
