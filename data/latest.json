@@ -1,88 +1,25 @@
 {
-  "generado": "2026-12-28 19:18",
-  "fecha": "2026-12-28",
+  "generado": "2026-12-29 14:08",
+  "fecha": "2026-12-29",
   "horizonte": 20,
-  "fecha_hasta": "2027-01-26",
+  "fecha_hasta": "2027-01-27",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3290,
-    "detalles_consultados": 251,
+    "activas_revisadas": 3332,
+    "detalles_consultados": 252,
     "nuevas": 0,
-    "por_cerrar": 5,
-    "compra_agil": 0,
-    "compra_agil_estado": "3034 publicadas revisadas, 68 consultas",
-    "llamadas_api": 67,
-    "desde_cache": 247,
-    "consultas_frenadas": 18,
-    "consultas_fallidas": 10
+    "por_cerrar": 3,
+    "compra_agil": 4,
+    "compra_agil_estado": "2841 publicadas revisadas, 66 consultas",
+    "llamadas_api": 79,
+    "desde_cache": 243,
+    "consultas_frenadas": 24,
+    "consultas_fallidas": 11
   },
   "alertas": [],
   "nuevas": [],
   "por_cerrar": [
-    {
-      "codigo": "1232911-12-LE26",
-      "nombre": "SERVICIO DE PAGINA WEB CORPORATIVA",
-      "organismo": "Corporación Municipal de Deportes de Colina",
-      "unidad": "Corporación Municipal de Deportes de Colina",
-      "tipo": "LE",
-      "cierre": "2026-12-29T14:00:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-12-18",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 36.0,
-        "esfuerzo_mp": 7.7,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 17,
-      "razones": [
-        "rubro ONU 43232107",
-        "«pagina web» en el título",
-        "«software» en el detalle",
-        "«hosting» en el detalle",
-        "ruido: «licenciamiento» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1232911-12-LE26",
-      "descripcion": "2.1 Servicio Software SaaS\r\nDeberá entregarse como un servicio de suscripción licenciamiento de uso, alojado en infraestructura en la nube provista y administrada por el oferente adjudicado, incluyendo dentro del precio del servicio, sin costo adicional para la Corporación:\r\n•\tEl hospedaje hosting, mantención, actualización de versiones y seguridad de la plataforma.\r\n•\tLos respaldos periódicos de la información y su disponibilidad conforme al nivel de servicio SLA exigido en el punto 4.19 de las presentes Bases Técnicas.\r\n•\tLas actualizaciones funcionales y correctivas del sistema durante toda la vigencia del contrato, sin costos adicionales por desarrollo.\r\n•\tEl soporte técnico y funcional descrito en el punto 4.19.\r\nEl oferente deberá indicar expresamente en su propuesta que el servicio se presta bajo modalidad SaaS, describiendo el modelo de suscripción, la infraestructura tecnológica"
-    },
-    {
-      "codigo": "1230615-7-LE26",
-      "nombre": "PLATAFORMA DIGITAL PARA LA PARTICIPACIÓN CIUDADANA",
-      "organismo": "Corporación Municipal de Deportes de San Joaquín",
-      "unidad": "Corporación Municipal de Deportes de San Joaquín",
-      "tipo": "LE",
-      "cierre": "2026-12-29T13:00:00",
-      "habiles_restantes": 1,
-      "nuevo": false,
-      "visto_desde": "2026-12-15",
-      "monto": "no informado",
-      "precio": {
-        "nivel": "sin_monto",
-        "etiqueta": "monto no publicado",
-        "detalle": "El organismo no informó presupuesto. Estimo ~6.3 meses-persona, o sea del orden de $13M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
-        "monto_clp": null,
-        "meses_contrato": 24.0,
-        "esfuerzo_mp": 6.3,
-        "mensual": null
-      },
-      "veredicto": "revisar",
-      "puntaje": 15,
-      "razones": [
-        "rubro ONU 43231512",
-        "«aplicacion movil» en el detalle",
-        "«software» en el detalle",
-        "«software de gestion» en el detalle"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1230615-7-LE26",
-      "descripcion": "Contar con un servicio especializado para desarrollar, implementar, administrar y mantener una plataforma tecnológica y aplicación móvil que fortalezca la participación ciudadana, facilitando la inscripción, gestión y seguimiento de usuarios en los programas, talleres, actividades y recintos deportivos de la Corporación Municipal de Deportes y Fomento Comunal de San Joaquín."
-    },
     {
       "codigo": "840405-16-LE26",
       "nombre": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA",
@@ -90,7 +27,7 @@
       "unidad": "SECPLAN",
       "tipo": "LE",
       "cierre": "2026-12-30T09:30:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-22",
       "monto": "no informado",
@@ -122,7 +59,7 @@
       "unidad": "Municipalidad de Ancud",
       "tipo": "E2",
       "cierre": "2026-12-30T15:00:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-24",
       "monto": "no informado",
@@ -152,7 +89,7 @@
       "unidad": "Bienes y Servicios",
       "tipo": "LP",
       "cierre": "2026-12-30T16:00:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-10",
       "monto": "80.763.624 CLP",
@@ -176,6 +113,69 @@
       "descripcion": "Que, el Hospital del Salvador necesita contar con sistemas electrónicos de administración y gestión de procesos de atención para pacientes ambulatorios, por un período de doce (12) meses.\r\n\r\nQue, ante las permanentes y crecientes solicitudes de atención de pacientes en el Hospital, surge la necesidad de satisfacer la gestión y administración de los insumos con que éste cuenta, hace que se requiera satisfacer la Unidad de Atención de Pacientes, ante las solicitudes de organización de atención de pacientes que acuden a Unidades del Hospital del Salvador, determina la necesidad de contratar un sistema electrónico que le permita administrar y gestionar la atención;\r\n\r\nQue, los Servicios de sistemas electrónicos de administración y gestión de procesos de atención para pacientes ambulatorios, se encuentra vinculado al proyecto correspondiente al Plan Anual de Compras año 2026;\r\n\r\nQue, por la c"
     }
   ],
-  "compra_agil": [],
+  "compra_agil": [
+    {
+      "codigo": "4099-213-COT26",
+      "nombre": "rediseño pagina web, servicio de hosting, mantención y soporte.",
+      "organismo": "I MUNICIPALIDAD DE MARIA PINTO",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-30 15:00",
+      "monto": "1.200.000 CLP",
+      "monto_clp": 1200000,
+      "cotizaciones": 0,
+      "puntaje": 18,
+      "razones": [
+        "«pagina web» en el título",
+        "«hosting» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=4099-213-COT26"
+    },
+    {
+      "codigo": "1098710-303-COT26",
+      "nombre": "Servicio de diseño, desarrollo e implementación de software,",
+      "organismo": "SUBSECRETARIA DE CIENCIA, TECNOLOGIA, CONOCIMIENTO E INNOVACION",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-30 14:30",
+      "monto": "3.000.000 CLP",
+      "monto_clp": 3000000,
+      "cotizaciones": 0,
+      "puntaje": 13,
+      "razones": [
+        "«software» en el título",
+        "«desarrollo e implementacion» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1098710-303-COT26"
+    },
+    {
+      "codigo": "1305541-42-COT26",
+      "nombre": "SEGUNDO LLAMADO SERVICIO DE ARRIENDO POR UN PERÍODO DE 12 MESES DE UNA PLATAFORMA WEB DE INFORMACIÓN JURÍDICA PARA EL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
+      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-30 12:50",
+      "monto": "4.000.000 CLP",
+      "monto_clp": 4000000,
+      "cotizaciones": 0,
+      "puntaje": 10,
+      "razones": [
+        "«plataforma web» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1305541-42-COT26"
+    },
+    {
+      "codigo": "2387-514-COT26",
+      "nombre": "SP 1919: SERVICIO DE PLATAFORMA WEB DE GESTION DE DTE",
+      "organismo": "I MUNICIPALIDAD DE PUCON",
+      "region": "Región de la Araucanía",
+      "cierre": "2026-12-31 12:00",
+      "monto": "6.000.000 CLP",
+      "monto_clp": 6000000,
+      "cotizaciones": 0,
+      "puntaje": 10,
+      "razones": [
+        "«plataforma web» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2387-514-COT26"
+    }
+  ],
   "oportunidades": []
 }
