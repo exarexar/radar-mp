@@ -1,21 +1,21 @@
 {
-  "generado": "2026-12-29 14:08",
+  "generado": "2026-12-29 16:51",
   "fecha": "2026-12-29",
   "horizonte": 20,
   "fecha_hasta": "2027-01-27",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3332,
-    "detalles_consultados": 252,
+    "activas_revisadas": 3257,
+    "detalles_consultados": 237,
     "nuevas": 0,
     "por_cerrar": 3,
-    "compra_agil": 4,
-    "compra_agil_estado": "2841 publicadas revisadas, 66 consultas",
-    "llamadas_api": 79,
-    "desde_cache": 243,
-    "consultas_frenadas": 24,
-    "consultas_fallidas": 11
+    "compra_agil": 1,
+    "compra_agil_estado": "2830 publicadas revisadas, 65 consultas",
+    "llamadas_api": 74,
+    "desde_cache": 236,
+    "consultas_frenadas": 13,
+    "consultas_fallidas": 12
   },
   "alertas": [],
   "nuevas": [],
@@ -115,66 +115,20 @@
   ],
   "compra_agil": [
     {
-      "codigo": "4099-213-COT26",
-      "nombre": "rediseño pagina web, servicio de hosting, mantención y soporte.",
-      "organismo": "I MUNICIPALIDAD DE MARIA PINTO",
+      "codigo": "1946-112-COT26",
+      "nombre": "SERVICIO DE SOFTWARE DE GESTIÓN DE RECURSOS HUMANOS",
+      "organismo": "DEFENSA CIVIL DE CHILE",
       "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-30 15:00",
-      "monto": "1.200.000 CLP",
-      "monto_clp": 1200000,
+      "cierre": "2026-12-30 15:35",
+      "monto": "3.120.000 CLP",
+      "monto_clp": 3120000,
       "cotizaciones": 0,
-      "puntaje": 18,
-      "razones": [
-        "«pagina web» en el título",
-        "«hosting» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=4099-213-COT26"
-    },
-    {
-      "codigo": "1098710-303-COT26",
-      "nombre": "Servicio de diseño, desarrollo e implementación de software,",
-      "organismo": "SUBSECRETARIA DE CIENCIA, TECNOLOGIA, CONOCIMIENTO E INNOVACION",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-30 14:30",
-      "monto": "3.000.000 CLP",
-      "monto_clp": 3000000,
-      "cotizaciones": 0,
-      "puntaje": 13,
+      "puntaje": 10,
       "razones": [
         "«software» en el título",
-        "«desarrollo e implementacion» en el título"
+        "«software de gestion» en el título"
       ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1098710-303-COT26"
-    },
-    {
-      "codigo": "1305541-42-COT26",
-      "nombre": "SEGUNDO LLAMADO SERVICIO DE ARRIENDO POR UN PERÍODO DE 12 MESES DE UNA PLATAFORMA WEB DE INFORMACIÓN JURÍDICA PARA EL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
-      "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
-      "region": "Región Metropolitana de Santiago",
-      "cierre": "2026-12-30 12:50",
-      "monto": "4.000.000 CLP",
-      "monto_clp": 4000000,
-      "cotizaciones": 0,
-      "puntaje": 10,
-      "razones": [
-        "«plataforma web» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1305541-42-COT26"
-    },
-    {
-      "codigo": "2387-514-COT26",
-      "nombre": "SP 1919: SERVICIO DE PLATAFORMA WEB DE GESTION DE DTE",
-      "organismo": "I MUNICIPALIDAD DE PUCON",
-      "region": "Región de la Araucanía",
-      "cierre": "2026-12-31 12:00",
-      "monto": "6.000.000 CLP",
-      "monto_clp": 6000000,
-      "cotizaciones": 0,
-      "puntaje": 10,
-      "razones": [
-        "«plataforma web» en el título"
-      ],
-      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2387-514-COT26"
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1946-112-COT26"
     }
   ],
   "oportunidades": []
