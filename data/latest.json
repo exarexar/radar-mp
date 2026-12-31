@@ -1,24 +1,177 @@
 {
-  "generado": "2026-12-30 16:22",
-  "fecha": "2026-12-30",
+  "generado": "2026-12-31 14:06",
+  "fecha": "2026-12-31",
   "horizonte": 20,
-  "fecha_hasta": "2027-01-28",
+  "fecha_hasta": "2027-01-29",
   "primera_corrida": false,
   "modo": "solo desarrollo",
   "resumen": {
-    "activas_revisadas": 3339,
-    "detalles_consultados": 246,
-    "nuevas": 0,
-    "por_cerrar": 3,
-    "compra_agil": 0,
-    "compra_agil_estado": "2327 publicadas revisadas, 55 consultas",
-    "llamadas_api": 56,
-    "desde_cache": 245,
-    "consultas_frenadas": 9,
+    "activas_revisadas": 3527,
+    "detalles_consultados": 262,
+    "nuevas": 5,
+    "por_cerrar": 6,
+    "compra_agil": 2,
+    "compra_agil_estado": "1792 publicadas revisadas, 42 consultas",
+    "llamadas_api": 103,
+    "desde_cache": 237,
+    "consultas_frenadas": 38,
     "consultas_fallidas": 9
   },
   "alertas": [],
-  "nuevas": [],
+  "nuevas": [
+    {
+      "codigo": "1230750-19-L126",
+      "nombre": "CONTRATACIÓN DE SISTEMA INTEGRAL DE RECURSOS HUMAN",
+      "organismo": "Corporación Municipal De Cultura y Deportes de Recoleta",
+      "unidad": "Corporación Municipal De Cultura y Deportes de Recoleta",
+      "tipo": "L1",
+      "cierre": "2027-01-08T19:00:00",
+      "habiles_restantes": 5,
+      "nuevo": true,
+      "visto_desde": "2026-12-31",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~3.9 meses-persona, o sea del orden de $8M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 3.9,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 81111812"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1230750-19-L126",
+      "descripcion": "La Corporación Municipal de Cultura y Deportes de Recoleta requiere contratar la provisión, implementación y puesta en marcha de un Sistema Integral de Gestión de Recursos Humanos, que contemple un módulo de Control de Asistencia mediante reloj control y aplicación asociada, junto con funcionalidades para la gestión de permisos, feriados legales y evaluación de desempeño del personal.\r\n\r\nEl sistema deberá permitir centralizar, registrar, administrar y monitorear eficientemente la información relacionada con la gestión del personal de la Corporación, facilitando los procesos administrativos, proporcionando trazabilidad y confiabilidad de los registros, generando reportes y herramientas de seguimiento, y contribuyendo al cumplimiento de la normativa laboral vigente."
+    },
+    {
+      "codigo": "885-127-LE26",
+      "nombre": "Contratación de una herramienta automatizada de análisis de vulnerabilidades de ciberseguridad para la CGR",
+      "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
+      "unidad": "Contraloría General de la República",
+      "tipo": "LE",
+      "cierre": "2027-01-08T16:00:00",
+      "habiles_restantes": 5,
+      "nuevo": true,
+      "visto_desde": "2026-12-31",
+      "monto": "25.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$25.0M contra ~$6M de costo estimado (2.9 meses-persona), $2.1M al mes por 12 meses.",
+        "monto_clp": 25000000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
+        "mensual": 2083333
+      },
+      "veredicto": "revisar",
+      "puntaje": 9,
+      "razones": [
+        "rubro ONU 43231511",
+        "«ciberseguridad» en el título",
+        "«software» en el detalle",
+        "ruido: «capacitacion»"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=885-127-LE26",
+      "descripcion": "La Contraloría General de la República, requiere la contratación de una herramienta automatizada de análisis de vulnerabilidades de ciberseguridad, que incluya la provisión e instalación del software, capacitación para su uso, licencias y soporte, por un período de 12 meses."
+    },
+    {
+      "codigo": "2432-53-LE26",
+      "nombre": "Sol. 646 - Sitio web municipal - Adm. Municipal",
+      "organismo": "I MUNICIPALIDAD ESTACION CENTRAL",
+      "unidad": "IMUNI_ESTCENTRAL ADQUISICIONES",
+      "tipo": "LE",
+      "cierre": "2027-01-11T15:30:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-31",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~2.9 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 32,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«sitio web» en el título",
+        "«pagina web» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo de plataforma» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2432-53-LE26",
+      "descripcion": "Continuidad operativa de su página web municipal, actualmente en funcionamiento y utilizada como canal institucional de información y comunicación con la comunidad."
+    },
+    {
+      "codigo": "2933-105-LP26",
+      "nombre": "SERVICIO DE PLATAFORMA DE PCV",
+      "organismo": "I MUNICIPALIDAD DE ALHUE",
+      "unidad": "DPTO. MUNICIPALIDAD",
+      "tipo": "LP",
+      "cierre": "2027-01-11T16:30:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-31",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~0.7 meses-persona, o sea del orden de $1M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": null,
+        "esfuerzo_mp": 0.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43232804",
+        "«aplicacion movil» en el detalle",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2933-105-LP26",
+      "descripcion": "La Ilustre Municipalidad de Alhué, llama a licitación pública con el propósito contratar el servicio la prestación de servicios, bajo la modalidad de software como servicio SaaS, de una solución tecnológica integral para la gestión de los otorgamientos de PCV, que comprende:\r\n• Plataforma de gestión de PCV para uso municipal, con módulo de pasarela para\r\nempresas en convenio, y aplicación móvil billetera digital.\r\n• Implementación y puesta en marcha.\r\n• Infraestructura, sostenimiento y continuidad operativa del servicio.\r\n• Firma electrónica avanzada\r\n• Mantención correctiva, preventiva, normativa y evolutiva.\r\n• Soporte y asistencia técnica con niveles de servicio exigibles."
+    },
+    {
+      "codigo": "3929-84-LR26",
+      "nombre": "Operación soporte y mantención de Sistema de RCE",
+      "organismo": "I MUNICIPALIDAD DE VINA DEL MAR",
+      "unidad": "Secpla",
+      "tipo": "LR",
+      "cierre": "2027-01-29T09:00:00",
+      "habiles_restantes": 20,
+      "nuevo": true,
+      "visto_desde": "2026-12-31",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 13,
+      "razones": [
+        "rubro ONU 43232610",
+        "«mantencion de sistema» en el título",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3929-84-LR26",
+      "descripcion": "Operación, soporte y mantención de Sistema de Registro Clínico Electrónico, para los centros de salud de la red asistencial APS, por 3 años. El servicio tiene por objeto la contratación de una solución integral y unificada de gestión clínica, basada en un sistema de RCE alojado en la nube, que permita gestionar de manera eficiente, integrada y segura los procesos clínicos y administrativos"
+    }
+  ],
   "por_cerrar": [
     {
       "codigo": "2343-42-LE26",
@@ -27,7 +180,7 @@
       "unidad": "DEPARTAMENTO DE COMPRAS",
       "tipo": "LE",
       "cierre": "2027-01-04T15:01:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-21",
       "monto": "no informado",
@@ -58,7 +211,7 @@
       "unidad": "Ilustre Municipalidad de Yerbas Buenas",
       "tipo": "LR",
       "cierre": "2027-01-04T15:01:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-03",
       "monto": "no informado",
@@ -88,7 +241,7 @@
       "unidad": "Contraloría General de la República",
       "tipo": "LE",
       "cierre": "2027-01-04T16:00:00",
-      "habiles_restantes": 2,
+      "habiles_restantes": 1,
       "nuevo": false,
       "visto_desde": "2026-12-22",
       "monto": "60.000.000 CLP",
@@ -108,8 +261,282 @@
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=885-123-LE26",
       "descripcion": "La Contraloría General de la República –en adelante CGR- llama a presentar ofertas para contratar los servicios de soporte especializado, mantenimiento y continuidad operacional de la Plataforma Institucional de Gestión de Identidades y Control de Acceso de la Contraloría General de la República, por un período de 12 meses."
+    },
+    {
+      "codigo": "4160-32-LE26",
+      "nombre": "SITIO WEB MUNICIPAL SOPORTE Y MANTENCION CONTINUA",
+      "organismo": "MUNICIPALIDAD DE HUALPEN",
+      "unidad": "Secplan",
+      "tipo": "LE",
+      "cierre": "2027-01-05T14:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-16",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~5.3 meses-persona, o sea del orden de $11M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 5.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 24,
+      "razones": [
+        "rubro ONU 43232107",
+        "«sitio web» en el título",
+        "«pagina web» en el detalle",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4160-32-LE26",
+      "descripcion": "La necesidad de contratar los “SITIO WEB MUNICIPAL SOPORTE Y MANTENCION CONTINUA 2026”, para el Desarrollo y Rediseño WEB de la página web municipal , contando con el Soporte y Mantención Integral de la misma por un periodo de 24 meses."
+    },
+    {
+      "codigo": "881-24-LE26",
+      "nombre": "SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA",
+      "organismo": "GOBIERNO REGIONAL DE ANTOFAGASTA",
+      "unidad": "GORE ANTOFAGASTA PROGRAMA 01 FUNCIONAMIENTO",
+      "tipo": "LE",
+      "cierre": "2027-01-05T15:01:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-16",
+      "monto": "43.500.000 CLP",
+      "precio": {
+        "nivel": "roja",
+        "etiqueta": "no paga ni una persona",
+        "detalle": "$43.5M repartidos en 60 meses son $0.7M al mes. No alcanza ni para tener a una persona dedicada.",
+        "monto_clp": 43500000,
+        "meses_contrato": 60.0,
+        "esfuerzo_mp": 12.5,
+        "mensual": 725000
+      },
+      "veredicto": "nogo",
+      "puntaje": 18,
+      "razones": [
+        "rubro ONU 81112103",
+        "«sitio web» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=881-24-LE26",
+      "descripcion": "El Gobierno Regional de Antofagasta llama a licitación pública para contratar el servicio “DISEÑO, DESARROLLO, IMPLEMENTACIÓN, ALOJAMIENTO, MANTENCIÓN Y SOPORTE DEL SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA POR 60 MESES”, conforme a las presentes Bases Administrativas, a los Términos de Referencia Bases Técnicas y a los anexos de ambos documentos."
+    },
+    {
+      "codigo": "2767-45-LP26",
+      "nombre": "ARRIENDO MIGRACION IMPLEMENT SIST COMPUTACIONALES",
+      "organismo": "I MUNICIPALIDAD DE LA CISTERNA",
+      "unidad": "SECPLAC",
+      "tipo": "LP",
+      "cierre": "2027-01-05T11:11:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-16",
+      "monto": "96.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$96.0M contra ~$6M de costo estimado (2.9 meses-persona), $8.0M al mes por 12 meses.",
+        "monto_clp": 96000000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
+        "mensual": 8000000
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43231513",
+        "«erp» en el detalle",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2767-45-LP26",
+      "descripcion": "La Municipalidad requiere contratar, con un proveedor especializado, un proyecto integral de implementación, migración, integración, puesta en marcha, mantención y soporte de sistemas computacionales de gestión municipal, conforme a lo estipulado en las respectivas  Bases Técnicas"
     }
   ],
-  "compra_agil": [],
-  "oportunidades": []
+  "compra_agil": [
+    {
+      "codigo": "1422039-411-COT26",
+      "nombre": "SC155 SERVICIO DE DESARROLLO E INTEGRACIÓN DE UNA PLATAFORMA DIGITAL GEORREFERENCIA DE ACCESO PUBLICO PARA LA RED DE REFUGIOS CLIMÁTICOS",
+      "organismo": "CORPORACION DE DESARROLLO TERRITORIAL Y TURISMO DE LA REGION METROPOLITANA",
+      "region": "Región Metropolitana de Santiago",
+      "cierre": "2026-12-31 18:00",
+      "monto": "7.000.000 CLP",
+      "monto_clp": 7000000,
+      "cotizaciones": 0,
+      "puntaje": 12,
+      "razones": [
+        "combinación: «desarrollo» + «plataforma»"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=1422039-411-COT26"
+    },
+    {
+      "codigo": "2805-795-COT26",
+      "nombre": "SISTEMA INFORMATICO PARA FARMACIA COMUNITARIA ENERO  A DICIEMBRE 2027",
+      "organismo": "ILUSTRE MUNICIPALIDAD DE LLANQUIHUE-DEPTO. DE SALUD",
+      "region": "Región de los Lagos",
+      "cierre": "2027-01-05 09:00",
+      "monto": "4.700.000 CLP",
+      "monto_clp": 4700000,
+      "cotizaciones": 0,
+      "puntaje": 10,
+      "razones": [
+        "«sistema informatico» en el título"
+      ],
+      "url": "https://buscador.mercadopublico.cl/compra-agil?texto=2805-795-COT26"
+    }
+  ],
+  "oportunidades": [
+    {
+      "codigo": "1230750-19-L126",
+      "nombre": "CONTRATACIÓN DE SISTEMA INTEGRAL DE RECURSOS HUMAN",
+      "organismo": "Corporación Municipal De Cultura y Deportes de Recoleta",
+      "unidad": "Corporación Municipal De Cultura y Deportes de Recoleta",
+      "tipo": "L1",
+      "cierre": "2027-01-08T19:00:00",
+      "habiles_restantes": 5,
+      "nuevo": true,
+      "visto_desde": "2026-12-31",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~3.9 meses-persona, o sea del orden de $8M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 3.9,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 81111812"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1230750-19-L126",
+      "descripcion": "La Corporación Municipal de Cultura y Deportes de Recoleta requiere contratar la provisión, implementación y puesta en marcha de un Sistema Integral de Gestión de Recursos Humanos, que contemple un módulo de Control de Asistencia mediante reloj control y aplicación asociada, junto con funcionalidades para la gestión de permisos, feriados legales y evaluación de desempeño del personal.\r\n\r\nEl sistema deberá permitir centralizar, registrar, administrar y monitorear eficientemente la información relacionada con la gestión del personal de la Corporación, facilitando los procesos administrativos, proporcionando trazabilidad y confiabilidad de los registros, generando reportes y herramientas de seguimiento, y contribuyendo al cumplimiento de la normativa laboral vigente."
+    },
+    {
+      "codigo": "885-127-LE26",
+      "nombre": "Contratación de una herramienta automatizada de análisis de vulnerabilidades de ciberseguridad para la CGR",
+      "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
+      "unidad": "Contraloría General de la República",
+      "tipo": "LE",
+      "cierre": "2027-01-08T16:00:00",
+      "habiles_restantes": 5,
+      "nuevo": true,
+      "visto_desde": "2026-12-31",
+      "monto": "25.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$25.0M contra ~$6M de costo estimado (2.9 meses-persona), $2.1M al mes por 12 meses.",
+        "monto_clp": 25000000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
+        "mensual": 2083333
+      },
+      "veredicto": "revisar",
+      "puntaje": 9,
+      "razones": [
+        "rubro ONU 43231511",
+        "«ciberseguridad» en el título",
+        "«software» en el detalle",
+        "ruido: «capacitacion»"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=885-127-LE26",
+      "descripcion": "La Contraloría General de la República, requiere la contratación de una herramienta automatizada de análisis de vulnerabilidades de ciberseguridad, que incluya la provisión e instalación del software, capacitación para su uso, licencias y soporte, por un período de 12 meses."
+    },
+    {
+      "codigo": "2432-53-LE26",
+      "nombre": "Sol. 646 - Sitio web municipal - Adm. Municipal",
+      "organismo": "I MUNICIPALIDAD ESTACION CENTRAL",
+      "unidad": "IMUNI_ESTCENTRAL ADQUISICIONES",
+      "tipo": "LE",
+      "cierre": "2027-01-11T15:30:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-31",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~2.9 meses-persona, o sea del orden de $6M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 32,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«sitio web» en el título",
+        "«pagina web» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo de plataforma» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2432-53-LE26",
+      "descripcion": "Continuidad operativa de su página web municipal, actualmente en funcionamiento y utilizada como canal institucional de información y comunicación con la comunidad."
+    },
+    {
+      "codigo": "2933-105-LP26",
+      "nombre": "SERVICIO DE PLATAFORMA DE PCV",
+      "organismo": "I MUNICIPALIDAD DE ALHUE",
+      "unidad": "DPTO. MUNICIPALIDAD",
+      "tipo": "LP",
+      "cierre": "2027-01-11T16:30:00",
+      "habiles_restantes": 6,
+      "nuevo": true,
+      "visto_desde": "2026-12-31",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~0.7 meses-persona, o sea del orden de $1M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": null,
+        "esfuerzo_mp": 0.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43232804",
+        "«aplicacion movil» en el detalle",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2933-105-LP26",
+      "descripcion": "La Ilustre Municipalidad de Alhué, llama a licitación pública con el propósito contratar el servicio la prestación de servicios, bajo la modalidad de software como servicio SaaS, de una solución tecnológica integral para la gestión de los otorgamientos de PCV, que comprende:\r\n• Plataforma de gestión de PCV para uso municipal, con módulo de pasarela para\r\nempresas en convenio, y aplicación móvil billetera digital.\r\n• Implementación y puesta en marcha.\r\n• Infraestructura, sostenimiento y continuidad operativa del servicio.\r\n• Firma electrónica avanzada\r\n• Mantención correctiva, preventiva, normativa y evolutiva.\r\n• Soporte y asistencia técnica con niveles de servicio exigibles."
+    },
+    {
+      "codigo": "3929-84-LR26",
+      "nombre": "Operación soporte y mantención de Sistema de RCE",
+      "organismo": "I MUNICIPALIDAD DE VINA DEL MAR",
+      "unidad": "Secpla",
+      "tipo": "LR",
+      "cierre": "2027-01-29T09:00:00",
+      "habiles_restantes": 20,
+      "nuevo": true,
+      "visto_desde": "2026-12-31",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~7.7 meses-persona, o sea del orden de $15M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 36.0,
+        "esfuerzo_mp": 7.7,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 13,
+      "razones": [
+        "rubro ONU 43232610",
+        "«mantencion de sistema» en el título",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3929-84-LR26",
+      "descripcion": "Operación, soporte y mantención de Sistema de Registro Clínico Electrónico, para los centros de salud de la red asistencial APS, por 3 años. El servicio tiene por objeto la contratación de una solución integral y unificada de gestión clínica, basada en un sistema de RCE alojado en la nube, que permita gestionar de manera eficiente, integrada y segura los procesos clínicos y administrativos"
+    }
+  ]
 }
