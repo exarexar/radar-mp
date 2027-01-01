@@ -1,0 +1,205 @@
+{
+  "generado": "2027-01-01 14:16",
+  "fecha": "2027-01-01",
+  "horizonte": 20,
+  "fecha_hasta": "2027-01-29",
+  "primera_corrida": false,
+  "modo": "solo desarrollo",
+  "resumen": {
+    "activas_revisadas": 3536,
+    "detalles_consultados": 262,
+    "nuevas": 0,
+    "por_cerrar": 6,
+    "compra_agil": 0,
+    "compra_agil_estado": "1292 publicadas revisadas, 34 consultas",
+    "llamadas_api": 97,
+    "desde_cache": 236,
+    "consultas_frenadas": 29,
+    "consultas_fallidas": 9
+  },
+  "alertas": [],
+  "nuevas": [],
+  "por_cerrar": [
+    {
+      "codigo": "2343-42-LE26",
+      "nombre": "Servicio Integral de Plataforma Cloud",
+      "organismo": "I MUNICIPALIDAD DE SANTIAGO",
+      "unidad": "DEPARTAMENTO DE COMPRAS",
+      "tipo": "LE",
+      "cierre": "2027-01-04T15:01:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-12-21",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~3.9 meses-persona, o sea del orden de $8M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 3.9,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 16,
+      "razones": [
+        "rubro ONU 43232408",
+        "«plataforma web» en el detalle",
+        "«software» en el detalle",
+        "«desarrollo de plataforma» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2343-42-LE26",
+      "descripcion": "La Ilustre Municipalidad de Santiago en el cumplimiento de sus funciones establecidas en la Ley N°18.695 Orgánica Constitucional de Municipalidad, requiere contratar la ejecución de la iniciativa denominada “SERVICIO INTEGRAL DE PLATAFORMA CLOUD PARA LA GESTIÓN DE INTERACCIONES VECINALES Y RESPUESTA A INCIDENTES DE SEGURIDAD COMUNAL.”"
+    },
+    {
+      "codigo": "3759-69-LR26",
+      "nombre": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV.",
+      "organismo": "Ilustre Municipalidad de Yerbas Buenas",
+      "unidad": "Ilustre Municipalidad de Yerbas Buenas",
+      "tipo": "LR",
+      "cierre": "2027-01-04T15:01:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-12-03",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~6.3 meses-persona, o sea del orden de $13M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 6.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43231503",
+        "«software» en el detalle",
+        "«software de gestion» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3759-69-LR26",
+      "descripcion": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV."
+    },
+    {
+      "codigo": "885-123-LE26",
+      "nombre": "Servicio de soporte especializado mantenimiento y continuidad operacional de la plataforma institucional de gestión de identidades y control de acceso de la Contraloría General de la República",
+      "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
+      "unidad": "Contraloría General de la República",
+      "tipo": "LE",
+      "cierre": "2027-01-04T16:00:00",
+      "habiles_restantes": 1,
+      "nuevo": false,
+      "visto_desde": "2026-12-22",
+      "monto": "60.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$60.0M contra ~$6M de costo estimado (2.9 meses-persona), $5.0M al mes por 12 meses.",
+        "monto_clp": 60000000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
+        "mensual": 5000000
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 81111812"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=885-123-LE26",
+      "descripcion": "La Contraloría General de la República –en adelante CGR- llama a presentar ofertas para contratar los servicios de soporte especializado, mantenimiento y continuidad operacional de la Plataforma Institucional de Gestión de Identidades y Control de Acceso de la Contraloría General de la República, por un período de 12 meses."
+    },
+    {
+      "codigo": "4160-32-LE26",
+      "nombre": "SITIO WEB MUNICIPAL SOPORTE Y MANTENCION CONTINUA",
+      "organismo": "MUNICIPALIDAD DE HUALPEN",
+      "unidad": "Secplan",
+      "tipo": "LE",
+      "cierre": "2027-01-05T14:00:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-16",
+      "monto": "no informado",
+      "precio": {
+        "nivel": "sin_monto",
+        "etiqueta": "monto no publicado",
+        "detalle": "El organismo no informó presupuesto. Estimo ~5.3 meses-persona, o sea del orden de $11M solo en costo tuyo. Pregunta por el monto antes de invertir tiempo.",
+        "monto_clp": null,
+        "meses_contrato": 24.0,
+        "esfuerzo_mp": 5.3,
+        "mensual": null
+      },
+      "veredicto": "revisar",
+      "puntaje": 24,
+      "razones": [
+        "rubro ONU 43232107",
+        "«sitio web» en el título",
+        "«pagina web» en el detalle",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4160-32-LE26",
+      "descripcion": "La necesidad de contratar los “SITIO WEB MUNICIPAL SOPORTE Y MANTENCION CONTINUA 2026”, para el Desarrollo y Rediseño WEB de la página web municipal , contando con el Soporte y Mantención Integral de la misma por un periodo de 24 meses."
+    },
+    {
+      "codigo": "881-24-LE26",
+      "nombre": "SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA",
+      "organismo": "GOBIERNO REGIONAL DE ANTOFAGASTA",
+      "unidad": "GORE ANTOFAGASTA PROGRAMA 01 FUNCIONAMIENTO",
+      "tipo": "LE",
+      "cierre": "2027-01-05T15:01:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-16",
+      "monto": "43.500.000 CLP",
+      "precio": {
+        "nivel": "roja",
+        "etiqueta": "no paga ni una persona",
+        "detalle": "$43.5M repartidos en 60 meses son $0.7M al mes. No alcanza ni para tener a una persona dedicada.",
+        "monto_clp": 43500000,
+        "meses_contrato": 60.0,
+        "esfuerzo_mp": 12.5,
+        "mensual": 725000
+      },
+      "veredicto": "nogo",
+      "puntaje": 18,
+      "razones": [
+        "rubro ONU 81112103",
+        "«sitio web» en el título"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=881-24-LE26",
+      "descripcion": "El Gobierno Regional de Antofagasta llama a licitación pública para contratar el servicio “DISEÑO, DESARROLLO, IMPLEMENTACIÓN, ALOJAMIENTO, MANTENCIÓN Y SOPORTE DEL SITIO WEB DEL CONSEJO REGIONAL DE ANTOFAGASTA POR 60 MESES”, conforme a las presentes Bases Administrativas, a los Términos de Referencia Bases Técnicas y a los anexos de ambos documentos."
+    },
+    {
+      "codigo": "2767-45-LP26",
+      "nombre": "ARRIENDO MIGRACION IMPLEMENT SIST COMPUTACIONALES",
+      "organismo": "I MUNICIPALIDAD DE LA CISTERNA",
+      "unidad": "SECPLAC",
+      "tipo": "LP",
+      "cierre": "2027-01-05T11:11:00",
+      "habiles_restantes": 2,
+      "nuevo": false,
+      "visto_desde": "2026-12-16",
+      "monto": "96.000.000 CLP",
+      "precio": {
+        "nivel": "verde",
+        "etiqueta": "presupuesto razonable",
+        "detalle": "$96.0M contra ~$6M de costo estimado (2.9 meses-persona), $8.0M al mes por 12 meses.",
+        "monto_clp": 96000000,
+        "meses_contrato": 12.0,
+        "esfuerzo_mp": 2.9,
+        "mensual": 8000000
+      },
+      "veredicto": "revisar",
+      "puntaje": 10,
+      "razones": [
+        "rubro ONU 43231513",
+        "«erp» en el detalle",
+        "«software» en el detalle"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2767-45-LP26",
+      "descripcion": "La Municipalidad requiere contratar, con un proveedor especializado, un proyecto integral de implementación, migración, integración, puesta en marcha, mantención y soporte de sistemas computacionales de gestión municipal, conforme a lo estipulado en las respectivas  Bases Técnicas"
+    }
+  ],
+  "compra_agil": [],
+  "oportunidades": []
+}
